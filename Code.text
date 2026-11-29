@@ -804,7 +804,7 @@ span.count_pending{
                 <div class="dropdown-header text-center">
                   <img class="img-md rounded-circle" src="assets/images/faces/face8.jpg" alt="Profile image">
                   <p class="mb-1 mt-3 fw-semibold">online ghor</p>
-                  <p class="fw-light text-muted mb-0"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="13617b25262721212b53747e727a7f3d707c7e">[email&#160;protected]</a></p>
+                  <p class="fw-light text-muted mb-0"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="cdbfa5fbf8f9fffff58daaa0aca4a1e3aea2a0">[email&#160;protected]</a></p>
                 </div>
                 <a class="dropdown-item" href="profile.php"><i class="dropdown-item-icon mdi mdi-account-outline text-primary me-2"></i>Profile Info</a>
                 <a class="dropdown-item" href="logout.php"><i class="dropdown-item-icon mdi mdi-power text-primary me-2"></i>Sign Out</a>
