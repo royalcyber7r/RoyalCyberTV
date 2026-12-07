@@ -2235,6 +2235,23 @@ private fun setupBottomMenu() {
 
 private fun setupEntertainmentPlatforms() {
 
+    // Movies: ROYALCYBER অ্যাপের ভিতরের WebView-তে খুলবে।
+    findViewById<View>(R.id.category_movies)?.setOnClickListener {
+        openPlatform(
+            "Movies",
+            "https://ryppm7.movielinkbd.de/type/movies"
+        )
+    }
+
+    // Web Series: ROYALCYBER অ্যাপের ভিতরের WebView-তে খুলবে।
+    findViewById<View>(R.id.category_series)?.setOnClickListener {
+        openPlatform(
+            "Web Series",
+            "https://ryppm7.movielinkbd.de/type/series"
+        )
+    }
+
+    // Existing OTT platform links অপরিবর্তিত রাখা হয়েছে।
     findViewById<View>(R.id.platform_bioscope)?.setOnClickListener {
         openPlatform("Bioscope", "https://www.bioscopeplus.com/")
     }
