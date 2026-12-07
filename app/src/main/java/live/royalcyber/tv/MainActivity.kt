@@ -1,3 +1,4 @@
+
 package live.royalcyber.tv
 
 import android.app.AlertDialog
@@ -40,73 +41,61 @@ import org.json.JSONArray
 
 class MainActivity : AppCompatActivity() {
 
-private lateinit var playerView: PlayerView
-private lateinit var playerContainer: View
+    private lateinit var playerView: PlayerView
+    private lateinit var playerContainer: View
 
-private lateinit var channelRecycler: RecyclerView
-private lateinit var channelAdapter: ChannelAdapter
+    private lateinit var channelRecycler: RecyclerView
+    private lateinit var channelAdapter: ChannelAdapter
 
-private lateinit var searchButton: ImageButton
-private lateinit var searchBox: EditText
-private lateinit var fullscreenButton: ImageButton
+    private lateinit var searchButton: ImageButton
+    private lateinit var searchBox: EditText
+    private lateinit var fullscreenButton: ImageButton
 
-private lateinit var mainScrollView: ScrollView
-private lateinit var headerLayout: View
-private lateinit var currentChannelName: TextView
-private lateinit var channelTitle: TextView
-private lateinit var footerLayout: View
-private lateinit var bottomNavigation: View
+    private lateinit var mainScrollView: ScrollView
+    private lateinit var headerLayout: View
+    private lateinit var currentChannelName: TextView
+    private lateinit var channelTitle: TextView
+    private lateinit var footerLayout: View
+    private lateinit var bottomNavigation: View
 
-private lateinit var footerFacebook: ImageView
-private lateinit var footerYoutube: ImageView
-private lateinit var footerInstagram: ImageView
-private lateinit var footerTiktok: ImageView
+    private lateinit var footerFacebook: ImageView
+    private lateinit var footerYoutube: ImageView
+    private lateinit var footerInstagram: ImageView
+    private lateinit var footerTiktok: ImageView
 
-/* ================= PLAYER CONTROLS ================= */
+    /* ================= PLAYER CONTROLS ================= */
 
-private lateinit var playerControls: View
-private lateinit var playPauseButton: TextView
-private lateinit var rewindButton: TextView
-private lateinit var forwardButton: TextView
-private lateinit var liveText: TextView
+    private lateinit var playerControls: View
+    private lateinit var playPauseButton: TextView
+    private lateinit var rewindButton: TextView
+    private lateinit var forwardButton: TextView
+    private lateinit var liveText: TextView
 
-private var player: ExoPlayer? = null
+    private var player: ExoPlayer? = null
+    private var currentChannel: Channel? = null
 
-private var currentChannel: Channel? = null
+    private var isFullscreen = false
+    private var normalPlayerHeight = 220
+    private var searchWasVisible = false
 
-private var isFullscreen = false
+    /* ================= BOTTOM NAVIGATION ================= */
 
-private var normalPlayerHeight = 220
+    private var bottomNavigationBaseHeight = 70
 
-private var searchWasVisible = false
+    /* ================= ANDROID TV ================= */
 
-/* =========================================================
-   BOTTOM NAVIGATION
-   ========================================================= */
-
-private var bottomNavigationBaseHeight = 70
-
-/* =========================================================
-   ANDROID TV
-   ========================================================= */
-
-private val isAndroidTV: Boolean
-    get() =
-        packageManager.hasSystemFeature(
+    private val isAndroidTV: Boolean
+        get() = packageManager.hasSystemFeature(
             PackageManager.FEATURE_LEANBACK
         )
 
-/* =========================================================
-   UPDATE
-   ========================================================= */
+    /* ================= UPDATE ================= */
 
-private var updateCheckStarted = false
+    private var updateCheckStarted = false
 
-private val handler =
-    Handler(Looper.getMainLooper())
+    private val handler = Handler(Looper.getMainLooper())
 
-private val hideControlsRunnable =
-    Runnable {
+    private val hideControlsRunnable = Runnable {
         if (
             ::playerControls.isInitialized &&
             !isFullscreen &&
@@ -117,2180 +106,1334 @@ private val hideControlsRunnable =
         }
     }
 
-/* =========================================================
-   NOTIFICATION
-   ========================================================= */
+    /* ================= NOTIFICATION ================= */
 
-/*
- * Notification-এর জন্য আলাদা কোনো XML লাগবে না।
- *
- * known_channels:
- * আগে কোন কোন channel app-এ ছিল সেটা মনে রাখবে।
- *
- * pending_notifications:
- * নতুন যোগ হওয়া channelগুলো এখানে থাকবে।
- */
-private val notificationPrefsName =
-    "royalcyber_notification_prefs"
+    private val notificationPrefsName =
+        "royalcyber_notification_prefs"
 
-private val knownChannelsKey =
-    "known_channels"
+    private val knownChannelsKey =
+        "known_channels"
 
-private val pendingNotificationsKey =
-    "pending_notifications"
+    private val pendingNotificationsKey =
+        "pending_notifications"
 
+    /* ================= CHANNEL LIST ================= */
 
-/* =========================================================
-   CHANNEL LIST
-   ========================================================= */
+    private var channels: List<Channel> = emptyList()
 
-private var channels: List<Channel> = emptyList()
+    /* =========================================================
+       ON CREATE
+       ========================================================= */
 
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
 
-/* =========================================================
-   ON CREATE
-   ========================================================= */
+        setContentView(R.layout.activity_main)
 
-override fun onCreate(
-    savedInstanceState: Bundle?
-) {
-    super.onCreate(savedInstanceState)
+        initializeViews()
 
-    setContentView(R.layout.activity_main)
+        loadChannelsFromJson()
 
-    initializeViews()
+        setupBottomNavigationInsets()
+        setupChannelList()
+        setupSearch()
+        setupPlayer()
+        setupPlayerControls()
+        setupFullscreenButton()
+        setupBottomMenu()
+        setupSocialLinks()
 
-    /*
-     * Online GitHub channels.json থেকে
-     * সব Channel load হবে।
-     *
-     * loadChannelsFromJson() background thread-এ
-     * JSON load করবে।
-     */
-    loadChannelsFromJson()
+        // নতুন Entertainment Section
+        setupEntertainmentSections()
 
-    setupBottomNavigationInsets()
-    setupChannelList()
-    setupSearch()
-    setupPlayer()
-    setupPlayerControls()
-    setupFullscreenButton()
-    setupBottomMenu()
-    setupSocialLinks()
-
-    /*
-     * Online JSON load হওয়ার পর
-     * Notification system এবং প্রথম Channel
-     * চালু করা হবে।
-     */
-
-    mainScrollView.post {
-        updateRecyclerHeight()
-    }
-
-/*
- * Android TV-তে automatic update screen খুলবে না।
- */
-if (!isAndroidTV) {
-
-    handler.postDelayed({
-
-        if (
-            !isFinishing &&
-            !isDestroyed
-        ) {
-            checkForUpdateAutomatically()
+        mainScrollView.post {
+            updateRecyclerHeight()
         }
 
-    }, 1500)
-}
+        /*
+         * Android TV-তে automatic update screen খুলবে না।
+         */
+        if (!isAndroidTV) {
 
-}
+            handler.postDelayed({
 
+                if (!isFinishing && !isDestroyed) {
+                    checkForUpdateAutomatically()
+                }
 
+            }, 1500)
+        }
+    }
 
-/* =========================================================
-   LOAD CHANNELS FROM ONLINE JSON
-   ========================================================= */
+    /* =========================================================
+       ENTERTAINMENT SECTIONS
+       ========================================================= */
 
-private fun loadChannelsFromJson() {
+    private fun setupEntertainmentSections() {
 
-    Thread {
+        /*
+         * LIVE TV
+         * Channel List-এ নিয়ে যাবে।
+         */
+        findViewById<View>(R.id.category_live)
+            .setOnClickListener {
 
-        try {
-
-            val url =
-                java.net.URL(
-                    "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/assets/channels.json"
-                )
-
-            val connection =
-                url.openConnection() as java.net.HttpURLConnection
-
-            connection.requestMethod = "GET"
-            connection.connectTimeout = 10000
-            connection.readTimeout = 10000
-            connection.useCaches = false
-
-            val responseCode =
-                connection.responseCode
-
-            if (responseCode !in 200..299) {
-
-                throw Exception(
-                    "HTTP $responseCode"
-                )
+                scrollToChannelSection()
             }
 
-            val jsonText =
-                connection.inputStream
-                    .bufferedReader()
-                    .use {
-                        it.readText()
-                    }
-
-            connection.disconnect()
-
-            val jsonArray =
-                JSONArray(jsonText)
-
-            val loadedChannels =
-                mutableListOf<Channel>()
-
-            for (
-                index in 0 until jsonArray.length()
-            ) {
-
-                val item =
-                    jsonArray.optJSONObject(index)
-                        ?: continue
-
-                val name =
-                    item.optString("name")
-                        .trim()
-
-                val logo =
-                    item.optString("logo")
-                        .trim()
-
-                val streamUrl =
-                    item.optString("streamUrl")
-                        .trim()
-
-                /*
-                 * name এবং streamUrl না থাকলে
-                 * invalid channel হিসেবে বাদ যাবে।
-                 *
-                 * logo empty হলেও channel বাদ যাবে না।
-                 */
-                if (
-                    name.isNotEmpty() &&
-                    streamUrl.isNotEmpty()
-                ) {
-
-                    loadedChannels.add(
-                        Channel(
-                            name = name,
-                            logo = logo,
-                            streamUrl = streamUrl
-                        )
-                    )
-                }
-            }
-
-            runOnUiThread {
-
-                if (
-                    isFinishing ||
-                    isDestroyed
-                ) {
-                    return@runOnUiThread
-                }
-
-                /*
-                 * JSON-এর সব valid Channel রাখা হবে।
-                 *
-                 * একই নামের Channel থাকলেও
-                 * বাদ দেওয়া হবে না।
-                 */
-                channels =
-                    loadedChannels
-
-                /*
-                 * setupChannelList() আগে adapter তৈরি করেছে।
-                 * JSON load হওয়ার পর list update হবে।
-                 */
-                if (
-                    ::channelAdapter.isInitialized
-                ) {
-
-                    channelAdapter.updateList(
-                        channels
-                    )
-                }
-
-                channelRecycler.post {
-                    updateRecyclerHeight()
-                }
-
-                /*
-                 * নতুন Channel শনাক্ত করা হবে।
-                 *
-                 * প্রথমবার বর্তমান সব channel known হিসেবে
-                 * save হবে।
-                 */
-                syncNewChannelNotifications()
-
-                /*
-                 * প্রথম Channel চালু হবে।
-                 */
-                if (
-                    channels.isNotEmpty() &&
-                    currentChannel == null
-                ) {
-
-                    playChannel(
-                        channels[0]
-                    )
-                }
-            }
-
-        } catch (
-            _: Exception
-        ) {
-
-            runOnUiThread {
-
-                if (
-                    isFinishing ||
-                    isDestroyed
-                ) {
-                    return@runOnUiThread
-                }
+        /*
+         * MOVIES
+         * Content API যুক্ত না হওয়া পর্যন্ত placeholder।
+         */
+        findViewById<View>(R.id.category_movies)
+            .setOnClickListener {
 
                 Toast.makeText(
                     this,
-                    "অনলাইন channels.json লোড করা যাচ্ছে না",
-                    Toast.LENGTH_LONG
+                    "Movies section শিগগিরই আসছে",
+                    Toast.LENGTH_SHORT
                 ).show()
             }
+
+        /*
+         * WEB SERIES
+         */
+        findViewById<View>(R.id.category_series)
+            .setOnClickListener {
+
+                Toast.makeText(
+                    this,
+                    "Web Series section শিগগিরই আসছে",
+                    Toast.LENGTH_SHORT
+                ).show()
+            }
+
+        /*
+         * BIOSCOPE
+         */
+        findViewById<View>(R.id.platform_bioscope)
+            .setOnClickListener {
+
+                openUrl(
+                    "https://www.bioscopeplus.com/"
+                )
+            }
+
+        /*
+         * TOFFEE
+         */
+        findViewById<View>(R.id.platform_toffee)
+            .setOnClickListener {
+
+                openUrl(
+                    "https://toffeelive.com/"
+                )
+            }
+
+        /*
+         * NETFLIX
+         */
+        findViewById<View>(R.id.platform_netflix)
+            .setOnClickListener {
+
+                openUrl(
+                    "https://www.netflix.com/"
+                )
+            }
+
+        /*
+         * BONGO
+         */
+        findViewById<View>(R.id.platform_bongo)
+            .setOnClickListener {
+
+                openUrl(
+                    "https://bongobd.com/"
+                )
+            }
+    }
+
+    /* =========================================================
+       SCROLL TO CHANNEL SECTION
+       ========================================================= */
+
+    private fun scrollToChannelSection() {
+
+        if (isFullscreen) {
+            exitFullscreen()
         }
 
-    }.start()
-}
+        if (
+            searchBox.visibility == View.VISIBLE
+        ) {
+            searchBox.visibility = View.GONE
+            searchBox.text.clear()
+            channelAdapter.updateList(channels)
+            updateRecyclerHeight()
+        }
 
+        mainScrollView.post {
 
-/* =========================================================
-   NOTIFICATION SYSTEM
-   ========================================================= */
+            if (isFinishing || isDestroyed) {
+                return@post
+            }
 
-private fun syncNewChannelNotifications() {
+            mainScrollView.smoothScrollTo(
+                0,
+                channelTitle.top
+            )
+        }
+    }
 
-    try {
+    /* =========================================================
+       LOAD CHANNELS FROM ONLINE JSON
+       ========================================================= */
 
-        val prefs =
-            getSharedPreferences(
+    private fun loadChannelsFromJson() {
+
+        Thread {
+
+            try {
+
+                val url = java.net.URL(
+                    "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/assets/channels.json"
+                )
+
+                val connection =
+                    url.openConnection() as java.net.HttpURLConnection
+
+                connection.requestMethod = "GET"
+                connection.connectTimeout = 10000
+                connection.readTimeout = 10000
+                connection.useCaches = false
+
+                val responseCode = connection.responseCode
+
+                if (responseCode !in 200..299) {
+                    throw Exception("HTTP $responseCode")
+                }
+
+                val jsonText =
+                    connection.inputStream
+                        .bufferedReader()
+                        .use {
+                            it.readText()
+                        }
+
+                connection.disconnect()
+
+                val jsonArray = JSONArray(jsonText)
+
+                val loadedChannels =
+                    mutableListOf<Channel>()
+
+                for (index in 0 until jsonArray.length()) {
+
+                    val item =
+                        jsonArray.optJSONObject(index)
+                            ?: continue
+
+                    val name =
+                        item.optString("name").trim()
+
+                    val logo =
+                        item.optString("logo").trim()
+
+                    val streamUrl =
+                        item.optString("streamUrl").trim()
+
+                    if (
+                        name.isNotEmpty() &&
+                        streamUrl.isNotEmpty()
+                    ) {
+
+                        loadedChannels.add(
+                            Channel(
+                                name = name,
+                                logo = logo,
+                                streamUrl = streamUrl
+                            )
+                        )
+                    }
+                }
+
+                runOnUiThread {
+
+                    if (isFinishing || isDestroyed) {
+                        return@runOnUiThread
+                    }
+
+                    channels = loadedChannels
+
+                    if (::channelAdapter.isInitialized) {
+                        channelAdapter.updateList(channels)
+                    }
+
+                    channelRecycler.post {
+                        updateRecyclerHeight()
+                    }
+
+                    syncNewChannelNotifications()
+
+                    if (
+                        channels.isNotEmpty() &&
+                        currentChannel == null
+                    ) {
+                        playChannel(channels[0])
+                    }
+                }
+
+            } catch (_: Exception) {
+
+                runOnUiThread {
+
+                    if (isFinishing || isDestroyed) {
+                        return@runOnUiThread
+                    }
+
+                    Toast.makeText(
+                        this,
+                        "অনলাইন channels.json লোড করা যাচ্ছে না",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+            }
+
+        }.start()
+    }
+
+    /* =========================================================
+       NOTIFICATION SYSTEM
+       ========================================================= */
+
+    private fun syncNewChannelNotifications() {
+
+        try {
+
+            val prefs = getSharedPreferences(
                 notificationPrefsName,
                 MODE_PRIVATE
             )
 
-        val currentChannelNames =
-            channels
-                .map {
-                    it.name.trim()
-                }
-                .filter {
-                    it.isNotEmpty()
-                }
-                .toSet()
+            val currentChannelNames =
+                channels
+                    .map { it.name.trim() }
+                    .filter { it.isNotEmpty() }
+                    .toSet()
 
-        val savedKnownChannels =
-            prefs.getStringSet(
-                knownChannelsKey,
-                null
-            )
+            val savedKnownChannels =
+                prefs.getStringSet(
+                    knownChannelsKey,
+                    null
+                )
 
-        /*
-         * প্রথমবার app চালু হলে:
-         *
-         * বর্তমান সব channel পুরোনো/known হিসেবে
-         * save হবে।
-         *
-         * তাই প্রথমবার 70-80টি notification আসবে না।
-         */
-        if (savedKnownChannels == null) {
+            if (savedKnownChannels == null) {
+
+                prefs.edit()
+                    .putStringSet(
+                        knownChannelsKey,
+                        currentChannelNames
+                    )
+                    .putString(
+                        pendingNotificationsKey,
+                        JSONArray().toString()
+                    )
+                    .apply()
+
+                return
+            }
+
+            val knownChannels =
+                savedKnownChannels.toMutableSet()
+
+            val pendingNotifications =
+                getPendingNotifications()
+
+            val newChannels =
+                currentChannelNames.filter {
+                    !knownChannels.contains(it)
+                }
+
+            newChannels.forEach { newChannel ->
+
+                if (!pendingNotifications.contains(newChannel)) {
+                    pendingNotifications.add(newChannel)
+                }
+            }
+
+            knownChannels.addAll(currentChannelNames)
 
             prefs.edit()
                 .putStringSet(
                     knownChannelsKey,
-                    currentChannelNames
-                )
-                .putString(
-                    pendingNotificationsKey,
-                    JSONArray().toString()
+                    knownChannels
                 )
                 .apply()
 
-            return
+            savePendingNotifications(pendingNotifications)
+
+        } catch (_: Exception) {
         }
-
-        val knownChannels =
-            savedKnownChannels.toMutableSet()
-
-        val pendingNotifications =
-            getPendingNotifications()
-
-        /*
-         * Current list-এর মধ্যে যেগুলো আগে ছিল না,
-         * সেগুলো নতুন Channel।
-         */
-        val newChannels =
-            currentChannelNames.filter {
-                !knownChannels.contains(it)
-            }
-
-        newChannels.forEach { newChannel ->
-
-            if (
-                !pendingNotifications.contains(
-                    newChannel
-                )
-            ) {
-
-                pendingNotifications.add(
-                    newChannel
-                )
-            }
-        }
-
-        /*
-         * নতুন channelগুলো known list-এ যোগ করে রাখি।
-         */
-        knownChannels.addAll(
-            currentChannelNames
-        )
-
-        prefs.edit()
-            .putStringSet(
-                knownChannelsKey,
-                knownChannels
-            )
-            .apply()
-
-        savePendingNotifications(
-            pendingNotifications
-        )
-
-    } catch (
-        _: Exception
-    ) {
-        /*
-         * Notification system-এর কোনো error হলে
-         * মূল app যেন বন্ধ না হয়।
-         */
     }
-}
 
+    private fun getPendingNotifications(): MutableList<String> {
 
-private fun getPendingNotifications(): MutableList<String> {
+        val result = mutableListOf<String>()
 
-    val result =
-        mutableListOf<String>()
+        try {
 
-    try {
-
-        val prefs =
-            getSharedPreferences(
+            val prefs = getSharedPreferences(
                 notificationPrefsName,
                 MODE_PRIVATE
             )
 
-        val raw =
-            prefs.getString(
+            val raw = prefs.getString(
                 pendingNotificationsKey,
                 null
             )
 
-        if (
-            raw.isNullOrBlank()
-        ) {
-            return result
-        }
-
-        val json =
-            JSONArray(raw)
-
-        for (
-            index in 0 until json.length()
-        ) {
-
-            val name =
-                json.optString(index)
-                    .trim()
-
-            if (
-                name.isNotEmpty() &&
-                !result.contains(name)
-            ) {
-
-                result.add(name)
+            if (raw.isNullOrBlank()) {
+                return result
             }
-        }
 
-    } catch (
-        _: Exception
-    ) {
-    }
+            val json = JSONArray(raw)
 
-    return result
-}
+            for (index in 0 until json.length()) {
 
-
-private fun savePendingNotifications(
-    notifications: List<String>
-) {
-
-    try {
-
-        val json =
-            JSONArray()
-
-        notifications.forEach { name ->
-
-            if (name.trim().isNotEmpty()) {
-
-                json.put(
-                    name.trim()
-                )
-            }
-        }
-
-        getSharedPreferences(
-            notificationPrefsName,
-            MODE_PRIVATE
-        )
-            .edit()
-            .putString(
-                pendingNotificationsKey,
-                json.toString()
-            )
-            .apply()
-
-    } catch (
-        _: Exception
-    ) {
-    }
-}
-
-
-/* =========================================================
-   SHOW NOTIFICATION
-   ========================================================= */
-
-private fun showNotificationDialog() {
-
-    if (
-        isFinishing ||
-        isDestroyed
-    ) {
-        return
-    }
-
-    val pendingNotifications =
-        getPendingNotifications()
-
-    if (pendingNotifications.isEmpty()) {
-
-        Toast.makeText(
-            this,
-            "কোনো নতুন Notification নেই",
-            Toast.LENGTH_SHORT
-        ).show()
-
-        return
-    }
-
-    /*
-     * Notification-এর মধ্যে channel name দেখানো হবে।
-     */
-    val notificationItems =
-        pendingNotifications
-            .map {
-                "🔴  নতুন Channel যুক্ত হয়েছে\n${it}"
-            }
-            .toTypedArray()
-
-    try {
-
-        AlertDialog.Builder(this)
-            .setTitle(
-                "Notification"
-            )
-            .setItems(
-                notificationItems
-            ) { dialog, which ->
+                val name = json.optString(index).trim()
 
                 if (
-                    which < 0 ||
-                    which >=
-                    pendingNotifications.size
+                    name.isNotEmpty() &&
+                    !result.contains(name)
                 ) {
-                    return@setItems
+                    result.add(name)
                 }
+            }
 
-                val channelName =
-                    pendingNotifications[which]
+        } catch (_: Exception) {
+        }
 
-                /*
-                 * Notification list থেকে
-                 * selected notification remove হবে।
-                 */
-                val remainingNotifications =
-                    pendingNotifications
-                        .toMutableList()
+        return result
+    }
 
-                remainingNotifications.removeAt(
-                    which
+    private fun savePendingNotifications(
+        notifications: List<String>
+    ) {
+
+        try {
+
+            val json = JSONArray()
+
+            notifications.forEach { name ->
+
+                if (name.trim().isNotEmpty()) {
+                    json.put(name.trim())
+                }
+            }
+
+            getSharedPreferences(
+                notificationPrefsName,
+                MODE_PRIVATE
+            )
+                .edit()
+                .putString(
+                    pendingNotificationsKey,
+                    json.toString()
                 )
+                .apply()
 
-                savePendingNotifications(
-                    remainingNotifications
-                )
+        } catch (_: Exception) {
+        }
+    }
 
-                dialog.dismiss()
+    /* =========================================================
+       SHOW NOTIFICATION
+       ========================================================= */
 
-                /*
-                 * Channel list-এর exact Channel object
-                 * খুঁজে বের করা হচ্ছে।
-                 */
-                val channel =
-                    channels.firstOrNull {
+    private fun showNotificationDialog() {
 
-                        it.name.trim()
-                            .equals(
+        if (isFinishing || isDestroyed) {
+            return
+        }
+
+        val pendingNotifications =
+            getPendingNotifications()
+
+        if (pendingNotifications.isEmpty()) {
+
+            Toast.makeText(
+                this,
+                "কোনো নতুন Notification নেই",
+                Toast.LENGTH_SHORT
+            ).show()
+
+            return
+        }
+
+        val notificationItems =
+            pendingNotifications
+                .map {
+                    "🔴  নতুন Channel যুক্ত হয়েছে\n$it"
+                }
+                .toTypedArray()
+
+        try {
+
+            AlertDialog.Builder(this)
+                .setTitle("Notification")
+                .setItems(notificationItems) { dialog, which ->
+
+                    if (
+                        which < 0 ||
+                        which >= pendingNotifications.size
+                    ) {
+                        return@setItems
+                    }
+
+                    val channelName =
+                        pendingNotifications[which]
+
+                    val remainingNotifications =
+                        pendingNotifications.toMutableList()
+
+                    remainingNotifications.removeAt(which)
+
+                    savePendingNotifications(
+                        remainingNotifications
+                    )
+
+                    dialog.dismiss()
+
+                    val channel =
+                        channels.firstOrNull {
+
+                            it.name.trim().equals(
                                 channelName.trim(),
                                 ignoreCase = true
                             )
+                        }
+
+                    if (channel == null) {
+
+                        Toast.makeText(
+                            this,
+                            "Channel পাওয়া যায়নি",
+                            Toast.LENGTH_SHORT
+                        ).show()
+
+                        return@setItems
                     }
 
-                if (channel == null) {
-
-                    Toast.makeText(
-                        this,
-                        "Channel পাওয়া যায়নি",
-                        Toast.LENGTH_SHORT
-                    ).show()
-
-                    return@setItems
+                    openChannelFromNotification(channel)
                 }
+                .setNegativeButton("বন্ধ করুন", null)
+                .show()
 
-                openChannelFromNotification(
-                    channel
-                )
-            }
-            .setNegativeButton(
-                "বন্ধ করুন",
-                null
-            )
-            .show()
+        } catch (_: Exception) {
 
-    } catch (
-        _: Exception
+            Toast.makeText(
+                this,
+                "Notification খোলা যাচ্ছে না",
+                Toast.LENGTH_SHORT
+            ).show()
+        }
+    }
+
+    /* =========================================================
+       OPEN CHANNEL FROM NOTIFICATION
+       ========================================================= */
+
+    private fun openChannelFromNotification(
+        channel: Channel
     ) {
 
-        Toast.makeText(
-            this,
-            "Notification খোলা যাচ্ছে না",
-            Toast.LENGTH_SHORT
-        ).show()
-    }
-}
-
-
-/* =========================================================
-   OPEN CHANNEL FROM NOTIFICATION
-   ========================================================= */
-
-private fun openChannelFromNotification(
-    channel: Channel
-) {
-
-    if (
-        isFinishing ||
-        isDestroyed
-    ) {
-        return
-    }
-
-    /*
-     * যদি fullscreen চালু থাকে,
-     * আগে normal mode-এ আসবে।
-     */
-    if (isFullscreen) {
-        exitFullscreen()
-    }
-
-    /*
-     * Search করা থাকলে পুরো channel list ফিরিয়ে আনা হবে।
-     */
-    if (
-        searchBox.visibility ==
-        View.VISIBLE
-    ) {
-
-        searchBox.visibility =
-            View.GONE
-
-        searchBox.text.clear()
-    }
-
-    /*
-     * পুরো channel list adapter-এ ফিরিয়ে দিচ্ছি।
-     */
-    channelAdapter.updateList(
-        channels
-    )
-
-    channelRecycler.post {
-        updateRecyclerHeight()
-    }
-
-    /*
-     * Notification থেকে channel চালু হবে।
-     *
-     * এখানে false দেওয়ার কারণে playChannel()
-     * Home-এর একদম উপরে scroll করবে না।
-     */
-    playChannel(
-        channel,
-        false
-    )
-
-    /*
-     * Channel list-এর ওই channel-এর কাছে
-     * Scroll করা হবে।
-     */
-    mainScrollView.post {
-
-        if (
-            isFinishing ||
-            isDestroyed
-        ) {
-            return@post
+        if (isFinishing || isDestroyed) {
+            return
         }
 
+        if (isFullscreen) {
+            exitFullscreen()
+        }
+
+        if (searchBox.visibility == View.VISIBLE) {
+            searchBox.visibility = View.GONE
+            searchBox.text.clear()
+        }
+
+        channelAdapter.updateList(channels)
+
         channelRecycler.post {
+            updateRecyclerHeight()
+        }
 
-            if (
-                isFinishing ||
-                isDestroyed
-            ) {
+        playChannel(channel, false)
+
+        mainScrollView.post {
+
+            if (isFinishing || isDestroyed) {
                 return@post
             }
-
-            val channelIndex =
-                channels.indexOfFirst {
-
-                    it.name.trim()
-                        .equals(
-                            channel.name.trim(),
-                            ignoreCase = true
-                        )
-                }
-
-            if (channelIndex < 0) {
-                return@post
-            }
-
-            /*
-             * RecyclerView-এর position-এ যাওয়া।
-             */
-            channelRecycler.scrollToPosition(
-                channelIndex
-            )
 
             channelRecycler.post {
 
-                if (
-                    isFinishing ||
-                    isDestroyed
-                ) {
+                if (isFinishing || isDestroyed) {
                     return@post
                 }
 
-                val holder =
-                    channelRecycler
-                        .findViewHolderForAdapterPosition(
+                val channelIndex =
+                    channels.indexOfFirst {
+
+                        it.name.trim().equals(
+                            channel.name.trim(),
+                            ignoreCase = true
+                        )
+                    }
+
+                if (channelIndex < 0) {
+                    return@post
+                }
+
+                channelRecycler.scrollToPosition(channelIndex)
+
+                channelRecycler.post {
+
+                    if (isFinishing || isDestroyed) {
+                        return@post
+                    }
+
+                    val holder =
+                        channelRecycler.findViewHolderForAdapterPosition(
                             channelIndex
                         )
 
-                val itemTop =
-                    holder
-                        ?.itemView
-                        ?.top
-                        ?: 0
+                    val itemTop =
+                        holder?.itemView?.top ?: 0
 
-                /*
-                 * Channel list-এর নির্দিষ্ট জায়গায়
-                 * main ScrollView নিয়ে যাওয়া।
-                 */
-                mainScrollView.smoothScrollTo(
-                    0,
-                    channelRecycler.top +
-                        itemTop
-                )
+                    mainScrollView.smoothScrollTo(
+                        0,
+                        channelRecycler.top + itemTop
+                    )
 
-                /*
-                 * Android TV হলে selected channel-এ
-                 * remote focus দেওয়ার চেষ্টা।
-                 */
-                if (isAndroidTV) {
-
-                    holder
-                        ?.itemView
-                        ?.requestFocus()
+                    if (isAndroidTV) {
+                        holder?.itemView?.requestFocus()
+                    }
                 }
             }
         }
     }
-}
 
+    /* =========================================================
+       BOTTOM NAVIGATION INSETS
+       ========================================================= */
 
-/* =========================================================
-   BOTTOM NAVIGATION INSETS
-   ========================================================= */
+    private fun setupBottomNavigationInsets() {
 
-private fun setupBottomNavigationInsets() {
+        if (!::bottomNavigation.isInitialized) {
+            return
+        }
 
-    if (!::bottomNavigation.isInitialized) {
-        return
-    }
+        val density = resources.displayMetrics.density
 
-    val density =
-        resources.displayMetrics.density
+        bottomNavigationBaseHeight =
+            (70f * density).toInt()
 
-    bottomNavigationBaseHeight =
-        (70f * density).toInt()
+        ViewCompat.setOnApplyWindowInsetsListener(
+            bottomNavigation
+        ) { view, insets ->
 
-    ViewCompat.setOnApplyWindowInsetsListener(
-        bottomNavigation
-    ) { view, insets ->
+            val navigationInsets =
+                insets.getInsets(
+                    WindowInsetsCompat.Type.navigationBars()
+                )
 
-        val navigationInsets =
-            insets.getInsets(
-                WindowInsetsCompat.Type.navigationBars()
-            )
+            val bottomInset = navigationInsets.bottom
 
-        val bottomInset =
-            navigationInsets.bottom
+            val params = view.layoutParams
 
-        val params =
-            view.layoutParams
+            params.height =
+                bottomNavigationBaseHeight + bottomInset
 
-        params.height =
-            bottomNavigationBaseHeight +
+            view.layoutParams = params
+
+            view.setPadding(
+                view.paddingLeft,
+                0,
+                view.paddingRight,
                 bottomInset
-
-        view.layoutParams =
-            params
-
-        view.setPadding(
-            view.paddingLeft,
-            0,
-            view.paddingRight,
-            bottomInset
-        )
-
-        insets
-    }
-
-    ViewCompat.requestApplyInsets(
-        bottomNavigation
-    )
-}
-
-
-/* =========================================================
-   AUTOMATIC UPDATE
-   ========================================================= */
-
-private fun checkForUpdateAutomatically() {
-
-    if (updateCheckStarted) {
-        return
-    }
-
-    updateCheckStarted = true
-
-    try {
-
-        startActivity(
-            Intent(
-                this,
-                UpdateActivity::class.java
             )
-        )
 
-    } catch (
-        _: Exception
-    ) {
+            insets
+        }
 
-        updateCheckStarted = false
+        ViewCompat.requestApplyInsets(bottomNavigation)
     }
-}
 
+    /* =========================================================
+       AUTOMATIC UPDATE
+       ========================================================= */
 
-/* =========================================================
-   MANUAL UPDATE
-   ========================================================= */
+    private fun checkForUpdateAutomatically() {
 
-private fun openUpdateScreen() {
+        if (updateCheckStarted) {
+            return
+        }
 
-    try {
+        updateCheckStarted = true
 
-        startActivity(
-            Intent(
-                this,
-                UpdateActivity::class.java
+        try {
+
+            startActivity(
+                Intent(
+                    this,
+                    UpdateActivity::class.java
+                )
             )
-        )
 
-    } catch (
-        _: Exception
-    ) {
+        } catch (_: Exception) {
 
-        Toast.makeText(
-            this,
-            "Update System চালু করা যাচ্ছে না",
-            Toast.LENGTH_SHORT
-        ).show()
+            updateCheckStarted = false
+        }
     }
-}
 
+    /* =========================================================
+       MANUAL UPDATE
+       ========================================================= */
 
-/* =========================================================
-   INITIALIZE
-   ========================================================= */
+    private fun openUpdateScreen() {
 
-private fun initializeViews() {
+        try {
 
-    playerView =
-        findViewById(R.id.player_view)
+            startActivity(
+                Intent(
+                    this,
+                    UpdateActivity::class.java
+                )
+            )
 
-    playerContainer =
-        findViewById(R.id.player_container)
+        } catch (_: Exception) {
 
-    channelRecycler =
-        findViewById(R.id.channel_recycler)
+            Toast.makeText(
+                this,
+                "Update System চালু করা যাচ্ছে না",
+                Toast.LENGTH_SHORT
+            ).show()
+        }
+    }
 
-    searchButton =
-        findViewById(R.id.search_button)
+    /* =========================================================
+       INITIALIZE
+       ========================================================= */
 
-    searchBox =
-        findViewById(R.id.search_box)
+    private fun initializeViews() {
 
-    fullscreenButton =
-        findViewById(R.id.fullscreen_button)
+        playerView = findViewById(R.id.player_view)
 
-    mainScrollView =
-        findViewById(R.id.main_scroll_view)
+        playerContainer = findViewById(R.id.player_container)
 
-    headerLayout =
-        findViewById(R.id.header_layout)
+        channelRecycler = findViewById(R.id.channel_recycler)
 
-    currentChannelName =
-        findViewById(R.id.current_channel_name)
+        searchButton = findViewById(R.id.search_button)
 
-    channelTitle =
-        findViewById(R.id.channel_title)
+        searchBox = findViewById(R.id.search_box)
 
-    footerLayout =
-        findViewById(R.id.footer_layout)
+        fullscreenButton = findViewById(R.id.fullscreen_button)
 
-    bottomNavigation =
-        findViewById(R.id.bottom_navigation)
+        mainScrollView = findViewById(R.id.main_scroll_view)
 
-    footerFacebook =
-        findViewById(R.id.footer_facebook)
+        headerLayout = findViewById(R.id.header_layout)
 
-    footerYoutube =
-        findViewById(R.id.footer_youtube)
+        currentChannelName =
+            findViewById(R.id.current_channel_name)
 
-    footerInstagram =
-        findViewById(R.id.footer_instagram)
+        channelTitle = findViewById(R.id.channel_title)
 
-    footerTiktok =
-        findViewById(R.id.footer_tiktok)
+        footerLayout = findViewById(R.id.footer_layout)
 
-    playerControls =
-        findViewById(R.id.player_controls)
+        bottomNavigation =
+            findViewById(R.id.bottom_navigation)
 
-    playPauseButton =
-        findViewById(R.id.play_pause_button)
+        footerFacebook = findViewById(R.id.footer_facebook)
 
-    rewindButton =
-        findViewById(R.id.rewind_button)
+        footerYoutube = findViewById(R.id.footer_youtube)
 
-    forwardButton =
-        findViewById(R.id.forward_button)
+        footerInstagram = findViewById(R.id.footer_instagram)
 
-    liveText =
-        findViewById(R.id.live_text)
-}
+        footerTiktok = findViewById(R.id.footer_tiktok)
 
+        playerControls = findViewById(R.id.player_controls)
 
-/* =========================================================
-   CHANNEL LIST
-   ========================================================= */
+        playPauseButton =
+            findViewById(R.id.play_pause_button)
 
-private fun setupChannelList() {
+        rewindButton = findViewById(R.id.rewind_button)
 
-    val columns =
-        if (isAndroidTV) 5 else 3
+        forwardButton = findViewById(R.id.forward_button)
 
-    channelRecycler.layoutManager =
-        GridLayoutManager(
-            this,
-            columns
-        )
+        liveText = findViewById(R.id.live_text)
+    }
 
-    channelAdapter =
-        ChannelAdapter(
+    /* =========================================================
+       CHANNEL LIST
+       ========================================================= */
+
+    private fun setupChannelList() {
+
+        val columns = if (isAndroidTV) 5 else 3
+
+        channelRecycler.layoutManager =
+            GridLayoutManager(this, columns)
+
+        channelAdapter = ChannelAdapter(
             channels = channels,
             onChannelClick = { channel ->
                 playChannel(channel)
             }
         )
 
-    channelRecycler.adapter =
-        channelAdapter
+        channelRecycler.adapter = channelAdapter
 
-    channelRecycler.isNestedScrollingEnabled =
-        false
+        channelRecycler.isNestedScrollingEnabled = false
 
-    channelRecycler.setHasFixedSize(false)
+        channelRecycler.setHasFixedSize(false)
 
-    /*
-     * IMPORTANT TV FIX
-     *
-     * আগে এখানে false ছিল।
-     * Android TV remote/D-pad navigation-এর জন্য
-     * RecyclerView focusable থাকা দরকার।
-     */
-    if (isAndroidTV) {
+        if (isAndroidTV) {
 
-        channelRecycler.isFocusable =
-            true
+            channelRecycler.isFocusable = true
+            channelRecycler.isFocusableInTouchMode = true
 
-        channelRecycler.isFocusableInTouchMode =
-            true
-
-    } else {
-
-        channelRecycler.isFocusable =
-            false
-
-        channelRecycler.isFocusableInTouchMode =
-            false
-    }
-
-    updateRecyclerHeight()
-}
-
-
-private fun updateRecyclerHeight() {
-
-    if (!::channelAdapter.isInitialized) {
-        return
-    }
-
-    if (!::channelRecycler.isInitialized) {
-        return
-    }
-
-    val itemCount =
-        channelAdapter.itemCount
-
-    val columns =
-        if (isAndroidTV) 5 else 3
-
-    val rows =
-        if (itemCount == 0) {
-            0
         } else {
-            (
-                itemCount +
-                    columns -
-                    1
-                ) / columns
+
+            channelRecycler.isFocusable = false
+            channelRecycler.isFocusableInTouchMode = false
         }
 
-    val density =
-        resources.displayMetrics.density
+        updateRecyclerHeight()
+    }
 
-    /*
-     * Existing card size অনুযায়ী।
-     */
-    val rowHeightDp =
-        if (isAndroidTV) 145 else 145
+    private fun updateRecyclerHeight() {
 
-    val bottomPaddingDp =
-        15
+        if (!::channelAdapter.isInitialized) {
+            return
+        }
 
-    val heightPx =
-        (
-            rows *
-                rowHeightDp +
-                bottomPaddingDp
-            ) * density
+        if (!::channelRecycler.isInitialized) {
+            return
+        }
 
-    val params =
-        channelRecycler.layoutParams
+        val itemCount = channelAdapter.itemCount
 
-    params.height =
-        heightPx.toInt()
+        val columns = if (isAndroidTV) 5 else 3
 
-    channelRecycler.layoutParams =
-        params
-}
+        val rows =
+            if (itemCount == 0) {
+                0
+            } else {
+                (itemCount + columns - 1) / columns
+            }
 
+        val density = resources.displayMetrics.density
 
-/* =========================================================
-   PLAYER
-   ========================================================= */
+        val rowHeightDp = 145
+        val bottomPaddingDp = 15
 
-private fun setupPlayer() {
+        val heightPx =
+            (
+                rows * rowHeightDp +
+                    bottomPaddingDp
+                ) * density
 
-    try {
+        val params = channelRecycler.layoutParams
 
-        player =
-            ExoPlayer.Builder(this)
-                .build()
+        params.height = heightPx.toInt()
 
-        playerView.player =
-            player
+        channelRecycler.layoutParams = params
+    }
 
-        playerView.useController =
-            false
+    /* =========================================================
+       PLAYER
+       ========================================================= */
 
-        playerView.keepScreenOn =
-            true
+    private fun setupPlayer() {
 
-        playerView.setShowBuffering(
-            PlayerView.SHOW_BUFFERING_WHEN_PLAYING
-        )
+        try {
 
-        player?.repeatMode =
-            Player.REPEAT_MODE_ONE
+            player = ExoPlayer.Builder(this).build()
 
-        player?.addListener(
-            object : Player.Listener {
+            playerView.player = player
 
-                override fun onIsPlayingChanged(
-                    isPlaying: Boolean
-                ) {
+            playerView.useController = false
 
-                    if (
-                        !isFinishing &&
-                        !isDestroyed
+            playerView.keepScreenOn = true
+
+            playerView.setShowBuffering(
+                PlayerView.SHOW_BUFFERING_WHEN_PLAYING
+            )
+
+            player?.repeatMode = Player.REPEAT_MODE_ONE
+
+            player?.addListener(
+                object : Player.Listener {
+
+                    override fun onIsPlayingChanged(
+                        isPlaying: Boolean
                     ) {
 
-                        updatePlayPauseButton(
-                            isPlaying
+                        if (!isFinishing && !isDestroyed) {
+                            updatePlayPauseButton(isPlaying)
+                        }
+                    }
+
+                    override fun onPlaybackStateChanged(
+                        playbackState: Int
+                    ) {
+
+                        if (isFinishing || isDestroyed) {
+                            return
+                        }
+
+                        when (playbackState) {
+
+                            Player.STATE_BUFFERING -> {
+                                liveText.text = "●  BUFFERING..."
+                            }
+
+                            Player.STATE_READY -> {
+                                liveText.text = "●  LIVE"
+                            }
+
+                            Player.STATE_ENDED -> {
+                                liveText.text = "●  LIVE"
+                            }
+
+                            Player.STATE_IDLE -> {
+                            }
+                        }
+                    }
+
+                    override fun onPlayerError(
+                        error: PlaybackException
+                    ) {
+
+                        if (isFinishing || isDestroyed) {
+                            return
+                        }
+
+                        liveText.text = "●  ERROR"
+
+                        updatePlayPauseButton(false)
+
+                        Toast.makeText(
+                            this@MainActivity,
+                            "এই Channel চালু করা যাচ্ছে না",
+                            Toast.LENGTH_LONG
+                        ).show()
+                    }
+                }
+            )
+
+        } catch (_: Exception) {
+
+            player = null
+
+            Toast.makeText(
+                this,
+                "Player চালু করা যাচ্ছে না",
+                Toast.LENGTH_LONG
+            ).show()
+        }
+    }
+
+    /* =========================================================
+       PLAYER CONTROLS
+       ========================================================= */
+
+    private fun setupPlayerControls() {
+
+        playPauseButton.setOnClickListener {
+
+            val exoPlayer =
+                player ?: return@setOnClickListener
+
+            try {
+
+                when {
+
+                    exoPlayer.playbackState == Player.STATE_IDLE -> {
+                        resumePlayback()
+                    }
+
+                    exoPlayer.playbackState == Player.STATE_ENDED -> {
+                        resumePlayback()
+                    }
+
+                    exoPlayer.isPlaying -> {
+                        exoPlayer.pause()
+                    }
+
+                    else -> {
+                        exoPlayer.play()
+                    }
+                }
+
+                updatePlayPauseButton(exoPlayer.isPlaying)
+
+                showControlsTemporarily()
+
+            } catch (_: Exception) {
+            }
+        }
+
+        rewindButton.setOnClickListener {
+
+            try {
+                player?.seekBack()
+            } catch (_: Exception) {
+            }
+
+            showControlsTemporarily()
+        }
+
+        forwardButton.setOnClickListener {
+
+            try {
+                player?.seekForward()
+            } catch (_: Exception) {
+            }
+
+            showControlsTemporarily()
+        }
+
+        playerView.setOnClickListener {
+
+            if (playerControls.visibility == View.VISIBLE) {
+
+                playerControls.visibility = View.GONE
+
+                handler.removeCallbacks(hideControlsRunnable)
+
+            } else {
+
+                playerControls.visibility = View.VISIBLE
+
+                showControlsTemporarily()
+            }
+        }
+
+        updatePlayPauseButton(false)
+    }
+
+    /* =========================================================
+       PLAY / PAUSE BUTTON
+       ========================================================= */
+
+    private fun updatePlayPauseButton(
+        isPlaying: Boolean
+    ) {
+
+        if (!::playPauseButton.isInitialized) {
+            return
+        }
+
+        playPauseButton.text =
+            if (isPlaying) {
+                "❚❚"
+            } else {
+                "▶"
+            }
+    }
+
+    /* =========================================================
+       CONTROL AUTO HIDE
+       ========================================================= */
+
+    private fun showControlsTemporarily() {
+
+        handler.removeCallbacks(hideControlsRunnable)
+
+        if (!isFullscreen) {
+
+            handler.postDelayed(
+                hideControlsRunnable,
+                5000
+            )
+        }
+    }
+
+    /* =========================================================
+       PLAY CHANNEL
+       ========================================================= */
+
+    private fun playChannel(
+        channel: Channel,
+        scrollHomeToTop: Boolean = true
+    ) {
+
+        if (isFinishing || isDestroyed) {
+            return
+        }
+
+        val url = channel.streamUrl.trim()
+
+        if (url.isEmpty()) {
+
+            Toast.makeText(
+                this,
+                "Stream URL পাওয়া যায়নি",
+                Toast.LENGTH_SHORT
+            ).show()
+
+            return
+        }
+
+        val exoPlayer = player
+
+        if (exoPlayer == null) {
+
+            Toast.makeText(
+                this,
+                "Player প্রস্তুত নয়",
+                Toast.LENGTH_SHORT
+            ).show()
+
+            return
+        }
+
+        currentChannel = channel
+
+        try {
+
+            val dataSourceFactory =
+                DefaultHttpDataSource.Factory()
+                    .setAllowCrossProtocolRedirects(true)
+
+            val mediaSource =
+                HlsMediaSource.Factory(dataSourceFactory)
+                    .createMediaSource(
+                        MediaItem.fromUri(url)
+                    )
+
+            exoPlayer.stop()
+
+            exoPlayer.clearMediaItems()
+
+            exoPlayer.setMediaSource(mediaSource)
+
+            exoPlayer.prepare()
+
+            exoPlayer.playWhenReady = true
+
+            exoPlayer.play()
+
+            currentChannelName.text = channel.name
+
+            liveText.text = "●  BUFFERING..."
+
+            playerControls.visibility = View.VISIBLE
+
+            updatePlayPauseButton(true)
+
+            showControlsTemporarily()
+
+            if (scrollHomeToTop && !isFullscreen) {
+
+                mainScrollView.post {
+
+                    if (!isFinishing && !isDestroyed) {
+
+                        mainScrollView.smoothScrollTo(
+                            0,
+                            0
                         )
                     }
                 }
-
-
-                override fun onPlaybackStateChanged(
-                    playbackState: Int
-                ) {
-
-                    if (
-                        isFinishing ||
-                        isDestroyed
-                    ) {
-                        return
-                    }
-
-                    when (playbackState) {
-
-                        Player.STATE_BUFFERING -> {
-
-                            liveText.text =
-                                "●  BUFFERING..."
-                        }
-
-
-                        Player.STATE_READY -> {
-
-                            liveText.text =
-                                "●  LIVE"
-                        }
-
-
-                        Player.STATE_ENDED -> {
-
-                            /*
-                             * repeatMode ONE থাকায় সাধারণত
-                             * এখানে আসার কথা নয়।
-                             *
-                             * নিজে থেকে playChannel()
-                             * করে recursive restart করা হচ্ছে না।
-                             */
-                            liveText.text =
-                                "●  LIVE"
-                        }
-
-
-                        Player.STATE_IDLE -> {
-                        }
-                    }
-                }
-
-
-                override fun onPlayerError(
-                    error: PlaybackException
-                ) {
-
-                    if (
-                        isFinishing ||
-                        isDestroyed
-                    ) {
-                        return
-                    }
-
-                    liveText.text =
-                        "●  ERROR"
-
-                    updatePlayPauseButton(false)
-
-                    Toast.makeText(
-                        this@MainActivity,
-                        "এই Channel চালু করা যাচ্ছে না",
-                        Toast.LENGTH_LONG
-                    ).show()
-                }
             }
-        )
 
-    } catch (
-        _: Exception
-    ) {
+        } catch (_: Exception) {
 
-        player = null
+            liveText.text = "●  ERROR"
 
-        Toast.makeText(
-            this,
-            "Player চালু করা যাচ্ছে না",
-            Toast.LENGTH_LONG
-        ).show()
+            updatePlayPauseButton(false)
+
+            Toast.makeText(
+                this,
+                "এই Channel চালু করা যাচ্ছে না",
+                Toast.LENGTH_LONG
+            ).show()
+        }
     }
-}
 
+    /* =========================================================
+       RESUME PLAYBACK
+       ========================================================= */
 
-/* =========================================================
-   PLAYER CONTROLS
-   ========================================================= */
+    private fun resumePlayback() {
 
-private fun setupPlayerControls() {
+        if (isFinishing || isDestroyed) {
+            return
+        }
 
-    playPauseButton.setOnClickListener {
-
-        val exoPlayer =
-            player
-                ?: return@setOnClickListener
+        val exoPlayer = player ?: return
 
         try {
 
-            when {
+            if (
+                exoPlayer.playbackState == Player.STATE_IDLE ||
+                exoPlayer.playbackState == Player.STATE_ENDED
+            ) {
 
-                exoPlayer.playbackState ==
-                    Player.STATE_IDLE -> {
-
-                    resumePlayback()
-                }
-
-
-                exoPlayer.playbackState ==
-                    Player.STATE_ENDED -> {
-
-                    resumePlayback()
-                }
-
-
-                exoPlayer.isPlaying -> {
-
-                    exoPlayer.pause()
-                }
-
-
-                else -> {
-
-                    exoPlayer.play()
+                currentChannel?.let {
+                    playChannel(it)
+                    return
                 }
             }
 
-            updatePlayPauseButton(
-                exoPlayer.isPlaying
-            )
+            exoPlayer.playWhenReady = true
 
-            showControlsTemporarily()
+            exoPlayer.play()
 
-        } catch (
-            _: Exception
-        ) {
+            updatePlayPauseButton(true)
+
+        } catch (_: Exception) {
         }
     }
 
+    /* =========================================================
+       SEARCH
+       ========================================================= */
 
-    rewindButton.setOnClickListener {
+    private fun setupSearch() {
 
-        try {
+        searchButton.setOnClickListener {
 
-            player?.seekBack()
+            if (searchBox.visibility == View.GONE) {
 
-        } catch (
-            _: Exception
-        ) {
+                searchBox.visibility = View.VISIBLE
+
+                searchBox.requestFocus()
+
+            } else {
+
+                searchBox.visibility = View.GONE
+
+                searchBox.text.clear()
+
+                if (isAndroidTV) {
+                    channelRecycler.requestFocus()
+                }
+            }
         }
 
-        showControlsTemporarily()
-    }
+        searchBox.addTextChangedListener(
+            object : android.text.TextWatcher {
 
+                override fun beforeTextChanged(
+                    s: CharSequence?,
+                    start: Int,
+                    count: Int,
+                    after: Int
+                ) {
+                }
 
-    forwardButton.setOnClickListener {
-
-        try {
-
-            player?.seekForward()
-
-        } catch (
-            _: Exception
-        ) {
-        }
-
-        showControlsTemporarily()
-    }
-
-
-    playerView.setOnClickListener {
-
-        if (
-            playerControls.visibility ==
-            View.VISIBLE
-        ) {
-
-            playerControls.visibility =
-                View.GONE
-
-            handler.removeCallbacks(
-                hideControlsRunnable
-            )
-
-        } else {
-
-            playerControls.visibility =
-                View.VISIBLE
-
-            showControlsTemporarily()
-        }
-    }
-
-
-    updatePlayPauseButton(false)
-}
-
-
-/* =========================================================
-   PLAY / PAUSE BUTTON
-   ========================================================= */
-
-private fun updatePlayPauseButton(
-    isPlaying: Boolean
-) {
-
-    if (!::playPauseButton.isInitialized) {
-        return
-    }
-
-    playPauseButton.text =
-        if (isPlaying) {
-            "❚❚"
-        } else {
-            "▶"
-        }
-}
-
-
-/* =========================================================
-   CONTROL AUTO HIDE
-   ========================================================= */
-
-private fun showControlsTemporarily() {
-
-    handler.removeCallbacks(
-        hideControlsRunnable
-    )
-
-    if (!isFullscreen) {
-
-        handler.postDelayed(
-            hideControlsRunnable,
-            5000
-        )
-    }
-}
-
-
-/* =========================================================
-   PLAY CHANNEL
-   ========================================================= */
-
-private fun playChannel(
-    channel: Channel,
-    scrollHomeToTop: Boolean = true
-) {
-
-    if (
-        isFinishing ||
-        isDestroyed
-    ) {
-        return
-    }
-
-    val url =
-        channel.streamUrl.trim()
-
-    if (url.isEmpty()) {
-
-        Toast.makeText(
-            this,
-            "Stream URL পাওয়া যায়নি",
-            Toast.LENGTH_SHORT
-        ).show()
-
-        return
-    }
-
-    val exoPlayer =
-        player
-
-    if (exoPlayer == null) {
-
-        Toast.makeText(
-            this,
-            "Player প্রস্তুত নয়",
-            Toast.LENGTH_SHORT
-        ).show()
-
-        return
-    }
-
-    currentChannel =
-        channel
-
-    try {
-
-        val dataSourceFactory =
-            DefaultHttpDataSource.Factory()
-                .setAllowCrossProtocolRedirects(
-                    true
-                )
-
-        val mediaSource =
-            HlsMediaSource.Factory(
-                dataSourceFactory
-            ).createMediaSource(
-                MediaItem.fromUri(url)
-            )
-
-        exoPlayer.stop()
-
-        exoPlayer.clearMediaItems()
-
-        exoPlayer.setMediaSource(
-            mediaSource
-        )
-
-        exoPlayer.prepare()
-
-        exoPlayer.playWhenReady =
-            true
-
-        exoPlayer.play()
-
-        currentChannelName.text =
-            channel.name
-
-        liveText.text =
-            "●  BUFFERING..."
-
-        playerControls.visibility =
-            View.VISIBLE
-
-        updatePlayPauseButton(true)
-
-        showControlsTemporarily()
-
-        /*
-         * সাধারণ Channel click-এর আগের behaviour
-         * ঠিক রাখা হয়েছে।
-         *
-         * Notification থেকে channel খুললে
-         * scrollHomeToTop = false হবে।
-         */
-        if (
-            scrollHomeToTop &&
-            !isFullscreen
-        ) {
-
-            mainScrollView.post {
-
-                if (
-                    !isFinishing &&
-                    !isDestroyed
+                override fun onTextChanged(
+                    s: CharSequence?,
+                    start: Int,
+                    before: Int,
+                    count: Int
                 ) {
 
-                    mainScrollView.smoothScrollTo(
-                        0,
-                        0
-                    )
-                }
-            }
-        }
+                    val query =
+                        s?.toString()
+                            ?.trim()
+                            ?.lowercase()
+                            ?: ""
 
-    } catch (
-        _: Exception
-    ) {
+                    val result =
+                        if (query.isEmpty()) {
 
-        liveText.text =
-            "●  ERROR"
+                            channels
 
-        updatePlayPauseButton(false)
+                        } else {
 
-        Toast.makeText(
-            this,
-            "এই Channel চালু করা যাচ্ছে না",
-            Toast.LENGTH_LONG
-        ).show()
-    }
-}
-
-
-/* =========================================================
-   RESUME PLAYBACK
-   ========================================================= */
-
-private fun resumePlayback() {
-
-    if (
-        isFinishing ||
-        isDestroyed
-    ) {
-        return
-    }
-
-    val exoPlayer =
-        player
-            ?: return
-
-    try {
-
-        if (
-            exoPlayer.playbackState ==
-                Player.STATE_IDLE ||
-            exoPlayer.playbackState ==
-                Player.STATE_ENDED
-        ) {
-
-            currentChannel?.let {
-
-                playChannel(it)
-
-                return
-            }
-        }
-
-        exoPlayer.playWhenReady =
-            true
-
-        exoPlayer.play()
-
-        updatePlayPauseButton(true)
-
-    } catch (
-        _: Exception
-    ) {
-    }
-}
-
-
-/* =========================================================
-   SEARCH
-   ========================================================= */
-
-private fun setupSearch() {
-
-    searchButton.setOnClickListener {
-
-        if (
-            searchBox.visibility ==
-            View.GONE
-        ) {
-
-            searchBox.visibility =
-                View.VISIBLE
-
-            searchBox.requestFocus()
-
-        } else {
-
-            searchBox.visibility =
-                View.GONE
-
-            searchBox.text.clear()
-
-            if (isAndroidTV) {
-                channelRecycler.requestFocus()
-            }
-        }
-    }
-
-
-    searchBox.addTextChangedListener(
-        object : android.text.TextWatcher {
-
-            override fun beforeTextChanged(
-                s: CharSequence?,
-                start: Int,
-                count: Int,
-                after: Int
-            ) {
-            }
-
-
-            override fun onTextChanged(
-                s: CharSequence?,
-                start: Int,
-                before: Int,
-                count: Int
-            ) {
-
-                val query =
-                    s?.toString()
-                        ?.trim()
-                        ?.lowercase()
-                        ?: ""
-
-                val result =
-                    if (query.isEmpty()) {
-
-                        channels
-
-                    } else {
-
-                        channels.filter {
-
-                            it.name
-                                .lowercase()
-                                .contains(query)
+                            channels.filter {
+                                it.name.lowercase().contains(query)
+                            }
                         }
+
+                    channelAdapter.updateList(result)
+
+                    channelRecycler.post {
+                        updateRecyclerHeight()
                     }
+                }
 
-                channelAdapter.updateList(
-                    result
-                )
-
-                channelRecycler.post {
-                    updateRecyclerHeight()
+                override fun afterTextChanged(
+                    s: android.text.Editable?
+                ) {
                 }
             }
-
-
-            override fun afterTextChanged(
-                s: android.text.Editable?
-            ) {
-            }
-        }
-    )
-}
-
-
-/* =========================================================
-   FULLSCREEN BUTTON
-   ========================================================= */
-
-private fun setupFullscreenButton() {
-
-    fullscreenButton.setOnClickListener {
-
-        if (isFullscreen) {
-
-            exitFullscreen()
-
-        } else {
-
-            enterFullscreen()
-        }
-    }
-}
-
-
-/* =========================================================
-   ENTER FULLSCREEN
-   ========================================================= */
-
-private fun enterFullscreen() {
-
-    if (isFullscreen) {
-        return
+        )
     }
 
-    isFullscreen =
-        true
+    /* =========================================================
+       FULLSCREEN BUTTON
+       ========================================================= */
 
-    searchWasVisible =
-        searchBox.visibility ==
-            View.VISIBLE
+    private fun setupFullscreenButton() {
 
-    mainScrollView.scrollTo(
-        0,
-        0
-    )
-
-    mainScrollView.isVerticalScrollBarEnabled =
-        false
-
-    mainScrollView.overScrollMode =
-        View.OVER_SCROLL_NEVER
-
-    /*
-     * TV এবং Mobile উভয়ের fullscreen landscape।
-     */
-    requestedOrientation =
-        ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
-
-    headerLayout.visibility =
-        View.GONE
-
-    searchBox.visibility =
-        View.GONE
-
-    currentChannelName.visibility =
-        View.GONE
-
-    channelTitle.visibility =
-        View.GONE
-
-    channelRecycler.visibility =
-        View.GONE
-
-    footerLayout.visibility =
-        View.GONE
-
-    bottomNavigation.visibility =
-        View.GONE
-
-    hideSystemBars()
-
-    playerControls.visibility =
-        View.VISIBLE
-
-    handler.removeCallbacks(
-        hideControlsRunnable
-    )
-
-    window.decorView.post {
-
-        if (isFullscreen) {
-            applyFullscreenPlayerSize()
-        }
-    }
-
-    window.decorView.postDelayed({
-
-        if (isFullscreen) {
-            applyFullscreenPlayerSize()
-        }
-
-    }, 250)
-}
-
-
-/* =========================================================
-   FULLSCREEN SIZE
-   ========================================================= */
-
-private fun applyFullscreenPlayerSize() {
-
-    if (!isFullscreen) {
-        return
-    }
-
-    if (
-        !::mainScrollView.isInitialized ||
-        !::playerContainer.isInitialized
-    ) {
-        return
-    }
-
-    val viewportWidth =
-        mainScrollView.width
-
-    val viewportHeight =
-        mainScrollView.height
-
-    if (
-        viewportWidth <= 0 ||
-        viewportHeight <= 0
-    ) {
-
-        window.decorView.post {
+        fullscreenButton.setOnClickListener {
 
             if (isFullscreen) {
-                applyFullscreenPlayerSize()
-            }
-        }
-
-        return
-    }
-
-    try {
-
-        val params =
-            playerContainer.layoutParams
-
-        params.width =
-            viewportWidth
-
-        params.height =
-            viewportHeight
-
-        playerContainer.layoutParams =
-            params
-
-        mainScrollView.scrollTo(
-            0,
-            0
-        )
-
-        playerContainer.requestLayout()
-
-    } catch (
-        _: Exception
-    ) {
-    }
-}
-
-
-/* =========================================================
-   EXIT FULLSCREEN
-   ========================================================= */
-
-private fun exitFullscreen() {
-
-    if (!isFullscreen) {
-        return
-    }
-
-    isFullscreen =
-        false
-
-    handler.removeCallbacks(
-        hideControlsRunnable
-    )
-
-    /*
-     * IMPORTANT TV FIX
-     *
-     * TV-তে Portrait force করা হবে না।
-     *
-     * Mobile = Portrait
-     * TV = Landscape
-     */
-    requestedOrientation =
-        if (isAndroidTV) {
-
-            ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
-
-        } else {
-
-            ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
-        }
-
-    showSystemBars()
-
-    window.decorView.postDelayed({
-
-        if (!isFullscreen) {
-            restoreNormalLayout()
-        }
-
-    }, 250)
-}
-
-
-/* =========================================================
-   RESTORE NORMAL LAYOUT
-   ========================================================= */
-
-private fun restoreNormalLayout() {
-
-    if (isFullscreen) {
-        return
-    }
-
-    try {
-
-        val density =
-            resources.displayMetrics.density
-
-        val params =
-            playerContainer.layoutParams
-
-        params.width =
-            ViewGroup.LayoutParams.MATCH_PARENT
-
-        params.height =
-            (
-                normalPlayerHeight *
-                    density
-                ).toInt()
-
-        playerContainer.layoutParams =
-            params
-
-        headerLayout.visibility =
-            View.VISIBLE
-
-        currentChannelName.visibility =
-            View.VISIBLE
-
-        channelTitle.visibility =
-            View.VISIBLE
-
-        channelRecycler.visibility =
-            View.VISIBLE
-
-        footerLayout.visibility =
-            View.VISIBLE
-
-        bottomNavigation.visibility =
-            View.VISIBLE
-
-        searchBox.visibility =
-            if (searchWasVisible) {
-                View.VISIBLE
+                exitFullscreen()
             } else {
-                View.GONE
+                enterFullscreen()
             }
+        }
+    }
 
-        mainScrollView.isVerticalScrollBarEnabled =
-            true
+    /* =========================================================
+       ENTER FULLSCREEN
+       ========================================================= */
+
+    private fun enterFullscreen() {
+
+        if (isFullscreen) {
+            return
+        }
+
+        isFullscreen = true
+
+        searchWasVisible =
+            searchBox.visibility == View.VISIBLE
+
+        mainScrollView.scrollTo(0, 0)
+
+        mainScrollView.isVerticalScrollBarEnabled = false
 
         mainScrollView.overScrollMode =
             View.OVER_SCROLL_NEVER
 
-        mainScrollView.scrollTo(
-            0,
-            0
-        )
+        requestedOrientation =
+            ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
 
-        mainScrollView.post {
+        headerLayout.visibility = View.GONE
 
-            if (!isFinishing && !isDestroyed) {
+        searchBox.visibility = View.GONE
 
-                updateRecyclerHeight()
+        currentChannelName.visibility = View.GONE
 
-                mainScrollView.scrollTo(
-                    0,
-                    0
-                )
-            }
-        }
+        channelTitle.visibility = View.GONE
 
-        ViewCompat.requestApplyInsets(
-            bottomNavigation
-        )
+        channelRecycler.visibility = View.GONE
 
-        playerControls.visibility =
-            View.VISIBLE
+        footerLayout.visibility = View.GONE
 
-        showControlsTemporarily()
-
-        playerContainer.requestLayout()
-
-    } catch (
-        _: Exception
-    ) {
-    }
-}
-
-
-/* =========================================================
-   SYSTEM BARS
-   ========================================================= */
-
-private fun hideSystemBars() {
-
-    try {
-
-        val controller =
-            WindowCompat.getInsetsController(
-                window,
-                window.decorView
-            )
-
-        controller.hide(
-            WindowInsetsCompat.Type.systemBars()
-        )
-
-        controller.systemBarsBehavior =
-            WindowInsetsControllerCompat
-                .BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
-
-    } catch (
-        _: Exception
-    ) {
-    }
-}
-
-
-private fun showSystemBars() {
-
-    try {
-
-        val controller =
-            WindowCompat.getInsetsController(
-                window,
-                window.decorView
-            )
-
-        controller.show(
-            WindowInsetsCompat.Type.systemBars()
-        )
-
-        if (::bottomNavigation.isInitialized) {
-
-            ViewCompat.requestApplyInsets(
-                bottomNavigation
-            )
-        }
-
-    } catch (
-        _: Exception
-    ) {
-    }
-}
-
-
-/* =========================================================
-   CONFIGURATION
-   ========================================================= */
-
-override fun onConfigurationChanged(
-    newConfig: Configuration
-) {
-
-    super.onConfigurationChanged(newConfig)
-
-    window.decorView.post {
-
-        if (isFullscreen) {
-
-            /*
-             * Fullscreen সবসময় landscape।
-             */
-            if (
-                newConfig.orientation ==
-                Configuration.ORIENTATION_LANDSCAPE
-            ) {
-
-                hideSystemBars()
-
-                mainScrollView.isVerticalScrollBarEnabled =
-                    false
-
-                mainScrollView.overScrollMode =
-                    View.OVER_SCROLL_NEVER
-
-                mainScrollView.scrollTo(
-                    0,
-                    0
-                )
-
-                applyFullscreenPlayerSize()
-            }
-
-        } else {
-
-            /*
-             * TV-তে landscape normal mode-ও valid।
-             *
-             * তাই শুধু portrait হলে restore করার
-             * আগের logic রাখা হয়নি।
-             */
-            showSystemBars()
-
-            restoreNormalLayout()
-        }
-    }
-}
-
-
-/* =========================================================
-   BOTTOM MENU
-   ========================================================= */
-
-private fun setupBottomMenu() {
-
-    findViewById<View>(
-        R.id.menu_home
-    ).setOnClickListener {
-
-        if (isFullscreen) {
-
-            exitFullscreen()
-
-            return@setOnClickListener
-        }
-
-        mainScrollView.post {
-
-            mainScrollView.smoothScrollTo(
-                0,
-                0
-            )
-        }
-    }
-
-
-    findViewById<View>(
-        R.id.menu_notification
-    ).setOnClickListener {
-
-        /*
-         * আগের Toast-এর পরিবর্তে
-         * এখন আসল Notification খুলবে।
-         */
-        showNotificationDialog()
-    }
-
-
-    findViewById<View>(
-        R.id.menu_update
-    ).setOnClickListener {
-
-        openUpdateScreen()
-    }
-
-
-    findViewById<View>(
-        R.id.menu_channel
-    ).setOnClickListener {
-
-        if (isFullscreen) {
-
-            exitFullscreen()
-
-            return@setOnClickListener
-        }
-
-        channelRecycler.post {
-
-            mainScrollView.smoothScrollTo(
-                0,
-                channelRecycler.top
-            )
-
-            if (isAndroidTV) {
-                channelRecycler.requestFocus()
-            }
-        }
-    }
-}
-
-
-/* =========================================================
-   SOCIAL LINKS
-   ========================================================= */
-
-private fun setupSocialLinks() {
-
-    footerFacebook.setOnClickListener {
-
-        openUrl(
-            "https://www.facebook.com/royalcyber.7r"
-        )
-    }
-
-
-    footerYoutube.setOnClickListener {
-
-        openUrl(
-            "https://www.youtube.com/@rhmultimedia5712"
-        )
-    }
-
-
-    footerInstagram.setOnClickListener {
-
-        openUrl(
-            "https://www.instagram.com/crimeworld06266"
-        )
-    }
-
-
-    footerTiktok.setOnClickListener {
-
-        Toast.makeText(
-            this,
-            "TikTok link এখনো সেট করা হয়নি",
-            Toast.LENGTH_SHORT
-        ).show()
-    }
-}
-
-
-private fun openUrl(
-    url: String
-) {
-
-    try {
-
-        val intent =
-            Intent(
-                Intent.ACTION_VIEW,
-                Uri.parse(url)
-            )
-
-        startActivity(intent)
-
-    } catch (
-        _: ActivityNotFoundException
-    ) {
-
-        Toast.makeText(
-            this,
-            "Link খোলা যাচ্ছে না",
-            Toast.LENGTH_SHORT
-        ).show()
-    }
-}
-
-
-/* =========================================================
-   RESUME
-   ========================================================= */
-
-override fun onResume() {
-
-    super.onResume()
-
-    if (isFullscreen) {
+        bottomNavigation.visibility = View.GONE
 
         hideSystemBars()
+
+        playerControls.visibility = View.VISIBLE
+
+        handler.removeCallbacks(hideControlsRunnable)
 
         window.decorView.post {
 
@@ -2299,123 +1442,494 @@ override fun onResume() {
             }
         }
 
-    } else {
+        window.decorView.postDelayed({
 
-        if (::bottomNavigation.isInitialized) {
+            if (isFullscreen) {
+                applyFullscreenPlayerSize()
+            }
 
-            ViewCompat.requestApplyInsets(
-                bottomNavigation
-            )
-        }
+        }, 250)
     }
 
-    /*
-     * Activity ফিরে এলে player আবার চালু হবে।
-     * কিন্তু error state-এ অযথা নতুন stream request
-     * করা হবে না।
-     */
-    player?.let { exoPlayer ->
+    /* =========================================================
+       FULLSCREEN SIZE
+       ========================================================= */
+
+    private fun applyFullscreenPlayerSize() {
+
+        if (!isFullscreen) {
+            return
+        }
 
         if (
-            exoPlayer.playbackState ==
-            Player.STATE_IDLE
+            !::mainScrollView.isInitialized ||
+            !::playerContainer.isInitialized
         ) {
-
-            if (currentChannel != null) {
-                resumePlayback()
-            }
-
-        } else if (
-            exoPlayer.playbackState ==
-            Player.STATE_ENDED
-        ) {
-
-            if (currentChannel != null) {
-                resumePlayback()
-            }
-
-        } else if (
-            exoPlayer.playbackState ==
-            Player.STATE_READY
-        ) {
-
-            try {
-
-                exoPlayer.play()
-
-                updatePlayPauseButton(
-                    true
-                )
-
-            } catch (
-                _: Exception
-            ) {
-            }
+            return
         }
-    }
-}
 
+        val viewportWidth = mainScrollView.width
 
-/* =========================================================
-   PAUSE
-   ========================================================= */
+        val viewportHeight = mainScrollView.height
 
-override fun onPause() {
+        if (viewportWidth <= 0 || viewportHeight <= 0) {
 
-    try {
-        player?.pause()
-    } catch (
-        _: Exception
-    ) {
-    }
+            window.decorView.post {
 
-    super.onPause()
-}
+                if (isFullscreen) {
+                    applyFullscreenPlayerSize()
+                }
+            }
 
-
-/* =========================================================
-   DESTROY
-   ========================================================= */
-
-override fun onDestroy() {
-
-    handler.removeCallbacksAndMessages(
-        null
-    )
-
-    try {
-
-        playerView.player =
-            null
-
-    } catch (
-        _: Exception
-    ) {
-    }
-
-    try {
-
-        player?.release()
-
-    } catch (
-        _: Exception
-    ) {
-    }
-
-    player = null
-
-    if (
-        ::channelAdapter.isInitialized
-    ) {
+            return
+        }
 
         try {
-            channelAdapter.shutdown()
-        } catch (
-            _: Exception
-        ) {
+
+            val params = playerContainer.layoutParams
+
+            params.width = viewportWidth
+
+            params.height = viewportHeight
+
+            playerContainer.layoutParams = params
+
+            mainScrollView.scrollTo(0, 0)
+
+            playerContainer.requestLayout()
+
+        } catch (_: Exception) {
         }
     }
 
-    super.onDestroy()
-  }
+    /* =========================================================
+       EXIT FULLSCREEN
+       ========================================================= */
+
+    private fun exitFullscreen() {
+
+        if (!isFullscreen) {
+            return
+        }
+
+        isFullscreen = false
+
+        handler.removeCallbacks(hideControlsRunnable)
+
+        requestedOrientation =
+            if (isAndroidTV) {
+
+                ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
+
+            } else {
+
+                ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
+            }
+
+        showSystemBars()
+
+        window.decorView.postDelayed({
+
+            if (!isFullscreen) {
+                restoreNormalLayout()
+            }
+
+        }, 250)
+    }
+
+    /* =========================================================
+       RESTORE NORMAL LAYOUT
+       ========================================================= */
+
+    private fun restoreNormalLayout() {
+
+        if (isFullscreen) {
+            return
+        }
+
+        try {
+
+            val density = resources.displayMetrics.density
+
+            val params = playerContainer.layoutParams
+
+            params.width =
+                ViewGroup.LayoutParams.MATCH_PARENT
+
+            params.height =
+                (normalPlayerHeight * density).toInt()
+
+            playerContainer.layoutParams = params
+
+            headerLayout.visibility = View.VISIBLE
+
+            currentChannelName.visibility = View.VISIBLE
+
+            channelTitle.visibility = View.VISIBLE
+
+            channelRecycler.visibility = View.VISIBLE
+
+            footerLayout.visibility = View.VISIBLE
+
+            bottomNavigation.visibility = View.VISIBLE
+
+            searchBox.visibility =
+                if (searchWasVisible) {
+                    View.VISIBLE
+                } else {
+                    View.GONE
+                }
+
+            mainScrollView.isVerticalScrollBarEnabled = true
+
+            mainScrollView.overScrollMode =
+                View.OVER_SCROLL_NEVER
+
+            mainScrollView.scrollTo(0, 0)
+
+            mainScrollView.post {
+
+                if (!isFinishing && !isDestroyed) {
+
+                    updateRecyclerHeight()
+
+                    mainScrollView.scrollTo(0, 0)
+                }
+            }
+
+            ViewCompat.requestApplyInsets(bottomNavigation)
+
+            playerControls.visibility = View.VISIBLE
+
+            showControlsTemporarily()
+
+            playerContainer.requestLayout()
+
+        } catch (_: Exception) {
+        }
+    }
+
+    /* =========================================================
+       SYSTEM BARS
+       ========================================================= */
+
+    private fun hideSystemBars() {
+
+        try {
+
+            val controller =
+                WindowCompat.getInsetsController(
+                    window,
+                    window.decorView
+                )
+
+            controller.hide(
+                WindowInsetsCompat.Type.systemBars()
+            )
+
+            controller.systemBarsBehavior =
+                WindowInsetsControllerCompat
+                    .BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+
+        } catch (_: Exception) {
+        }
+    }
+
+    private fun showSystemBars() {
+
+        try {
+
+            val controller =
+                WindowCompat.getInsetsController(
+                    window,
+                    window.decorView
+                )
+
+            controller.show(
+                WindowInsetsCompat.Type.systemBars()
+            )
+
+            if (::bottomNavigation.isInitialized) {
+
+                ViewCompat.requestApplyInsets(
+                    bottomNavigation
+                )
+            }
+
+        } catch (_: Exception) {
+        }
+    }
+
+    /* =========================================================
+       CONFIGURATION
+       ========================================================= */
+
+    override fun onConfigurationChanged(
+        newConfig: Configuration
+    ) {
+
+        super.onConfigurationChanged(newConfig)
+
+        window.decorView.post {
+
+            if (isFullscreen) {
+
+                if (
+                    newConfig.orientation ==
+                    Configuration.ORIENTATION_LANDSCAPE
+                ) {
+
+                    hideSystemBars()
+
+                    mainScrollView.isVerticalScrollBarEnabled =
+                        false
+
+                    mainScrollView.overScrollMode =
+                        View.OVER_SCROLL_NEVER
+
+                    mainScrollView.scrollTo(0, 0)
+
+                    applyFullscreenPlayerSize()
+                }
+
+            } else {
+
+                showSystemBars()
+
+                restoreNormalLayout()
+            }
+        }
+    }
+
+    /* =========================================================
+       BOTTOM MENU
+       ========================================================= */
+
+    private fun setupBottomMenu() {
+
+        findViewById<View>(
+            R.id.menu_home
+        ).setOnClickListener {
+
+            if (isFullscreen) {
+
+                exitFullscreen()
+
+                return@setOnClickListener
+            }
+
+            mainScrollView.post {
+
+                mainScrollView.smoothScrollTo(0, 0)
+            }
+        }
+
+        findViewById<View>(
+            R.id.menu_notification
+        ).setOnClickListener {
+
+            showNotificationDialog()
+        }
+
+        findViewById<View>(
+            R.id.menu_update
+        ).setOnClickListener {
+
+            openUpdateScreen()
+        }
+
+        findViewById<View>(
+            R.id.menu_channel
+        ).setOnClickListener {
+
+            if (isFullscreen) {
+
+                exitFullscreen()
+
+                return@setOnClickListener
+            }
+
+            channelRecycler.post {
+
+                mainScrollView.smoothScrollTo(
+                    0,
+                    channelRecycler.top
+                )
+
+                if (isAndroidTV) {
+                    channelRecycler.requestFocus()
+                }
+            }
+        }
+    }
+
+    /* =========================================================
+       SOCIAL LINKS
+       ========================================================= */
+
+    private fun setupSocialLinks() {
+
+        footerFacebook.setOnClickListener {
+
+            openUrl(
+                "https://www.facebook.com/royalcyber.7r"
+            )
+        }
+
+        footerYoutube.setOnClickListener {
+
+            openUrl(
+                "https://www.youtube.com/@rhmultimedia5712"
+            )
+        }
+
+        footerInstagram.setOnClickListener {
+
+            openUrl(
+                "https://www.instagram.com/crimeworld06266"
+            )
+        }
+
+        footerTiktok.setOnClickListener {
+
+            Toast.makeText(
+                this,
+                "TikTok link এখনো সেট করা হয়নি",
+                Toast.LENGTH_SHORT
+            ).show()
+        }
+    }
+
+    /* =========================================================
+       OPEN URL
+       ========================================================= */
+
+    private fun openUrl(url: String) {
+
+        try {
+
+            val intent = Intent(
+                Intent.ACTION_VIEW,
+                Uri.parse(url)
+            )
+
+            startActivity(intent)
+
+        } catch (_: ActivityNotFoundException) {
+
+            Toast.makeText(
+                this,
+                "Link খোলা যাচ্ছে না",
+                Toast.LENGTH_SHORT
+            ).show()
+        }
+    }
+
+    /* =========================================================
+       RESUME
+       ========================================================= */
+
+    override fun onResume() {
+
+        super.onResume()
+
+        if (isFullscreen) {
+
+            hideSystemBars()
+
+            window.decorView.post {
+
+                if (isFullscreen) {
+                    applyFullscreenPlayerSize()
+                }
+            }
+
+        } else {
+
+            if (::bottomNavigation.isInitialized) {
+
+                ViewCompat.requestApplyInsets(
+                    bottomNavigation
+                )
+            }
+        }
+
+        player?.let { exoPlayer ->
+
+            if (
+                exoPlayer.playbackState == Player.STATE_IDLE
+            ) {
+
+                if (currentChannel != null) {
+                    resumePlayback()
+                }
+
+            } else if (
+                exoPlayer.playbackState == Player.STATE_ENDED
+            ) {
+
+                if (currentChannel != null) {
+                    resumePlayback()
+                }
+
+            } else if (
+                exoPlayer.playbackState == Player.STATE_READY
+            ) {
+
+                try {
+
+                    exoPlayer.play()
+
+                    updatePlayPauseButton(true)
+
+                } catch (_: Exception) {
+                }
+            }
+        }
+    }
+
+    /* =========================================================
+       PAUSE
+       ========================================================= */
+
+    override fun onPause() {
+
+        try {
+            player?.pause()
+        } catch (_: Exception) {
+        }
+
+        super.onPause()
+    }
+
+    /* =========================================================
+       DESTROY
+       ========================================================= */
+
+    override fun onDestroy() {
+
+        handler.removeCallbacksAndMessages(null)
+
+        try {
+            playerView.player = null
+        } catch (_: Exception) {
+        }
+
+        try {
+            player?.release()
+        } catch (_: Exception) {
+        }
+
+        player = null
+
+        if (::channelAdapter.isInitialized) {
+
+            try {
+                channelAdapter.shutdown()
+            } catch (_: Exception) {
+            }
+        }
+
+        super.onDestroy()
+    }
 }
