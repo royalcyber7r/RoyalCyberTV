@@ -6,6 +6,7 @@ import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.content.pm.PackageManager
 import android.content.res.Configuration
+import android.graphics.BitmapFactory
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
@@ -43,7 +44,25 @@ import androidx.recyclerview.widget.RecyclerView
 
 import org.json.JSONArray
 
+import java.net.HttpURLConnection
+import java.net.URL
+import java.util.concurrent.ConcurrentHashMap
+
 class MainActivity : AppCompatActivity() {
+
+    // ---------------------------------------------------------
+    // OTT DATA MODEL
+    // ---------------------------------------------------------
+
+    data class OttPlatform(
+        val name: String,
+        val logo: String,
+        val url: String
+    )
+
+    // ---------------------------------------------------------
+    // VIEWS
+    // ---------------------------------------------------------
 
     private lateinit var mainScrollView: ScrollView
     private lateinit var headerLayout: View
@@ -121,11 +140,16 @@ class MainActivity : AppCompatActivity() {
 
     // ---------------------------------------------------------
     // URL SETTINGS
-    // এখানে URL পরিবর্তন করলেই হবে।
     // ---------------------------------------------------------
 
     private val baseMovieSite =
         "https://7pcc2y.movielinkbd.de"
+
+    private val channelsJsonUrl =
+        "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/assets/channels.json"
+
+    private val ottJsonUrl =
+        "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/assets/ott-platform.json"
 
     private val exploreUrls = linkedMapOf(
         "Live TV" to "",
@@ -138,16 +162,8 @@ class MainActivity : AppCompatActivity() {
         "Music" to ""
     )
 
-    private val ottUrls = linkedMapOf(
-        "Netflix" to "",
-        "Hoichoi" to "",
-        "Chorki" to "",
-        "Prime Video" to "",
-        "Hotstar" to "",
-        "Zee5" to "",
-        "Bongo" to "",
-        "JioHotstar" to ""
-    )
+    // OTT URL এখন JSON থেকে আসবে।
+    // এখানে আর OTT URL ফাঁকা Map ব্যবহার করা হচ্ছে না।
 
     private val recentUrls = linkedMapOf(
         "Movie" to "",
@@ -217,6 +233,10 @@ class MainActivity : AppCompatActivity() {
 
     private val handlerUpdateDelay = 1500L
 
+    // লোগো ক্যাশ
+    private val ottLogoCache =
+        ConcurrentHashMap<String, android.graphics.Bitmap>()
+
     // ---------------------------------------------------------
     // ON CREATE
     // ---------------------------------------------------------
@@ -238,7 +258,9 @@ class MainActivity : AppCompatActivity() {
         setupSocialLinks()
 
         showHomePage()
+
         loadChannelsFromJson()
+        loadOttPlatforms()
 
         mainScrollView.post {
             updateRecyclerHeight()
@@ -306,12 +328,19 @@ class MainActivity : AppCompatActivity() {
         }
 
         buildCardRows(exploreContainer, exploreUrls, 2)
-        buildCardRows(ottContainer, ottUrls, 2)
+
+        // OTT JSON থেকে আলাদাভাবে তৈরি হবে।
+        ottContainer.removeAllViews()
+
         buildCardRows(recentContainer, recentUrls, 2)
 
         buildChipRows(genresContainer, genreUrls)
         buildChipRows(languagesContainer, languageUrls)
     }
+
+    // ---------------------------------------------------------
+    // NORMAL CARD ROWS
+    // ---------------------------------------------------------
 
     private fun buildCardRows(
         container: LinearLayout,
@@ -384,6 +413,273 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    // ---------------------------------------------------------
+    // OTT JSON LOADER
+    // ---------------------------------------------------------
+
+    private fun loadOttPlatforms() {
+        Thread {
+            var connection: HttpURLConnection? = null
+
+            try {
+                connection =
+                    URL(ottJsonUrl).openConnection() as HttpURLConnection
+
+                connection.requestMethod = "GET"
+                connection.connectTimeout = 15000
+                connection.readTimeout = 15000
+                connection.useCaches = false
+                connection.setRequestProperty(
+                    "User-Agent",
+                    "ROYALCYBER-TV-Android"
+                )
+
+                val responseCode = connection.responseCode
+
+                if (responseCode !in 200..299) {
+                    throw Exception("HTTP $responseCode")
+                }
+
+                val jsonText = connection.inputStream
+                    .bufferedReader()
+                    .use { it.readText() }
+
+                val jsonArray = JSONArray(jsonText)
+                val platforms = mutableListOf<OttPlatform>()
+
+                for (i in 0 until jsonArray.length()) {
+                    val item = jsonArray.optJSONObject(i) ?: continue
+
+                    val name = item.optString("name").trim()
+                    val logo = item.optString("logo").trim()
+                    val url = item.optString("url").trim()
+
+                    if (name.isNotBlank()) {
+                        platforms.add(
+                            OttPlatform(
+                                name = name,
+                                logo = logo,
+                                url = url
+                            )
+                        )
+                    }
+                }
+
+                runOnUiThread {
+                    if (isFinishing || isDestroyed) return@runOnUiThread
+
+                    buildOttPlatformRows(platforms)
+                }
+
+            } catch (e: Exception) {
+                runOnUiThread {
+                    if (!isFinishing && !isDestroyed) {
+                        ottContainer.removeAllViews()
+
+                        val message = TextView(this).apply {
+                            text = "OTT Platform লোড করা যাচ্ছে না"
+                            textSize = 13f
+                            setTextColor(Color.LTGRAY)
+                            gravity = Gravity.CENTER
+                            setPadding(
+                                dp(12),
+                                dp(18),
+                                dp(12),
+                                dp(18)
+                            )
+                        }
+
+                        ottContainer.addView(message)
+                    }
+                }
+            } finally {
+                connection?.disconnect()
+            }
+        }.start()
+    }
+
+    // ---------------------------------------------------------
+    // BUILD OTT CARDS
+    // ---------------------------------------------------------
+
+    private fun buildOttPlatformRows(
+        platforms: List<OttPlatform>
+    ) {
+        ottContainer.removeAllViews()
+
+        if (platforms.isEmpty()) {
+            val emptyText = TextView(this).apply {
+                text = "কোনো OTT Platform পাওয়া যায়নি"
+                setTextColor(Color.LTGRAY)
+                textSize = 13f
+                gravity = Gravity.CENTER
+                setPadding(dp(10), dp(15), dp(10), dp(15))
+            }
+
+            ottContainer.addView(emptyText)
+            return
+        }
+
+        platforms.chunked(2).forEach { rowItems ->
+
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER
+                layoutParams = LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT
+                )
+            }
+
+            rowItems.forEach { platform ->
+
+                val card = LinearLayout(this).apply {
+                    orientation = LinearLayout.VERTICAL
+                    gravity = Gravity.CENTER
+                    setPadding(
+                        dp(8),
+                        dp(10),
+                        dp(8),
+                        dp(10)
+                    )
+
+                    background = roundedBackground(
+                        Color.rgb(25, 39, 61),
+                        dp(10).toFloat()
+                    )
+
+                    isClickable = true
+                    isFocusable = true
+                    isFocusableInTouchMode = !isAndroidTV
+                    contentDescription = platform.name
+
+                    setOnClickListener {
+                        openConfiguredUrl(
+                            platform.url,
+                            platform.name
+                        )
+                    }
+                }
+
+                val logoView = ImageView(this).apply {
+                    scaleType = ImageView.ScaleType.FIT_CENTER
+                    setBackgroundColor(Color.TRANSPARENT)
+                    contentDescription = "${platform.name} logo"
+                }
+
+                val logoParams = LinearLayout.LayoutParams(
+                    dp(55),
+                    dp(55)
+                ).apply {
+                    gravity = Gravity.CENTER
+                    bottomMargin = dp(6)
+                }
+
+                card.addView(logoView, logoParams)
+
+                val nameView = TextView(this).apply {
+                    text = platform.name
+                    gravity = Gravity.CENTER
+                    textSize = 14f
+                    setTextColor(Color.WHITE)
+                    typeface = Typeface.DEFAULT_BOLD
+                    maxLines = 2
+                }
+
+                card.addView(
+                    nameView,
+                    LinearLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                        ViewGroup.LayoutParams.WRAP_CONTENT
+                    )
+                )
+
+                val params = LinearLayout.LayoutParams(
+                    0,
+                    dp(112),
+                    1f
+                ).apply {
+                    setMargins(dp(5), dp(5), dp(5), dp(5))
+                }
+
+                row.addView(card, params)
+
+                if (platform.logo.isNotBlank()) {
+                    loadOttLogo(platform.logo, logoView)
+                }
+            }
+
+            if (rowItems.size < 2) {
+                row.addView(
+                    View(this),
+                    LinearLayout.LayoutParams(0, dp(112), 1f)
+                )
+            }
+
+            ottContainer.addView(row)
+        }
+    }
+
+    // ---------------------------------------------------------
+    // LOAD OTT LOGO
+    // ---------------------------------------------------------
+
+    private fun loadOttLogo(
+        imageUrl: String,
+        imageView: ImageView
+    ) {
+        val cached = ottLogoCache[imageUrl]
+
+        if (cached != null) {
+            imageView.setImageBitmap(cached)
+            return
+        }
+
+        Thread {
+            var connection: HttpURLConnection? = null
+
+            try {
+                connection =
+                    URL(imageUrl).openConnection() as HttpURLConnection
+
+                connection.connectTimeout = 10000
+                connection.readTimeout = 10000
+                connection.instanceFollowRedirects = true
+                connection.setRequestProperty(
+                    "User-Agent",
+                    "Mozilla/5.0"
+                )
+
+                if (connection.responseCode !in 200..299) {
+                    throw Exception("Logo HTTP error")
+                }
+
+                val bitmap = connection.inputStream.use {
+                    BitmapFactory.decodeStream(it)
+                }
+
+                if (bitmap != null) {
+                    ottLogoCache[imageUrl] = bitmap
+
+                    runOnUiThread {
+                        if (!isFinishing && !isDestroyed) {
+                            imageView.setImageBitmap(bitmap)
+                        }
+                    }
+                }
+
+            } catch (_: Exception) {
+                // Logo না পাওয়া গেলে শুধু নাম দেখাবে।
+            } finally {
+                connection?.disconnect()
+            }
+        }.start()
+    }
+
+    // ---------------------------------------------------------
+    // CHIP ROWS
+    // ---------------------------------------------------------
+
     private fun buildChipRows(
         container: LinearLayout,
         items: Map<String, String>
@@ -450,6 +746,10 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    // ---------------------------------------------------------
+    // COMMON HELPERS
+    // ---------------------------------------------------------
+
     private fun roundedBackground(
         color: Int,
         radius: Float
@@ -464,7 +764,10 @@ class MainActivity : AppCompatActivity() {
         return (value * resources.displayMetrics.density).toInt()
     }
 
-    private fun openConfiguredUrl(url: String, title: String) {
+    private fun openConfiguredUrl(
+        url: String,
+        title: String
+    ) {
         if (url.isBlank()) {
             Toast.makeText(
                 this,
@@ -530,13 +833,11 @@ class MainActivity : AppCompatActivity() {
 
     private fun loadChannelsFromJson() {
         Thread {
-            try {
-                val url = java.net.URL(
-                    "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/assets/channels.json"
-                )
+            var connection: HttpURLConnection? = null
 
-                val connection =
-                    url.openConnection() as java.net.HttpURLConnection
+            try {
+                connection =
+                    URL(channelsJsonUrl).openConnection() as HttpURLConnection
 
                 connection.requestMethod = "GET"
                 connection.connectTimeout = 10000
@@ -552,8 +853,6 @@ class MainActivity : AppCompatActivity() {
                 val jsonText = connection.inputStream
                     .bufferedReader()
                     .use { it.readText() }
-
-                connection.disconnect()
 
                 val jsonArray = JSONArray(jsonText)
                 val loadedChannels = mutableListOf<Channel>()
@@ -603,6 +902,8 @@ class MainActivity : AppCompatActivity() {
                         ).show()
                     }
                 }
+            } finally {
+                connection?.disconnect()
             }
         }.start()
     }
@@ -1328,7 +1629,6 @@ class MainActivity : AppCompatActivity() {
             headerLayout.visibility = View.VISIBLE
             bottomNavigation.visibility = View.VISIBLE
 
-            // Home এবং Live TV-এর Visibility আলাদা রাখা হচ্ছে।
             if (liveTvPage.visibility == View.VISIBLE) {
                 homePage.visibility = View.GONE
                 liveTvPage.visibility = View.VISIBLE
@@ -1626,6 +1926,8 @@ class MainActivity : AppCompatActivity() {
         }
 
         player = null
+
+        ottLogoCache.clear()
 
         if (::channelAdapter.isInitialized) {
             try {
