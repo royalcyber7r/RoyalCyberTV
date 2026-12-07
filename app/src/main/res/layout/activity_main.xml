@@ -1,102 +1,617 @@
+
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/root_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#080808" android:fitsSystemWindows="true">
-<ScrollView android:id="@+id/main_scroll_view" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:background="#080808" android:overScrollMode="never">
-<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#080808">
-<LinearLayout android:id="@+id/header_layout" android:layout_width="match_parent" android:layout_height="68dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="10dp" android:background="#111111">
-<ImageView android:id="@+id/app_logo" android:layout_width="46dp" android:layout_height="46dp" android:layout_marginEnd="9dp" android:src="@drawable/royalcyber_logo" android:scaleType="fitCenter" android:contentDescription="RoyalCyberTV Logo"/>
-<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ROYALCYBER" android:textColor="#D9B45B" android:textSize="20sp" android:textStyle="bold"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PREMIUM ENTERTAINMENT" android:textColor="#999999" android:textSize="9sp" android:letterSpacing="0.12"/>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#080A10"
+    android:fitsSystemWindows="true">
+
+    <ScrollView
+        android:id="@+id/main_scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:background="#080A10"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#080A10">
+
+            <!-- HEADER -->
+            <LinearLayout
+                android:id="@+id/header_layout"
+                android:layout_width="match_parent"
+                android:layout_height="66dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingStart="14dp"
+                android:paddingEnd="8dp"
+                android:background="#111622">
+
+                <ImageView
+                    android:id="@+id/app_logo"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:layout_marginEnd="10dp"
+                    android:src="@drawable/royalcyber_logo"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="RoyalCyberTV Logo" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="ROYALCYBER TV"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:singleLine="true" />
+
+                <ImageButton
+                    android:id="@+id/search_button"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@android:color/transparent"
+                    android:src="@android:drawable/ic_menu_search"
+                    android:tint="#FFFFFF"
+                    android:padding="10dp"
+                    android:contentDescription="Search"
+                    android:focusable="true" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/search_box"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_margin="12dp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:hint="Search Channel..."
+                android:textColor="#FFFFFF"
+                android:textColorHint="#9299A8"
+                android:textSize="15sp"
+                android:singleLine="true"
+                android:background="#202838"
+                android:visibility="gone" />
+
+            <!-- HOME PAGE -->
+            <LinearLayout
+                android:id="@+id/home_page"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="18dp">
+
+                <!-- HERO -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="230dp"
+                    android:orientation="vertical"
+                    android:gravity="bottom"
+                    android:padding="22dp"
+                    android:layout_margin="12dp"
+                    android:background="#172B4D">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ROYALCYBER TV"
+                        android:textColor="#72B7FF"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.12" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Your World of Entertainment"
+                        android:textColor="#FFFFFF"
+                        android:textSize="29sp"
+                        android:textStyle="bold"
+                        android:maxLines="2" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Live TV, Movies, Web Series and more"
+                        android:textColor="#D8E5F8"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/explore_live_button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="46dp"
+                        android:layout_marginTop="16dp"
+                        android:gravity="center"
+                        android:paddingStart="22dp"
+                        android:paddingEnd="22dp"
+                        android:text="▶  Explore Live TV"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:background="#1769E0"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+
+                <!-- EXPLORE -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="10dp"
+                    android:text="Explore"
+                    android:textColor="#FFFFFF"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/explore_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp" />
+
+                <!-- OTT PLATFORMS -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingTop="24dp"
+                    android:paddingBottom="10dp"
+                    android:text="OTT Platform"
+                    android:textColor="#FFFFFF"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/ott_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp" />
+
+                <!-- RECENT POSTS -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingTop="24dp"
+                    android:paddingBottom="10dp"
+                    android:text="Recent Post"
+                    android:textColor="#FFFFFF"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/recent_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp" />
+
+                <!-- GENRES -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingTop="26dp"
+                    android:paddingBottom="4dp"
+                    android:text="Genres · 24"
+                    android:textColor="#FFFFFF"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/genres_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp" />
+
+                <!-- LANGUAGES -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingTop="24dp"
+                    android:paddingBottom="4dp"
+                    android:text="Languages · 26"
+                    android:textColor="#FFFFFF"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/languages_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp" />
+
+                <!-- NOTE -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="14dp"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:background="#182235">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="If Note"
+                        android:textColor="#72B7FF"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        android:text="App কর্তৃপক্ষের নোটিশ ও গুরুত্বপূর্ণ তথ্য এখানে প্রকাশ করা হবে।"
+                        android:textColor="#D5DCE8"
+                        android:textSize="14sp" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- LIVE TV PAGE -->
+            <LinearLayout
+                android:id="@+id/live_tv_page"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <FrameLayout
+                    android:id="@+id/player_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="220dp"
+                    android:background="#000000">
+
+                    <androidx.media3.ui.PlayerView
+                        android:id="@+id/player_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#000000"
+                        android:keepScreenOn="true"
+                        app:use_controller="false"
+                        app:show_buffering="when_playing"
+                        app:resize_mode="fit" />
+
+                    <FrameLayout
+                        android:id="@+id/player_controls"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@android:color/transparent">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:gravity="center"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/rewind_button"
+                                android:layout_width="65dp"
+                                android:layout_height="65dp"
+                                android:gravity="center"
+                                android:text="↶ 10"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold"
+                                android:clickable="true"
+                                android:focusable="true" />
+
+                            <TextView
+                                android:id="@+id/play_pause_button"
+                                android:layout_width="76dp"
+                                android:layout_height="76dp"
+                                android:gravity="center"
+                                android:text="▶"
+                                android:textColor="#FFFFFF"
+                                android:textSize="38sp"
+                                android:clickable="true"
+                                android:focusable="true" />
+
+                            <TextView
+                                android:id="@+id/forward_button"
+                                android:layout_width="65dp"
+                                android:layout_height="65dp"
+                                android:gravity="center"
+                                android:text="↷ 10"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold"
+                                android:clickable="true"
+                                android:focusable="true" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/live_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="bottom|start"
+                            android:layout_marginStart="18dp"
+                            android:layout_marginBottom="17dp"
+                            android:text="● LIVE"
+                            android:textColor="#FFFFFF"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <ImageButton
+                            android:id="@+id/fullscreen_button"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_gravity="bottom|end"
+                            android:background="@android:color/transparent"
+                            android:src="@drawable/exo_styled_controls_fullscreen_enter"
+                            android:tint="#FFFFFF"
+                            android:padding="9dp"
+                            android:contentDescription="Fullscreen"
+                            android:clickable="true"
+                            android:focusable="true" />
+                    </FrameLayout>
+                </FrameLayout>
+
+                <LinearLayout
+                    android:id="@+id/current_channel_panel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="22dp"
+                    android:paddingTop="15dp"
+                    android:paddingEnd="20dp"
+                    android:paddingBottom="15dp"
+                    android:background="#111622">
+
+                    <TextView
+                        android:id="@+id/current_channel_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Select a Channel"
+                        android:textColor="#FFFFFF"
+                        android:textSize="23sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Live"
+                        android:textColor="#FF3333"
+                        android:textSize="15sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/channel_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="18dp"
+                    android:paddingTop="22dp"
+                    android:paddingBottom="12dp"
+                    android:text="Live TV Channels"
+                    android:textColor="#FFFFFF"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/channel_recycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingBottom="15dp"
+                    android:clipToPadding="false"
+                    android:overScrollMode="never" />
+
+            </LinearLayout>
+
+            <!-- FOOTER -->
+            <LinearLayout
+                android:id="@+id/footer_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="155dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="16dp"
+                android:background="#111622">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Follow Us"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/footer_facebook"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:layout_margin="10dp"
+                        android:src="@drawable/ic_facebook"
+                        android:contentDescription="Facebook"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <ImageView
+                        android:id="@+id/footer_youtube"
+                        android:layout_width="40dp"
+                        android:layout_height="38dp"
+                        android:layout_margin="10dp"
+                        android:src="@drawable/ic_youtube"
+                        android:contentDescription="YouTube"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <ImageView
+                        android:id="@+id/footer_instagram"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:layout_margin="10dp"
+                        android:src="@drawable/ic_instagram"
+                        android:contentDescription="Instagram"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <ImageView
+                        android:id="@+id/footer_tiktok"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:layout_margin="10dp"
+                        android:src="@drawable/ic_tiktok"
+                        android:contentDescription="TikTok"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="© ROYALCYBER TV"
+                    android:textColor="#8993A5"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- BOTTOM NAVIGATION -->
+    <LinearLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#111622"
+        android:elevation="12dp"
+        android:fitsSystemWindows="true">
+
+        <LinearLayout
+            android:id="@+id/menu_home"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⌂"
+                android:textColor="#FFFFFF"
+                android:textSize="27sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/menu_notification"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="♟"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alert"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/menu_update"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⟳"
+                android:textColor="#FFFFFF"
+                android:textSize="27sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Update"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/menu_channel"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="▶"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Channel"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
 </LinearLayout>
-<ImageButton android:id="@+id/search_button" android:layout_width="46dp" android:layout_height="46dp" android:background="@android:color/transparent" android:src="@android:drawable/ic_menu_search" android:tint="#D9B45B" android:padding="10dp" android:contentDescription="Search"/>
-</LinearLayout>
-<EditText android:id="@+id/search_box" android:layout_width="match_parent" android:layout_height="48dp" android:layout_margin="12dp" android:paddingStart="15dp" android:hint="Search Movies, Series..." android:textColor="#FFFFFF" android:textColorHint="#888888" android:singleLine="true" android:background="#202020" android:visibility="gone"/>
-<LinearLayout android:id="@+id/hero_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="14dp" android:orientation="vertical" android:padding="20dp" android:background="#19140C">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ROYALCYBER TV" android:textColor="#D9B45B" android:textSize="14sp" android:textStyle="bold"/>
-<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Your World of&#10;Entertainment" android:textColor="#FFFFFF" android:textSize="29sp" android:textStyle="bold"/>
-<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:text="Live TV • Movies • Web Series" android:textColor="#BDBDBD" android:textSize="15sp"/>
-<TextView android:id="@+id/premium_experience_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17dp" android:padding="12dp" android:text="PREMIUM EXPERIENCE" android:textColor="#111111" android:textSize="12sp" android:textStyle="bold" android:background="#D9B45B" android:clickable="true" android:focusable="true"/>
-</LinearLayout>
-<!-- Hidden legacy player views retain IDs for existing MainActivity references; no player is shown on Home -->
-<FrameLayout android:id="@+id/player_container" android:layout_width="1dp" android:layout_height="1dp" android:visibility="gone">
-<androidx.media3.ui.PlayerView android:id="@+id/player_view" android:layout_width="match_parent" android:layout_height="match_parent" app:use_controller="false" app:show_buffering="when_playing" app:resize_mode="fit"/>
-<FrameLayout android:id="@+id/player_controls" android:layout_width="match_parent" android:layout_height="match_parent">
-<TextView android:id="@+id/rewind_button" android:layout_width="1dp" android:layout_height="1dp" android:text=""/>
-<TextView android:id="@+id/play_pause_button" android:layout_width="1dp" android:layout_height="1dp" android:text=""/>
-<TextView android:id="@+id/forward_button" android:layout_width="1dp" android:layout_height="1dp" android:text=""/>
-<TextView android:id="@+id/live_text" android:layout_width="1dp" android:layout_height="1dp" android:text=""/>
-<ImageButton android:id="@+id/fullscreen_button" android:layout_width="1dp" android:layout_height="1dp" android:src="@android:drawable/ic_menu_view" android:contentDescription="Fullscreen"/>
-</FrameLayout></FrameLayout>
-<TextView android:id="@+id/current_channel_name" android:layout_width="1dp" android:layout_height="1dp" android:visibility="gone" android:text="ROYALCYBER TV"/>
-<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="22dp" android:paddingBottom="8dp">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EXPLORE" android:textColor="#D9B45B" android:textSize="12sp" android:textStyle="bold"/>
-<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Browse Entertainment" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="8dp" android:paddingEnd="8dp"><LinearLayout android:id="@+id/category_live" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📺" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="LIVE TV" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/category_movies" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎬" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="MOVIE" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/category_series" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🍿" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="WEB SERIES" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/category_romance" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💕" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="ROMANCE" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="8dp" android:paddingEnd="8dp"><LinearLayout android:id="@+id/category_kids" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🧸" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="KIDS" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/category_wwe" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🥊" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="WWE" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/category_anime" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎌" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="ANIME" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/category_music" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎵" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="MUSIC" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="22dp" android:paddingBottom="8dp">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OTT PLATFORM" android:textColor="#D9B45B" android:textSize="12sp" android:textStyle="bold"/>
-<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Watch Your Favourite Platforms" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
-</LinearLayout><HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none"><LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="8dp"><LinearLayout android:id="@+id/platform_netflix" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NETFLIX" android:textColor="#E50914" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout><LinearLayout android:id="@+id/platform_hoichoi" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HOICHOI" android:textColor="#F5A623" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout><LinearLayout android:id="@+id/platform_chorki" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CHORKI" android:textColor="#E85D75" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout><LinearLayout android:id="@+id/platform_prime_video" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PRIME VIDEO" android:textColor="#38A8E8" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout><LinearLayout android:id="@+id/platform_hotstar" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HOTSTAR" android:textColor="#6D5CE7" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout><LinearLayout android:id="@+id/platform_zee5" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ZEE5" android:textColor="#8B5CF6" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout><LinearLayout android:id="@+id/platform_bongo" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BONGO" android:textColor="#F5A623" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout><LinearLayout android:id="@+id/platform_jiohotstar" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="JIOHOTSTAR" android:textColor="#4D8BFF" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout><LinearLayout android:id="@+id/platform_bioscope" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BIOSCOPE" android:textColor="#EAC15C" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout><LinearLayout android:id="@+id/platform_toffee" android:layout_width="125dp" android:layout_height="92dp" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="#202020" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TOFFEE" android:textColor="#FFB52E" android:textSize="16sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Movies &amp; Series" android:textColor="#AAAAAA" android:textSize="10sp"/></LinearLayout></LinearLayout></HorizontalScrollView><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="22dp" android:paddingBottom="8dp">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RECENT POST" android:textColor="#D9B45B" android:textSize="12sp" android:textStyle="bold"/>
-<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Latest Entertainment" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="8dp" android:paddingEnd="8dp"><LinearLayout android:id="@+id/recent_movies" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎬" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="MOVIE" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/recent_series" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🍿" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="WEB SERIES" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/recent_romance" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💕" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="ROMANCE" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/recent_kids" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🧸" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="KIDS" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="8dp" android:paddingEnd="8dp"><LinearLayout android:id="@+id/recent_wwe" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🥊" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="WWE" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/recent_anime" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎌" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="ANIME" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:id="@+id/recent_music" android:layout_width="0dp" android:layout_height="82dp" android:layout_weight="1" android:layout_margin="4dp" android:orientation="vertical" android:gravity="center" android:background="#211B10" android:clickable="true" android:focusable="true">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎵" android:textSize="23sp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="MUSIC" android:textColor="#D9B45B" android:textSize="10sp" android:textStyle="bold"/>
-</LinearLayout><Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="22dp" android:paddingBottom="8dp">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎭 GENRES · 24" android:textColor="#D9B45B" android:textSize="12sp" android:textStyle="bold"/>
-<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Explore By Genre" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="8dp" android:paddingEnd="8dp"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_action" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="⚔️ ACTION" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_adventure" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🧭 ADVENTURE" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_animation" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎨 ANIMATION" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_biographical" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="📖 BIOGRAPHICAL" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_comedy" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="😂 COMEDY" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_crime" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🔪 CRIME" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_documentary" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎥 DOCUMENTARY" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_drama" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎭 DRAMA" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_family" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="👨‍👩‍👧 FAMILY" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_fantasy" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🧙 FANTASY" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_historical" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🏛 HISTORICAL" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_horror" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="👻 HORROR" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_music" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎵 MUSIC" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_musical" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎶 MUSICAL" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_mystery" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🕵️ MYSTERY" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_romance" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="💕 ROMANCE" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_sci_fi" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🚀 SCI-FI" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_sports" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🏆 SPORTS" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_fifa" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="⚽ FIFA" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_superhero" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🦸 SUPERHERO" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_survival" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🏝 SURVIVAL" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_suspense" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="😨 SUSPENSE" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/genre_thriller" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🧩 THRILLER" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/genre_war" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="⚔️ WAR" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="22dp" android:paddingBottom="8dp">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌐 LANGUAGES · 26" android:textColor="#D9B45B" android:textSize="12sp" android:textStyle="bold"/>
-<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Explore By Language" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
-</LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="8dp" android:paddingEnd="8dp"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_bangla" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇧🇩 BANGLA" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_bangla_dubbed" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎙 BANGLA DUBBED" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_chinese" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇨🇳 CHINESE" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_dual_audio" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎧 DUAL AUDIO" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_english" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇺🇸 ENGLISH" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_french" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇫🇷 FRENCH" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_german" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇩🇪 GERMAN" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_gujrati" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🌸 GUJRATI" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_hindi" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇮🇳 HINDI" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_hindi_dubbed" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎤 HINDI DUBBED" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_indonesian" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇮🇩 INDONESIAN" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_italian" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎬 ITALIAN" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_japanese" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇯🇵 JAPANESE" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_kannada" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🌴 KANNADA" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_korean" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇰🇷 KOREAN" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_malayalam" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🥥 MALAYALAM" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_malaysian" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇲🇾 MALAYSIAN" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_marathi" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🌶 MARATHI" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_others" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🌐 OTHERS" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_portuguese" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇵🇹 PORTUGUESE" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_punjabi" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🥁 PUNJABI" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_spanish" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇪🇸 SPANISH" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_tamil" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🎷 TAMIL" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_telugu" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="⭐ TELUGU" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/language_turkish" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇹🇷 TURKISH" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/><TextView android:id="@+id/language_vietnamese" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="4dp" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="5dp" android:text="🇻🇳 VIETNAMESE" android:textColor="#E7E7E7" android:textSize="12sp" android:background="#1B1B1B" android:clickable="true" android:focusable="true"/></LinearLayout></LinearLayout><LinearLayout android:id="@+id/app_notice_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="14dp" android:padding="15dp" android:orientation="vertical" android:background="#19140C">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📢 APP NOTICE" android:textColor="#D9B45B" android:textSize="14sp" android:textStyle="bold"/>
-<TextView android:id="@+id/app_notice_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="অ্যাপ কর্তৃপক্ষের নোটিশ এখানে প্রদর্শিত হবে।" android:textColor="#DDDDDD" android:textSize="13sp"/>
-</LinearLayout>
-<LinearLayout android:id="@+id/footer_layout" android:layout_width="match_parent" android:layout_height="145dp" android:orientation="vertical" android:gravity="center" android:background="#111111">
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FOLLOW ROYALCYBER" android:textColor="#D9B45B" android:textSize="14sp" android:textStyle="bold" android:layout_marginBottom="13dp"/>
-<LinearLayout android:layout_width="wrap_content" android:layout_height="45dp" android:orientation="horizontal" android:gravity="center">
-<ImageView android:id="@+id/footer_facebook" android:layout_width="38dp" android:layout_height="38dp" android:layout_margin="10dp" android:src="@drawable/ic_facebook" android:contentDescription="Facebook" android:clickable="true" android:focusable="true"/><ImageView android:id="@+id/footer_youtube" android:layout_width="40dp" android:layout_height="36dp" android:layout_margin="10dp" android:src="@drawable/ic_youtube" android:contentDescription="YouTube" android:clickable="true" android:focusable="true"/><ImageView android:id="@+id/footer_instagram" android:layout_width="38dp" android:layout_height="38dp" android:layout_margin="10dp" android:src="@drawable/ic_instagram" android:contentDescription="Instagram" android:clickable="true" android:focusable="true"/><ImageView android:id="@+id/footer_tiktok" android:layout_width="38dp" android:layout_height="38dp" android:layout_margin="10dp" android:src="@drawable/ic_tiktok" android:contentDescription="TikTok" android:clickable="true" android:focusable="true"/></LinearLayout>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:text="ROYALCYBER TV • PREMIUM ENTERTAINMENT" android:textColor="#777777" android:textSize="9sp"/>
-</LinearLayout></LinearLayout></ScrollView>
-<LinearLayout android:id="@+id/bottom_navigation" android:layout_width="match_parent" android:layout_height="76dp" android:orientation="horizontal" android:gravity="center" android:background="#111111" android:elevation="12dp">
-<LinearLayout android:id="@+id/menu_home" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⌂" android:textColor="#D9B45B" android:textSize="25sp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textColor="#FFFFFF" android:textSize="11sp"/></LinearLayout><LinearLayout android:id="@+id/menu_notification" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="♟" android:textColor="#FFFFFF" android:textSize="25sp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Alert" android:textColor="#FFFFFF" android:textSize="11sp"/></LinearLayout><LinearLayout android:id="@+id/menu_update" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⟳" android:textColor="#FFFFFF" android:textSize="25sp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Update" android:textColor="#FFFFFF" android:textSize="11sp"/></LinearLayout><LinearLayout android:id="@+id/menu_channel" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="▶" android:textColor="#FFFFFF" android:textSize="25sp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Channels" android:textColor="#FFFFFF" android:textSize="11sp"/></LinearLayout></LinearLayout></LinearLayout>
