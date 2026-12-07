@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Netflix",
+    "logo": "https://example.com/logos/netflix.png",
+    "url": "https://7pcc2y.movielinkbd.de/ott/netflix"
+  },
+  {
+    "name": "Bongo",
+    "logo": "https://example.com/logos/bongo.png",
+    "url": "https://7pcc2y.movielinkbd.de/ott/bongo"
+  },
+  {
+    "name": "Chorki",
+    "logo": "https://example.com/logos/chorki.png",
+    "url": "https://7pcc2y.movielinkbd.de/ott/chorki"
+  }
+]
