@@ -1,0 +1,2309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>html,body{background:#3a3f44}</style>
+<script>(function(){try{var ua=navigator.userAgent||"";var ios=/(iPhone|iPad|iPod)/.test(ua)||(/Macintosh/.test(ua)&&(navigator.maxTouchPoints||0)>1);if(!ios)return;var h=location.hostname;if(/(^|\.)movielinkbd\.(at|de)$/.test(h)){location.replace("https://movielinkbd.tv"+location.pathname+location.search+location.hash);return;}var fix=function(){try{var as=document.querySelectorAll("a[href]");for(var i=0;i<as.length;i++){var a=as[i],u;try{u=new URL(a.href);}catch(_){continue;}if(/(^|\.)movielinkbd\.(at|de)$/.test(u.hostname)){u.protocol="https:";u.hostname="movielinkbd.tv";a.href=u.toString();}}}catch(_){}};if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();setTimeout(fix,1200);}catch(e){}})();</script>
+<script> (function(){try{var ua=navigator.userAgent||"";var ios=/(iPhone|iPad|iPod)/.test(ua)||(/Macintosh/.test(ua)&&(navigator.maxTouchPoints||0)>1);if(ios)return;if(location.hostname==="movielinkbd.de"){location.replace("https://ryppm7.movielinkbd.de"+location.pathname+location.search+location.hash);}}catch(e){}})();</script>
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1G7D16KSKT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("js", new Date());
+      gtag("config", "G-1G7D16KSKT");
+    </script>
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ryppm7.movielinkbd.de/#website","url":"https://ryppm7.movielinkbd.de","name":"MovieLinkBD Link Gateway","description":"Continue to the latest working MovieLinkBD link.","publisher":{"@id":"https://ryppm7.movielinkbd.de/#organization"},"alternateName":["MovieLinkBD","movielinkbd.de"],"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://ryppm7.movielinkbd.de/search?q={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"},{"@type":"BreadcrumbList","@id":"https://ryppm7.movielinkbd.de/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://ryppm7.movielinkbd.de","name":"Home"}},{"@type":"ListItem","position":2,"item":{"@id":"https://ryppm7.movielinkbd.de/","name":"MovieLinkBD — Continue to Your Link"}}]},{"@type":"Organization","@id":"https://ryppm7.movielinkbd.de/#organization","name":"MovieLinkBD Link Gateway","alternateName":["MovieLinkBD","movielinkbd.de"],"url":"https://ryppm7.movielinkbd.de","sameAs":["https://facebook.com/groups/1007754215371345","https://t.me/movielinkbdtg"],"logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://ryppm7.movielinkbd.de/#/schema/logo/image/","url":"https://ryppm7.movielinkbd.de/favicon.ico","contentUrl":"https://ryppm7.movielinkbd.de/favicon.ico","width":512,"height":512,"caption":"MovieLinkBD"},"image":{"@id":"https://ryppm7.movielinkbd.de/#/schema/logo/image/"}},{"@type":"Person","@id":"https://ryppm7.movielinkbd.de/author/movielinkbd-team/","name":"MovieLinkBD Team","url":"https://ryppm7.movielinkbd.de","sameAs":["https://facebook.com/groups/1007754215371345","https://t.me/movielinkbdtg"]},{"@type":"WebPage","@id":"https://ryppm7.movielinkbd.de/","url":"https://ryppm7.movielinkbd.de/","name":"MovieLinkBD — Continue to Your Link","description":"Continue to the latest working MovieLinkBD link.","dateModified":"2026-12-07T07:32:36+06:00","breadcrumb":{"@id":"https://ryppm7.movielinkbd.de/#breadcrumb"},"inLanguage":"en-US","mainEntityOfPage":{"@id":"https://ryppm7.movielinkbd.de/#webpage"}},{"@type":"CollectionPage","@id":"https://ryppm7.movielinkbd.de/","url":"https://ryppm7.movielinkbd.de/","name":"MovieLinkBD — Continue to Your Link","description":"Continue to the latest working MovieLinkBD link.","breadcrumb":{"@id":"https://ryppm7.movielinkbd.de/#breadcrumb"},"inLanguage":"en-US"}]}</script>
+    <meta name="google-site-verification" content="7bd8wsmBVSYMWlU84Y9AW6jfLSKPJ6xEMrAGSgzr9Ds" />
+    <meta name="google-site-verification" content="jYfiCuyUuyxpWLXE_lc7FWlq9fbgLcqJN04t1dPUvsU" />
+    <title>MovieLinkBD — Continue to Your Link</title>
+    <meta name="description" content="Continue to the latest working MovieLinkBD link.">
+    <meta name="keywords" content="MovieLinkBD — Continue to Your Link, MovieLinkBD, movielinkbd.de">
+    <meta name="author" content="MovieLinkBD">
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml"/>
+    
+<meta name="monetag" content="bdf9820faead8c172264d518413a3459">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="vmplayer" content="nodetect">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#031621">
+
+<link rel="icon" href="https://img.movielinkapp.com/img/kmovielinkbd.png" type="image/png" sizes="any">
+<link rel="icon" sizes="32x32"  href="https://img.movielinkapp.com/img/kmovielinkbd.png" type="image/png">
+<link rel="icon" sizes="192x192" href="https://img.movielinkapp.com/img/kmovielinkbd.png" type="image/png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://img.movielinkapp.com/img/kmovielinkbd.png">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MovieLinkBD">
+<meta property="og:url" content="https://ryppm7.movielinkbd.de/">
+<meta property="og:title" content="MovieLinkBD — Continue to Your Link">
+<meta property="og:description" content="&#8203;">
+<meta property="og:image" content="https://img.movielinkapp.com/img/movielinkbd.webp?v=0bc175d3">
+<meta property="og:image:secure_url" content="https://img.movielinkapp.com/img/movielinkbd.webp?v=0bc175d3">
+<meta property="og:image:alt" content="MovieLinkBD — Continue to Your Link | MovieLinkBD">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@MovieLinkBD_Official">
+<meta name="twitter:title" content="MovieLinkBD — Continue to Your Link">
+<meta name="twitter:description" content="&#8203;">
+<meta name="twitter:image" content="https://img.movielinkapp.com/img/movielinkbd.webp?v=0bc175d3">
+
+<link rel="preconnect" href="https://ryppm7.movielinkbd.de">
+<link rel="dns-prefetch" href="https://ryppm7.movielinkbd.de">
+
+<link rel="preconnect" href="https://movielinkbd.tv">
+<link rel="dns-prefetch" href="https://movielinkbd.tv">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="dns-prefetch" href="https://image.tmdb.org">
+<link rel="preconnect" href="https://img.movielinkapp.com">
+<link rel="preconnect" href="https://image.tmdb.org">
+<link rel="canonical" href="https://ryppm7.movielinkbd.de/" />
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&display=swap"></noscript>
+<link rel="stylesheet" media="print" onload="this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400;500;600;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400;500;600;700&display=swap"></noscript>
+
+<script src="https://movielinkbd.com/cdn/js/shakib/jquery-3.6.0.min.js"></script>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+<noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" rel="stylesheet" /></noscript>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://netdna.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<noscript><link href="https://netdna.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" /></noscript>
+<link href="/style/min.css?v=1784907412-203082" type="text/css" rel="stylesheet" />
+<link href="/style/mlbd-dpad-nav.css?v=1787446300-1884" type="text/css" rel="stylesheet" />
+<script defer src="/style/mlbd-dpad-nav.js?v=1787446336-7072"></script>
+<style id="mlbd-loadux">
+
+img.b-lazy.mlbd-img:not(.b-loaded):not(.b-error){
+  background:#171a20;
+  background-image:linear-gradient(100deg,#171a20 25%,#2b323d 50%,#171a20 75%);
+  background-size:200% 100%;
+  animation:mlbdShim 1.1s ease-in-out infinite;
+  border-radius:6px;
+}
+img.b-lazy.mlbd-img.b-loaded{animation:mlbdFade .45s ease both;background-image:none}
+img.b-lazy.mlbd-img.b-error{background-image:none;animation:none}
+
+.movie-card{background:#101216}
+@keyframes mlbdShim{0%{background-position:160% 0}100%{background-position:-160% 0}}
+@keyframes mlbdFade{from{opacity:.25}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){img.b-lazy.mlbd-img{animation:none!important}}
+</style>
+
+<style>
+
+
+
+
+
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+:root{
+  
+  --w-1: #E6EAF2;                 
+  --w-2: #DDE3EE;                 
+  --w-3: rgba(255,255,255,.82);  
+  --w-4: rgba(255,255,255,.68);  
+  --w-5: rgba(255,255,255,.55);  
+
+  
+  --accent-cyan: #00B4CC;
+  --accent-cyan-soft: #7dd3fc;
+  --accent-hover: #9BB6FF;
+}
+
+html, body {
+  font-family: "Baloo Da 2", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: var(--w-3) !important;
+}
+
+a:link { text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+
+
+h1, h2, h3, h4 {
+  line-height: 1.25;
+  margin: 0 0 .35rem 0;
+  color: var(--w-1) !important;
+}
+p { margin: 0 0 .4rem 0; color: var(--w-3) !important; }
+
+
+.navbar { height: 120px; }
+
+
+.text-green  { color: green !important; }
+.text-red    { color: red !important; }
+.text-blue   { color: blue !important; }
+.text-orange { color: orange !important; }
+.text-purple { color: purple !important; }
+.text-pink   { color: pink !important; }
+.text-yellow { color: yellow !important; }
+.text-cyan   { color: cyan !important; }
+.text-teal   { color: teal !important; }
+.text-brown  { color: brown !important; }
+
+
+.text-left   { text-align: left; }
+.text-center { text-align: center; }
+.text-right  { text-align: right; }
+.uppercase   { text-transform: uppercase; }
+.responsive-img { max-width: 100%; height: auto; }
+
+
+.shadow-lg {
+  --tw-shadow: 0 10px 12px -1px rgba(0, 0, 0, 1), 0 6px 8px -2px rgba(0, 0, 0, 1);
+  --tw-shadow-colored: 0 10px 12px -1px var(--tw-shadow-color), 0 6px 8px -2px var(--tw-shadow-color);
+  box-shadow:
+    0 0 var(--tw-shadow),
+    0 0 var(--tw-shadow),
+    var(--tw-shadow), 0 0 var(--tw-shadow),
+    var(--tw-shadow);
+}
+.shadow-rounded{
+  --tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);
+  --tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);
+}
+
+
+.custom-highlight {
+  background-color: #001f3f;
+  border-radius: 10px;
+}
+
+
+section {
+  background: #303030;
+  padding: .5rem .7rem .7rem;
+  box-shadow: 0 3px 10px 0 rgba(0,0,0,.1);
+  margin: 4px 0 10px;
+  color: var(--w-3) !important;
+}
+.article { padding: 10px; }
+
+
+.dlm-box {
+  padding: 5px;
+  margin-top: 5px;
+  border-radius: 2px;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.dlm-box a {
+  color: var(--w-2) !important;
+  margin: 3px;
+}
+.dlm-box a:hover { color: #facc15 !important; }
+.dlm-box strong {
+  background-color: red;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 2px 3px 0 2px;
+  border-radius: 2px;
+  display: inline-block;
+  margin: 3px;
+  color: #fff !important;
+}
+
+
+.search-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 80px;
+  background-color: transparent;
+}
+.search {
+  position: absolute;
+  padding: 10px;
+  margin-bottom: 12px;
+  min-width: 90%;
+  max-width: 90%;
+  display: flex;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.search .searchTerm {
+  border: 3px solid var(--accent-cyan);
+  border-right: none;
+  padding: 15px;
+  width: 90%;
+  height: 60px;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+  color: #9DBFAF;
+  cursor: pointer;
+  font-size: 24px;
+  background-color: transparent;
+  transition: border-color 0.3s ease;
+}
+.search .searchTerm:focus {
+  color: var(--accent-cyan);
+  border-color: var(--accent-cyan);
+}
+.search .searchTerm::placeholder { color: transparent; }
+
+.search .searchButton {
+  width: 60px;
+  height: 60px;
+  border: 1px solid var(--accent-cyan);
+  background: var(--accent-cyan);
+  text-align: center;
+  color: var(--w-1) !important;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+.search .searchButton:hover { background-color: #0099b4; }
+
+
+.mlbd-box {
+  width: var(--mlbd-topw);
+  margin: 12px auto;
+  max-width: none;
+  padding: 0;
+}
+.mlbd-container {
+  display: flex;
+  width: 100%;
+  background: #1e293b;
+  border: 2px solid var(--accent-cyan);
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+}
+.mlbd-input {
+  flex: 1;
+  padding: 14px 48px 14px 16px;
+  background: transparent;
+  border: none;
+  color: var(--w-1) !important;
+  font-size: 20px;
+  outline: none;
+}
+.mlbd-clear {
+  position: absolute;
+  right: 90px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  cursor: pointer;
+  display: none;
+  color: var(--accent-cyan-soft) !important;
+}
+.mlbd-btn {
+  background: var(--accent-cyan);
+  color: #fff !important;
+  border: none;
+  border-left: 1px solid #009bb0;
+  padding: 0 20px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  box-shadow: none;
+  appearance: none;
+  -webkit-appearance: none;
+}
+.mlbd-btn:hover { background: #06cbe8; }
+.mlbd-btn:focus,
+.mlbd-btn:active { outline: none; box-shadow: none; }
+
+
+
+.cat-box {
+  --cat-cols: 6;
+  --cat-gap: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: var(--cat-gap);
+  margin: 8px auto 16px;
+  
+  width: var(--mlbd-topw);
+  max-width: none;
+  padding: 0;
+}
+.cat-btn {
+  --cat-w: calc((100% - (var(--cat-cols) - 1) * var(--cat-gap)) / var(--cat-cols));
+  flex: 0 0 var(--cat-w);
+  width: var(--cat-w);
+  max-width: var(--cat-w);
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 31px;
+  padding: 3px 8px;
+  background: #b91c1c;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 4px;
+  text-decoration: none;
+  line-height: 1.1;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+}
+.cat-btn img.flag {
+  width: 16px;
+  height: 11px;
+  border-radius: 2px;
+  object-fit: cover;
+  flex: 0 0 auto;
+}
+
+
+.cta-strip{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  width:100%;
+  
+  gap:.75rem .5rem;
+  margin:1rem auto 1.15rem;
+  padding:4px 0;
+  width:var(--mlbd-topw);
+  max-width:none;
+}
+
+.cta-btn{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  flex:0 1 calc(50% - .5rem);
+  width:100%;
+  box-sizing:border-box;
+  padding:.32rem .55rem;
+  border-radius:6px;
+  font-weight:800;
+  letter-spacing:.25px;
+  text-transform:uppercase;
+  
+  font-size:clamp(.72rem,3.2vw,.90rem);
+  line-height:1;
+  border:1px solid transparent;
+  cursor:pointer;
+  text-decoration:none;
+  white-space:nowrap;
+  overflow:hidden;
+  column-gap:.28rem;
+  min-width:0;
+}
+
+
+.cta-label{
+  flex:1 1 auto;
+  min-width:0;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+@media (min-width:640px){
+  
+  .cta-btn{
+    flex:1 1 calc((100% - 1rem) / 3);
+    min-width:0;
+    max-width:none;
+  }
+}
+
+@media (min-width:1400px){
+  .cta-btn{ flex:1 1 calc((100% - 2.5rem) / 6); }
+}
+
+.cta-btn:focus-visible{
+  outline:2px solid rgba(248,250,252,.9);
+  outline-offset:2px;
+}
+
+.cta-badge{
+  margin-left:auto;
+  flex:0 0 auto;
+  max-width:45%;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  font-size:.6rem;
+  font-weight:800;
+  padding:.1rem .36rem;
+  border-radius:2px;
+  background:rgba(15,23,42,.22);
+  color:var(--w-1) !important;
+  white-space:nowrap;
+}
+
+.cta-adult{
+  background:#be123c;
+  border-color:#be123c;
+  color:#fef2f2 !important;
+}
+.cta-adult:hover{ background:#e11d48; }
+
+.cta-anime{
+  background:#5b21b6;
+  border-color:#5b21b6;
+  color:#f9f5ff !important;
+}
+.cta-anime:hover{ background:#7c3aed; }
+
+
+.cat-btn .cat-ico{
+  width:1.05em;
+  height:1.05em;
+  vertical-align:-0.15em;
+  display:inline-block;
+}
+
+.cta-ongoing{
+  background:#d97706;
+  border-color:#d97706;
+  color:var(--w-1) !important;
+}
+.cta-ongoing:hover{ background:#f59e0b; }
+
+.cta-drama{
+  background:#1d4ed8;
+  border-color:#1d4ed8;
+  color:#eff6ff !important;
+}
+.cta-drama:hover{ background:#2563eb; }
+
+.cta-south{
+  background:#0f766e;
+  border-color:#0f766e;
+  color:#ecfeff !important;
+}
+.cta-south:hover{ background:#0d9488; border-color:#0d9488; }
+
+.cta-animation{
+  background:#a21caf;
+  border-color:#a21caf;
+  color:#fdf4ff !important;
+}
+.cta-animation:hover{ background:#c026d3; border-color:#c026d3; }
+.cta-animation .cta-badge{
+  background:rgba(74,4,78,.32);
+  color:#fff !important;
+}
+
+.cta-normal{
+  background:#334155;
+  border-color:#334155;
+  color:#f8fafc !important;
+}
+.cta-normal:hover{ background:#475569; border-color:#475569; }
+
+
+
+nav.mlbd-pagination{
+  width: var(--mlbd-canvas);
+  margin: 12px auto;
+}
+.mlbd-origin-details nav.mlbd-pagination{ width:100%; }
+
+
+.mlbd-pagejump{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:7px;
+  margin:12px auto 0;
+  padding:12px 14px;
+  border-radius:10px;
+  background:#40454b;
+  box-shadow:0 3px 10px rgba(0,0,0,.18);
+  width:min(420px,100%);
+  box-sizing:border-box;
+}
+.mlbd-pagejump-now{
+  color:rgba(255,255,255,.72);
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.2px;
+}
+.mlbd-pagejump-now b{ color:#1cc88a; font-weight:800; }
+.mlbd-pagejump-row{
+  display:flex;
+  align-items:stretch;
+  gap:8px;
+  width:100%;
+}
+.mlbd-pagejump-input{
+  flex:1 1 auto;
+  min-width:0;
+  padding:11px 12px;
+  border:0;
+  border-radius:8px;
+  background:#22262b;
+  color:#fff;
+  text-align:center;
+  font-weight:700;
+  font-size:15px;
+  outline:none;
+  -moz-appearance:textfield;
+}
+.mlbd-pagejump-input::-webkit-outer-spin-button,
+.mlbd-pagejump-input::-webkit-inner-spin-button{ -webkit-appearance:none; margin:0; }
+.mlbd-pagejump-input::placeholder{
+  color:rgba(255,255,255,.46);
+  font-size:12.5px;
+  font-weight:600;
+}
+.mlbd-pagejump-input:focus{ background:#1b1f24; box-shadow:0 0 0 2px rgba(28,200,138,.55); }
+.mlbd-pagejump-btn{
+  flex:0 0 auto;
+  padding:11px 20px;
+  border:0;
+  border-radius:8px;
+  background:#1cc88a;
+  color:#04140a;
+  font-weight:800;
+  font-size:14px;
+  cursor:pointer;
+  transition:background .16s ease,opacity .16s ease;
+}
+.mlbd-pagejump-btn:hover:not(:disabled){ background:#33e0a2; }
+.mlbd-pagejump-btn:disabled{ opacity:.42; cursor:not-allowed; }
+.mlbd-pagejump-hint{
+  color:rgba(255,255,255,.58);
+  font-size:11.5px;
+  line-height:1.5;
+  font-weight:600;
+  text-align:center;
+}
+.mlbd-pagejump-hint b{ color:#1cc88a; font-weight:800; }
+@media (max-width:400px){
+  .mlbd-pagejump{ padding:11px 11px; gap:6px; }
+  .mlbd-pagejump-input{ padding:10px 8px; font-size:14px; }
+  .mlbd-pagejump-input::placeholder{ font-size:11.5px; }
+  .mlbd-pagejump-btn{ padding:10px 15px; }
+  .mlbd-pagejump-hint{ font-size:11px; }
+}
+
+
+.mlbd-home-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  background:#414750;
+  color:#e6eaf2 !important;
+  border:0;
+  white-space:nowrap;
+  font-weight:800 !important;
+}
+.mlbd-home-pill:hover,
+.mlbd-home-pill:focus{ background:#4b525c; color:#fff !important; }
+.mlbd-home-pill i{ font-size:11px; line-height:1; opacity:.9; }
+
+
+.mlbd-how2dl-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  background:#b45309;
+  color:#fff7ed !important;
+  border:0;
+  white-space:nowrap;
+}
+.mlbd-how2dl-pill:hover,
+.mlbd-how2dl-pill:focus{ background:#d97706; color:#fff !important; }
+.mlbd-how2dl-pill i{ font-size:11px; line-height:1; }
+
+
+.toggle-btn{
+  color: var(--w-1) !important;
+  padding:3px 6px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:500;
+  transition:background .3s;
+}
+.bg-red{background:#ef4444;}
+.bg-red:hover{background:#dc2626;}
+.bg-green{background:#16a34a;}
+.bg-green:hover{background:#15803d;}
+
+
+
+
+.vn-red a,
+.vn-warm_brown a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 20px 12px 48px;
+  color: #fff !important;
+  border-radius: 6px;
+  position: relative;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.vn-red a { background: #e74c3c; }
+.vn-warm_brown a { background: #8c6635; }
+
+.vn-red a:before,
+.vn-warm_brown a:before {
+  content: "\f019";
+  font-family: FontAwesome;
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 17px;
+  color: #000;
+  background: #fff;
+  opacity: 0.3;
+  padding: 10px;
+  border-radius: 6px 0 0 6px;
+}
+.vn-red a:hover,
+.vn-warm_brown a:hover { background: #7f8c8d; }
+
+
+.carousel-inner { border-radius: 4px; }
+.carousel-inner img { border-radius: 4px; }
+
+
+.images-list {
+  display: -webkit-box;
+  display: flex;
+  gap: 5px;
+  overflow-x: auto;
+  -ms-scroll-snap-type: x;
+  scroll-snap-type: x;
+}
+.images-list img {
+  scroll-snap-align: start;
+  -webkit-box-flex: 0;
+  flex: 0 0 150px;
+  width: 150px;
+  height: 200px;
+  border-radius: 5px;
+  transition: .8s;
+}
+.images-list img:hover { opacity: .6; }
+
+
+
+:root{
+  --mlbd-canvas: min(1180px, calc(100% - 16px));
+  --mlbd-canvas-gap: 10px;
+  
+  --mlbd-topw: min(1180px, calc(100% - 16px));
+}
+@media (min-width: 1400px){
+  
+  :root{ --mlbd-canvas: min(1600px, calc(100% - 24px)); }
+  
+  :root{ --mlbd-topw: min(1320px, calc(100% - 24px)); }
+}
+
+.movie-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: var(--mlbd-canvas);
+  margin: 8px auto;
+}
+
+
+.mlbd-page-head{
+  width: var(--mlbd-canvas);
+  margin: 12px auto 10px;
+  padding-bottom: 7px;
+  border-bottom: 2px solid #1cc88a;
+  user-select: none;
+}
+.mlbd-page-head-row{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 34px;
+}
+.mlbd-page-title{
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding-left: 10px;
+  border-left: 4px solid #1cc88a;
+  color: #1cc88a;
+  font-size: clamp(18px, 2.9vw, 26px);
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: left;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+}
+.mlbd-page-head--warning .mlbd-page-title{ color:#f6c343; border-left-color:#f6c343; }
+.mlbd-page-head--warning{ border-bottom-color:#f6c343; }
+.mlbd-page-head--danger .mlbd-page-title{ color:#ef4444; border-left-color:#ef4444; }
+.mlbd-page-head--danger{ border-bottom-color:#ef4444; }
+
+.mlbd-page-pager{
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 26px;
+}
+.mlbd-page-sub{
+  margin-top: 4px;
+  padding-left: 14px;
+  color: #f6c343;
+  font-size: clamp(11.5px, 1.6vw, 13.5px);
+  line-height: 1.4;
+  font-weight: 600;
+  text-align: left;
+}
+@media (max-width: 560px){
+  .mlbd-page-head{ margin: 10px auto 8px; }
+  .mlbd-page-title{ padding-left: 8px; border-left-width: 3px; }
+  .mlbd-page-sub{ padding-left: 11px; }
+}
+
+
+.movie-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #000;
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+  color: var(--w-3) !important;
+  padding: 0;
+  margin-top: 10px;
+  text-align: center;
+}
+
+
+.movie-card .image-container {
+  width: 100%;
+  aspect-ratio: 2 / 2.5;
+  overflow: hidden;
+  position: relative;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  min-width: 100%;
+}
+
+
+.movie-card .quality {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border-radius: 2px;
+  background-color: #001c55;
+  color: #fff !important;
+  padding: 3px 6px 0 6px;
+  font-weight: bold;
+  font-size: 10px;
+  z-index: 3;
+}
+.movie-card .notice {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  border-radius: 2px;
+  background-color: #FF0000;
+  color: #fff !important;
+  padding: 3px 6px 0 6px;
+  font-weight: bold;
+  font-size: 10px;
+  z-index: 3;
+}
+.movie-card .image-container .language {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-radius: 0 2px 0 0;
+  background-color: green;
+  color: #fff !important;
+  padding: 3px 4px 0 4px;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 10px;
+  z-index: 3;
+}
+.movie-card .image-container .type {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border-radius: 2px 0 0 0;
+  background-color: #FF0000;
+  color: #fff !important;
+  padding: 3px 4px 0 4px;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 10px;
+  z-index: 3;
+}
+
+
+.movie-card .image-container img {
+  width: 100%;
+  height: 100%;
+  
+  object-fit: cover;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  transform: scale(1);
+  opacity: 1;
+  transition: transform .25s ease, opacity .25s ease;
+}
+
+
+.movie-card .image-container:hover img {
+  transform: translateY(-6px) scale(1.02);
+  opacity: .75;
+}
+
+
+.movie-card .content {
+  box-sizing: border-box;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: auto;
+  min-height: 0;
+}
+
+
+.movie-card .content .title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal;
+  -webkit-line-clamp: 2;
+
+  line-height: 1.38em;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--w-3) !important;
+  letter-spacing: .1px;
+  margin: 0;
+
+  max-height: calc(1.38em * 2);
+  min-height: calc(1.38em * 2);
+  text-shadow: 0 1px 0 rgba(0,0,0,0.35);
+}
+
+.movie-card a:hover .content .title{
+  color: var(--accent-hover) !important;
+}
+
+.movie-card:hover .content .title{
+  color: var(--accent-hover) !important;
+}
+
+
+.badge-group {
+  position: absolute !important;
+  top: 8px !important;
+  left: 8px !important;
+  display: flex !important;
+  gap: 2px !important;
+  z-index: 3 !important;
+}
+
+
+.quality-top {
+  position: absolute !important;
+  top: 20px !important;
+  right: 0 !important;
+  z-index: 20 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 3px !important;
+  padding: 3px 8px !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  background: rgba(0,0,0,0.45) !important;
+  color: var(--w-1) !important;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5) !important;
+  border-radius: 3px 0 0 3px !important;
+  white-space: nowrap !important;
+}
+.quality-top svg {
+  width: 12px !important;
+  height: 12px !important;
+  opacity: .85 !important;
+}
+
+.views-badge-top {
+  position: absolute !important;
+  bottom: 28px !important;
+  right: 0 !important;
+  z-index: 20 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 3px !important;
+  padding: 2px 6px !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  background: rgba(0,0,0,0.75) !important;
+  color: var(--w-1) !important;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5) !important;
+  border-radius: 3px 0 0 3px !important;
+  white-space: nowrap !important;
+}
+.views-badge-top svg {
+  width: 12px !important;
+  height: 12px !important;
+  opacity: .85 !important;
+}
+
+.views-badge-top .mlbd-eye {
+  display: inline-block;
+  width: 13px; height: 13px;
+  vertical-align: -2px;
+  opacity: .85;
+  background: currentColor;
+  -webkit-mask: var(--mlbd-eye) center/contain no-repeat;
+          mask: var(--mlbd-eye) center/contain no-repeat;
+}
+:root {
+  --mlbd-eye: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 576 512'%3E%3Cpath d='M572.52 241.4C518.67 135.59 407.81 64 288 64S57.33 135.59 3.48 241.4a32.35 32.35 0 0 0 0 29.2C57.33 376.41 168.19 448 288 448s230.67-71.59 284.52-177.4a32.35 32.35 0 0 0 0-29.2zM288 400c-97 0-192-55-240-144 48-89 143-144 240-144s192 55 240 144c-48 89-143 144-240 144zm0-240a96 96 0 1 0 96 96 96.14 96.14 0 0 0-96-96z'/%3E%3C/svg%3E");
+}
+
+
+.upload-time {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 8px;
+  row-gap: 4px;
+  font-size: 10px;
+  color: var(--w-4) !important;
+  margin: 0;
+  text-align: center;
+}
+.upload-time .badge,
+.upload-time .ep-badge {
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+
+.badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 6px 2px 6px;
+  border-radius: 2px !important;
+  color: #fff !important;
+  line-height: 1 !important;
+  text-transform: uppercase !important;
+  display: inline-block !important;
+  white-space: nowrap !important;
+}
+
+
+.badge.ep-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  margin-left: 6px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: .65rem;
+  line-height: 1.4;
+  border: 1px solid rgba(255,255,255,.12);
+  background: #111827;
+  text-transform: none !important;
+  letter-spacing: normal;
+  font-variant: normal;
+  white-space: nowrap;
+  color: var(--w-1) !important;
+}
+.badge.ep-badge.added { border-color: #10b981;}
+.badge.ep-badge.completed { border-color: #3b82f6;}
+.badge.ep-badge.part { border-color: #f59e0b;}
+
+
+.adult18plus-badge {
+  background: linear-gradient(135deg,#ff0033,#800080) !important;
+  color: #fff !important;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+  display: inline-block;
+  line-height: 1;
+  animation: zikimikiGlow 1.5s ease-in-out infinite;
+  box-shadow: 0 0 10px rgba(255,0,85,.6);
+}
+@keyframes zikimikiGlow {
+  0% { box-shadow: 0 0 5px #ff0077,0 0 10px #ff0077; }
+  50% { box-shadow: 0 0 12px #ff33aa,0 0 20px #ff33aa; }
+  100% { box-shadow: 0 0 5px #ff0077,0 0 10px #ff0077; }
+}
+
+.pin-badge { background: #facc15 !important; color: #000 !important; }
+
+.new-badge { background: var(--w-1) !important; color: #0b0f14 !important; }
+.rating-badge { background: #F50F51 !important; }
+.indo-horror-badge { background: #7f1d1d !important; color:#fff !important; border:1px solid #fb7185 !important; box-shadow:0 1px 4px rgba(0,0,0,.35); }
+.ongoing-badge { background: #00b7ff !important; color: #000 !important; }
+
+.type-anime  { background: #a200ff !important; }
+.type-series { background: #0066ff !important; }
+.type-movie  { background: #d32323 !important; }
+
+
+.blurred-card {
+  filter: blur(3px);
+  opacity: .5;
+  pointer-events: none;
+}
+
+
+.movie-card[data-18="1"] img { filter: blur(3px); }
+body.mlbd-show18 .movie-card[data-18="1"] img { filter: none; }
+
+
+.movie-cards-container-view {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+.movie-card-view {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 320px;
+  max-width: 320px;
+  width: 100%;
+  align-self: flex-start;
+  box-sizing: border-box;
+  background-color: transparent;
+  color: var(--w-3) !important;
+  padding: 0;
+  margin-top: 4px;
+  border-radius: 4px;
+}
+.movie-info-view {
+  flex: 1 1 500px;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  color: var(--w-3) !important;
+}
+
+
+.movie-card-view .image-container-view {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+.movie-card-view .image-container-view img {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: opacity .25s ease;
+}
+.movie-card-view .image-container-view:hover img { opacity: .85; }
+
+
+.movie-card-view .quality {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border-radius: 2px;
+  background-color: #001c55;
+  color: #fff !important;
+  padding: 3px 6px 0 6px;
+  font-weight: bold;
+  font-size: 12px;
+  z-index: 9;
+}
+.movie-card-view .notice {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  border-radius: 2px;
+  background-color: #FF0000;
+  color: #fff !important;
+  padding: 3px 6px 0 6px;
+  font-weight: bold;
+  font-size: 12px;
+  z-index: 9;
+}
+.movie-card-view .image-container-view .language {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-radius: 0 2px 0 4px;
+  background-color: #5f8f00;
+  color: #fff !important;
+  padding: 3px 4px 0 4px;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 12px;
+  z-index: 9;
+}
+.movie-card-view .image-container-view .type {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border-radius: 2px 0 4px 0;
+  background-color: #FF0000;
+  color: #fff !important;
+  padding: 3px 4px 0 4px;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 12px;
+  z-index: 9;
+}
+
+
+.movie-info-view h1,
+.movie-info-view h2 {
+  font-weight: 800;
+  text-align: center;
+  word-wrap: break-word;
+  font-size: clamp(1.25rem, 2.2vw + 0.7rem, 2.5rem);
+  color: var(--w-1) !important;
+}
+
+
+.flex-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem;
+  margin-top: 5px;
+  margin-bottom: 1rem;
+  list-style-type: none;
+  gap: 0;
+}
+.flex-item { flex: 1; }
+
+
+.movie-extra-info {
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 3px 14px rgba(0,0,0,0.35);
+  color: var(--w-3) !important;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.movie-extra-info .info-line { margin: 3px 0; }
+
+
+.hover-border {
+  border: 2px solid transparent;
+  border-radius: 12px;
+}
+.hover-border:hover {
+  border-color: #00eaff;
+  box-shadow: 0 0 12px rgba(0,0,0,0.5);
+}
+
+
+.storyline-box {
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 16px;
+  border-radius: 10px;
+  color: var(--w-3) !important;
+  margin-top: 16px;
+  box-shadow: 0 3px 14px rgba(0,0,0,0.35);
+}
+.story-title {
+  font-size: 18px;
+  color: #38bdf8 !important;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+.story-text {
+  line-height: 1.65;
+  color: var(--w-3) !important;
+}
+
+
+.screenshot-wrapper {
+  width: 100%;
+  margin: 12px 0;
+  display: flex;
+  justify-content: center;
+}
+.screenshot-img {
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: high-quality;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: #0d0f16;
+}
+
+
+.btn-ghost-copy {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, .18);
+  color: var(--w-2) !important;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color .15s, color .15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-ghost-copy:hover {
+  border-color: #19c37d;
+  color: #a7f3d0 !important;
+}
+.action-copy { flex: 0; }
+
+.mlb-toast {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 18px;
+  background: #0b0f14;
+  color: var(--w-1) !important;
+  border: 1px solid rgba(255, 255, 255, .1);
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  z-index: 9999;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .35);
+}
+
+
+.btn-text {
+  color: cyan !important;
+  font-size: 20px;
+  line-height: 1.3;
+  white-space: normal;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.btn-text i { color: cyan !important; }
+
+
+
+
+@media screen and (max-width: 467px) {
+  .search .searchTerm { font-size: 16px; height: 50px; }
+  .search .searchButton { font-size: 18px; width: 50px; height: 50px; }
+}
+@media screen and (min-width: 468px) and (max-width: 767px) {
+  .search .searchTerm { font-size: 18px; height: 55px; }
+  .search .searchButton { font-size: 20px; width: 55px; height: 55px; }
+}
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .search .searchTerm { font-size: 24px; height: 60px; }
+  .search .searchButton { font-size: 24px; width: 60px; height: 60px; }
+}
+@media screen and (min-width: 1025px) {
+  .search .searchTerm { font-size: 32px; height: 85px; }
+  .search .searchButton { font-size: 32px; width: 85px; height: 85px; }
+}
+
+
+
+@media (max-width: 767px) {
+
+  .movie-card {
+    min-width: calc(50% - 10px) !important;
+    max-width: calc(50% - 10px) !important;
+    font-size: 15px;
+  }
+
+  .movie-card .image-container {
+    aspect-ratio: 2 / 2.5;
+    max-height: clamp(180px, 55vw, 240px);
+  }
+
+  .movie-card .content {
+    padding: 8px;
+  }
+
+  .movie-card .content .title {
+    font-size: 14px;
+    line-height: 1.32em;
+    max-height: calc(1.32em * 2);
+    min-height: calc(1.32em * 2);
+  }
+
+  .movie-card .quality,
+  .movie-card .notice,
+  .movie-card .image-container .language,
+  .movie-card .image-container .type {
+    font-size: 10px;
+  }
+}
+
+
+@media (min-width: 768px) and (max-width: 1600px) {
+  .movie-card {
+    min-width: calc(20% - 10px) !important;
+    max-width: calc(20% - 10px) !important;
+    font-size: 18px;
+  }
+  .movie-card .quality,
+  .movie-card .notice,
+  .movie-card .image-container .language,
+  .movie-card .image-container .type {
+    font-size: 13px;
+  }
+  .badge {
+    font-size: 14px;
+  }
+  .badge.ep-badge {
+    font-size: .85rem;
+  }
+}
+
+
+@media (min-width: 1601px) {
+  .movie-card {
+    min-width: calc(16.5% - 10px) !important;
+    max-width: calc(16.5% - 10px) !important;
+    font-size: 22px;
+  }
+  .movie-card .quality,
+  .movie-card .notice,
+  .movie-card .image-container .language,
+  .movie-card .image-container .type {
+    font-size: 14px;
+  }
+  .badge {
+    font-size: 14px;
+  }
+  .badge.ep-badge {
+    font-size: .85rem;
+  }
+}
+
+
+@media only screen and (min-width:767px){
+  .images-list { padding: 0 60px; }
+  .categories { padding: 10px 60px; }
+}
+
+
+@media (max-width: 768px) {
+  .movie-cards-container-view { justify-content: center; }
+
+  .movie-card-view {
+    flex: 0 0 260px;
+    max-width: 260px !important;
+    margin: 0 auto !important;
+  }
+
+  .movie-info-view {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .story-text{
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .flex-container { gap: 8px; padding: 1rem; }
+
+  .btn-ghost-copy { padding: 6px 9px; font-size: 11.5px; }
+
+
+  .cat-box {
+    --cat-cols: 5;
+    --cat-gap: 5px;
+    margin: 6px auto 12px;
+    padding: 0 6px;
+    max-width: 100%;
+  }
+  .cat-btn {
+    font-size: 13px;
+    padding: 3px 5px;
+    border-radius: 4px;
+    letter-spacing: 0;
+    min-height: 29px;
+  }
+  .cat-btn img.flag { width: 14px; height: 9px; }
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+  .movie-card-view { flex: 0 0 280px; max-width: 280px; }
+  .movie-info-view { flex: 1 1 70%; }
+}
+
+
+@media (min-width: 820px){
+  .screenshot-img:hover { box-shadow:0 4px 20px rgba(0,0,0,0.60); }
+}
+
+
+@media (max-width: 480px) {
+  .screenshot-img {
+    max-width: 100%;
+    box-shadow:0 4px 20px rgba(0,0,0,0.60);
+    border-radius: 6px;
+  }
+
+  .vn-red a,
+  .vn-warm_brown a {
+    font-size: 13px;
+    padding: 9px 16px 9px 44px;
+  }
+  .vn-red a:before,
+  .vn-warm_brown a:before {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
+@media (min-width: 481px) and (max-width: 820px){
+  .screenshot-img { max-width: 94%; }
+}
+
+
+@media (max-width:820px){
+  .cta-strip { max-width: 100%; }
+}
+@media (max-width:520px){
+  .cta-strip{
+    gap:.7rem .4rem;
+    margin:.9rem auto 1.05rem;
+    max-width:440px;
+    padding:4px 8px;
+  }
+  
+  .cta-btn{
+    flex:0 1 calc(50% - .2rem);
+    padding:.34rem .45rem;
+    column-gap:.22rem;
+  }
+  .cta-badge{ font-size:.55rem; padding:.1rem .28rem; }
+}
+
+@media (max-width:360px){
+  .cta-strip{ gap:.65rem .35rem; padding:4px 6px; }
+  .cta-btn{ flex:0 1 calc(50% - .18rem); padding:.34rem .38rem; }
+  .cta-badge{ font-size:.5rem; padding:.08rem .22rem; max-width:42%; }
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .cat-box {
+    --cat-cols: 5;
+    --cat-gap: 5px;
+    max-width: 100%;
+    padding: 0 8px;
+  }
+  .cat-btn {
+    font-size: 15px;
+    padding: 3px 6px;
+    min-height: 30px;
+  }
+  .cat-btn img.flag { width: 15px; height: 10px; }
+}
+
+
+@media (max-width: 560px) {
+  .cat-box {
+    --cat-cols: 4;
+    --cat-gap: 5px;
+    padding: 0 8px;
+  }
+  .cat-btn {
+    font-size: 12px;
+    padding: 3px 3px;
+    min-height: 29px;
+    gap: 3px;
+  }
+  .cat-btn img.flag { width: 13px; height: 9px; }
+}
+
+@media (max-width: 360px) {
+  .cat-box { --cat-gap: 4px; padding: 0 6px; }
+  .cat-btn { font-size: 11px; min-height: 27px; gap: 2px; padding: 2px 3px; }
+  .cat-btn img.flag { width: 12px; height: 8px; }
+}
+
+
+@media (max-width: 400px) {
+  .cat-box { --cat-cols: 3; }
+  .cat-btn { font-size: 12.5px; min-height: 30px; gap: 3px; padding: 3px 5px; }
+}
+
+
+@media(max-width:900px){
+  .mlbd-box{max-width:none}
+  .mlbd-input{font-size:20px;padding:12px 45px 12px 14px}
+  .mlbd-clear{right:80px;font-size:29px}
+  .mlbd-btn{padding:0 18px;font-size:17px}
+}
+@media(max-width:600px){
+  .mlbd-box{max-width:100%;padding:0 10px}
+  .mlbd-input{font-size:18px;padding:12px 40px 12px 12px}
+  .mlbd-clear{right:65px;font-size:28px}
+  .mlbd-btn{padding:0 16px}
+}
+@media(max-width:360px){
+  .mlbd-input{font-size:16px}
+  .mlbd-btn{padding:0 14px}
+  .mlbd-clear{right:58px}
+}
+
+
+@media(max-width:900px){ .btn-text { font-size: 16px; } }
+@media(max-width:600px){ .btn-text { font-size: 15px; } }
+@media(max-width:360px){ .btn-text { font-size: 14px; } }
+
+.mlbd-note-attn{
+  display:inline-block;
+  margin-right:8px;
+  vertical-align:-2px;
+  transform-origin:center;
+  animation: mlbdPulse 0.9s cubic-bezier(.2,.8,.2,1) infinite;
+  filter: drop-shadow(0 0 0 rgba(220,53,69,0));
+}
+
+@keyframes mlbdPulse{
+  0%, 100%{
+    transform: scale(1);
+    filter: drop-shadow(0 0 0 rgba(220,53,69,0));
+    opacity: 1;
+  }
+  50%{
+    transform: scale(1.32);
+    filter: drop-shadow(0 0 14px rgba(220,53,69,.70));
+    opacity: .98;
+  }
+  70%{
+    transform: scale(1.18);
+    filter: drop-shadow(0 0 8px rgba(220,53,69,.45));
+    opacity: .99;
+  }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .mlbd-note-attn{ animation:none; }
+}
+
+.navbar{
+  height:auto !important;
+  min-height:auto !important;
+  padding-top:6px !important;
+  padding-bottom:8px !important;
+}
+
+.navbar-brand{
+  margin:0 0 4px 0 !important;
+  padding:0 !important;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.navbar-brand img{
+  max-height:52px !important;
+  width:auto !important;
+  max-width:min(92vw, 520px) !important;
+  object-fit:contain !important;
+  display:block !important;
+}
+
+
+.navbar .text-xs{
+  line-height:1.25 !important;
+}
+
+
+.navbar .btn-sm{
+  line-height:1 !important;
+  font-weight:800 !important;
+}
+
+
+@media(max-width:520px){
+  .navbar{
+    margin-top:4px !important;
+    margin-bottom:8px !important;
+    padding-top:4px !important;
+    padding-bottom:6px !important;
+  }
+
+  .navbar-brand img{
+    max-height:40px !important;
+    max-width:92vw !important;
+  }
+
+  .navbar .text-xs{
+    font-size:10.5px !important;
+  }
+
+  .navbar .btn-sm{
+    font-size:10px !important;
+    padding:5px 8px 4px !important;
+  }
+}
+
+@media(max-width:360px){
+  .navbar-brand img{
+    max-height:36px !important;
+  }
+
+  .navbar .btn-sm{
+    font-size:9.5px !important;
+    padding:5px 7px 4px !important;
+  }
+}
+
+.mlbd-live-banner,
+.mlbd-live-banner *{
+  box-sizing:border-box;
+}
+
+.mlbd-live-banner{
+  width:100%;
+  max-width:760px;
+  margin:6px auto 9px;
+  padding:0 10px;
+}
+
+.mlbd-live-card{
+  position:relative;
+  width:100%;
+  overflow:hidden;
+  border-radius:6px;
+  padding:10px 12px;
+  text-align:center;
+  color:#ffffff !important;
+  border:none !important;
+  box-shadow:0 10px 26px rgba(0,0,0,.30);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,0) 34%),
+    repeating-linear-gradient(90deg, rgba(22,101,52,.25) 0 54px, rgba(15,76,50,.18) 54px 108px),
+    linear-gradient(135deg, #07131f 0%, #0d2435 52%, #07111c 100%);
+}
+
+.mlbd-live-card:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.30;
+  background:
+    radial-gradient(circle at 50% 45%, transparent 0 38px, rgba(255,255,255,.18) 39px 40px, transparent 41px),
+    linear-gradient(90deg, transparent 0 49.6%, rgba(255,255,255,.18) 49.6% 50.4%, transparent 50.4% 100%),
+    linear-gradient(0deg, transparent 0 15%, rgba(255,255,255,.10) 15% 15.8%, transparent 15.8% 84.2%, rgba(255,255,255,.10) 84.2% 85%, transparent 85% 100%);
+}
+
+.mlbd-live-card:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    radial-gradient(circle at 16% 15%, rgba(34,211,238,.16), transparent 28%),
+    radial-gradient(circle at 86% 18%, rgba(250,204,21,.13), transparent 26%),
+    linear-gradient(180deg, rgba(255,255,255,.045), transparent 42%, rgba(0,0,0,.18));
+}
+
+
+.mlbd-live-flags{
+  position:absolute;
+  top:0;
+  left:0;
+  right:0;
+  bottom:48px;
+  overflow:hidden;
+  pointer-events:none;
+  z-index:1;
+  -webkit-mask-image:linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
+  mask-image:linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
+}
+
+.mlbd-live-flag{
+  position:absolute;
+  width:96px;
+  height:auto;
+  opacity:.115;
+  filter:saturate(1.08) contrast(1.04);
+  transform:rotate(-7deg);
+}
+
+.mlbd-live-flag.flag-ar{ top:10px; left:14px; }
+.mlbd-live-flag.flag-br{ top:10px; right:14px; transform:rotate(7deg); }
+.mlbd-live-flag.flag-pt{ top:78px; left:38%; transform:translateX(-50%) rotate(5deg); }
+.mlbd-live-flag.flag-fr{ top:78px; right:31%; transform:translateX(50%) rotate(-5deg); }
+
+.mlbd-live-inner{
+  position:relative;
+  z-index:2;
+  display:grid;
+  grid-template-columns:minmax(180px,.9fr) minmax(0,1.7fr);
+  grid-template-areas:
+    "badge players"
+    "title players"
+    "year players"
+    "meta players"
+    "buttons buttons";
+  align-items:center;
+  column-gap:14px;
+  row-gap:5px;
+}
+
+.mlbd-live-badge{
+  grid-area:badge;
+  justify-self:center;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  margin:0;
+  padding:5px 12px 4px;
+  border-radius:999px;
+  background:rgba(2,6,23,.52);
+  color:#bbf7d0 !important;
+  font-size:11px;
+  font-weight:1000;
+  line-height:1;
+  letter-spacing:.08em;
+  white-space:nowrap;
+  box-shadow:0 6px 18px rgba(0,0,0,.18);
+}
+
+.mlbd-live-dot{
+  width:7px;
+  height:7px;
+  border-radius:999px;
+  background:#22c55e;
+  box-shadow:0 0 0 0 rgba(34,197,94,.78), 0 0 10px rgba(34,197,94,.9);
+  animation:mlbdLivePulse 1.25s infinite;
+  flex:0 0 auto;
+}
+
+@keyframes mlbdLivePulse{
+  0%{box-shadow:0 0 0 0 rgba(34,197,94,.75), 0 0 10px rgba(34,197,94,.9)}
+  70%{box-shadow:0 0 0 8px rgba(34,197,94,0), 0 0 10px rgba(34,197,94,.9)}
+  100%{box-shadow:0 0 0 0 rgba(34,197,94,0), 0 0 10px rgba(34,197,94,.9)}
+}
+
+.mlbd-live-title{
+  grid-area:title;
+  margin:0;
+  color:#ffffff !important;
+  font-size:clamp(21px, 2.8vw, 28px);
+  font-weight:1000;
+  line-height:.96;
+  text-transform:uppercase;
+  letter-spacing:-.04em;
+  text-shadow:0 4px 14px rgba(0,0,0,.42);
+}
+
+.mlbd-live-year{
+  grid-area:year;
+  margin:0;
+  color:#facc15 !important;
+  font-size:clamp(17px, 2.2vw, 21px);
+  font-weight:1000;
+  line-height:1;
+  letter-spacing:.03em;
+}
+
+.mlbd-player-grid{
+  grid-area:players;
+  display:grid;
+  grid-template-columns:repeat(4, minmax(0, 1fr));
+  gap:7px;
+  margin:0;
+  align-self:stretch;
+}
+
+.mlbd-live-player{
+  position:relative;
+  min-width:0;
+  aspect-ratio:3 / 4;
+  max-height:118px;
+  overflow:hidden;
+  border-radius:6px;
+  background:linear-gradient(135deg, rgba(14,165,233,.12), rgba(15,23,42,.88));
+  box-shadow:0 7px 14px rgba(0,0,0,.20);
+}
+
+.mlbd-live-player img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center top;
+  transform:scale(1.02);
+  filter:saturate(1.05) contrast(1.03);
+}
+
+.mlbd-live-player:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.03), transparent 45%, rgba(0,0,0,.82)),
+    linear-gradient(90deg, rgba(34,211,238,.14), transparent 24%, transparent 76%, rgba(250,204,21,.12));
+  z-index:1;
+}
+
+.mlbd-player-name{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  z-index:2;
+  padding:15px 3px 4px;
+  color:#ffffff !important;
+  font-size:9px;
+  font-weight:1000;
+  line-height:1;
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  text-shadow:0 2px 8px rgba(0,0,0,.9);
+  background:linear-gradient(180deg, transparent, rgba(0,0,0,.86));
+}
+
+.mlbd-live-meta{
+  grid-area:meta;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  flex-wrap:wrap;
+  margin:0;
+  color:rgba(255,255,255,.90) !important;
+  font-size:10.5px;
+  font-weight:1000;
+  line-height:1;
+  text-transform:uppercase;
+  letter-spacing:.10em;
+}
+
+.mlbd-live-chip{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:4px 7px 3px;
+  border-radius:999px;
+  background:rgba(15,23,42,.58);
+  color:#dbeafe !important;
+  letter-spacing:.03em;
+}
+
+.mlbd-live-chip i{
+  color:#22c55e !important;
+  font-size:.92em;
+}
+
+.mlbd-live-server-row{
+  grid-area:buttons;
+  position:relative;
+  z-index:3;
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:8px;
+  margin-top:3px;
+}
+
+.mlbd-live-server-btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  min-height:36px;
+  padding:9px 8px 8px;
+  border-radius:6px;
+  color:#ffffff !important;
+  text-decoration:none !important;
+  font-size:20px;
+  font-weight:1000;
+  line-height:1;
+  white-space:nowrap;
+  box-shadow:0 8px 18px rgba(0,0,0,.22);
+  transition:transform .15s ease, filter .15s ease;
+}
+
+.mlbd-live-server-btn:hover{
+  color:#ffffff !important;
+  filter:brightness(1.08);
+  transform:translateY(-1px);
+}
+
+.mlbd-live-server-btn:active{
+  transform:scale(.97);
+}
+
+.mlbd-live-server-btn i{
+  color:#ffffff !important;
+  font-size:.9em;
+}
+
+.mlbd-server-1{
+  background:linear-gradient(135deg, #06b6d4, #0284c7);
+}
+
+.mlbd-server-2{
+  background:linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+@media(max-width:680px){
+  .mlbd-live-banner{
+    max-width:100%;
+    margin:6px auto 8px;
+    padding:0 7px;
+  }
+
+  .mlbd-live-card{
+    padding:9px;
+    border-radius:6px;
+  }
+
+  .mlbd-live-flags{
+    bottom:40px;
+  }
+
+  .mlbd-live-flag{
+    width:58px;
+    opacity:.105;
+  }
+
+  .mlbd-live-flag.flag-ar{ top:8px; left:8px; }
+  .mlbd-live-flag.flag-br{ top:8px; right:8px; }
+  .mlbd-live-flag.flag-pt{ top:68px; left:30%; }
+  .mlbd-live-flag.flag-fr{ top:68px; right:30%; }
+
+  .mlbd-live-inner{
+    display:block;
+  }
+
+  .mlbd-live-badge{
+    margin-bottom:5px;
+    padding:4px 9px 4px;
+    font-size:10px;
+  }
+
+  .mlbd-live-title{
+    font-size:18px;
+  }
+
+  .mlbd-live-year{
+    margin:2px 0 7px;
+    font-size:15px;
+  }
+
+  .mlbd-player-grid{
+    gap:5px;
+    margin:0 auto 7px;
+  }
+
+  .mlbd-live-player{
+    max-height:none;
+    border-radius:6px;
+  }
+
+  .mlbd-player-name{
+    font-size:7.8px;
+    padding:13px 2px 4px;
+  }
+
+  .mlbd-live-meta{
+    margin:0 0 7px;
+    gap:4px;
+    font-size:9px;
+    letter-spacing:.08em;
+  }
+
+  .mlbd-live-chip{
+    padding:4px 7px 4px;
+  }
+
+  .mlbd-live-server-row{
+    gap:6px;
+    margin-top:0;
+  }
+
+  .mlbd-live-server-btn{
+    min-height:33px;
+    padding:8px 6px;
+    font-size:16.5px;
+    border-radius:6px;
+  }
+}
+
+@media(max-width:380px){
+  .mlbd-live-card{
+    padding:8px;
+  }
+
+  .mlbd-live-flag{
+    width:48px;
+  }
+
+  .mlbd-player-grid{
+    gap:4px;
+  }
+
+  .mlbd-player-name{
+    font-size:7.2px;
+  }
+
+  .mlbd-live-server-btn{
+    font-size:15.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .mlbd-live-dot{ animation:none; }
+  .mlbd-live-server-btn{ transition:none; }
+}
+</style>
+
+
+
+<link rel="stylesheet" href="/style/mlbd-public-flow.css?v=1787487348-6153">
+<link rel="stylesheet" href="/style/mlbd-upcoming.css?v=1787483216-7623">
+<meta name="4bdecd5267dc6b6c7aeff4d4cd13056fc2b5ebed" content="4bdecd5267dc6b6c7aeff4d4cd13056fc2b5ebed" />
+</head>
+<body id="page-top">
+<script>try{if(/(?:^|;\s*)mlbd_v76_10_hide_18=0(?:;|$)/.test(document.cookie))document.body.classList.add("mlbd-show18");}catch(e){}</script>
+
+<nav class="navbar navbar-expand navbar-light bg-white topbar mt-2 mb-3 py-2">
+  <div class="container-fluid d-flex flex-column align-items-center text-center px-2">
+
+    <a class="navbar-brand" href="/"><img src="https://img.movielinkapp.com/img/movielinkbd.webp" alt="MovieLinkBD.com" title="MovieLinkBD.com" class="img-fluid"></a>
+
+    <div class="text-success fw-semibold text-xs">Working official link: <a href="https://movielinkbd.com"><span class="text-warning fw-bold">MovieLinkBD.com</span></a></div><div class="text-muted text-xs px-2">⚠ যদি সাইট লোড না হয়, <span class="text-info fw-semibold">1.1.1.1 VPN</span> ব্যবহার করে নিচের বিকল্প ডোমেইনগুলোর যেকোনো একটি ব্যবহার করুন:</div>
+
+    <div class="d-flex flex-wrap justify-content-center" style="gap:.5rem"><a href="/" class="btn btn-sm rounded px-2 py-1 text-xs fw-semibold mlbd-home-pill"><i class="fa fa-home"></i> HOME</a><a href="https://movieLinkbd.one" class="btn btn-sm btn-success rounded px-2 py-1 text-xs fw-semibold">.ONE</a><a href="https://movieLinkbd.work" class="btn btn-sm btn-primary rounded px-2 py-1 text-xs fw-semibold">.WORK</a><a href="https://movieLinkbd.shop" class="btn btn-sm btn-warning text-dark rounded px-2 py-1 text-xs fw-semibold">.SHOP</a><a href="https://movieLinkbd.tv" class="btn btn-sm btn-info text-white rounded px-2 py-1 text-xs fw-semibold">.TV</a><a href="/how2download/" class="btn btn-sm rounded px-2 py-1 text-xs fw-semibold mlbd-how2dl-pill"><i class="fa fa-rocket"></i> ডাউনলোড করার নিয়ম</a></div><style>
+.mlbd-u24-btn{position:relative;flex:0 0 auto;display:inline-grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:6px;background:#414750;color:#00eaff!important;cursor:pointer;transition:background .15s}
+.mlbd-u24-btn:hover{background:#4b525c}
+.mlbd-u24-btn .fa{font-size:17px;line-height:1}
+.mlbd-u24-btn .mlbd-u24-n{position:absolute;top:-8px;right:-9px;min-width:20px;height:20px;padding:0 5px;margin:0;border-radius:10px;background:#ef4444!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font:900 11.5px/20px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important;letter-spacing:0;text-align:center;text-shadow:none!important;box-shadow:0 0 0 2px #3a3f44}
+.mlbd-u24-right{display:flex;align-items:center;gap:12px;margin-left:auto;flex:0 0 auto}
+.mlbd-u24-headrow{display:flex;align-items:center;gap:12px;flex-wrap:nowrap;min-width:0}
+.mlbd-u24-headrow .mlbd-page-title{min-width:0}
+.mlbd-u24-ov{position:fixed;inset:0;z-index:99990;background:rgba(0,0,0,.55)}
+.mlbd-u24{position:fixed;top:0;right:0;bottom:0;z-index:99991;width:420px;max-width:100%;display:flex;flex-direction:column;background:#30343a;color:rgba(255,255,255,.88);text-align:left;font-family:inherit;transform:translateX(105%);transition:transform .25s ease;box-shadow:-12px 0 40px rgba(0,0,0,.45)}
+.mlbd-u24.open{transform:none}
+.mlbd-u24[hidden],.mlbd-u24-ov[hidden]{display:none!important}
+.mlbd-u24:focus{outline:none}
+.mlbd-u24-hd{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:16px 16px 8px}
+.mlbd-u24-hd h2{margin:0;font-size:22px;font-weight:800;color:#e6eaf2!important;line-height:1.2}
+.mlbd-u24-hd small{display:block;margin-top:2px;font-size:13px;color:rgba(255,255,255,.6)}
+.mlbd-u24-x{width:40px;height:40px;flex:0 0 40px;border:0!important;border-radius:6px;background:#414750;color:#e6eaf2!important;font-size:17px;cursor:pointer;outline:none!important;box-shadow:none!important}
+.mlbd-u24-x:hover{background:#4b525c}
+.mlbd-u24-x:focus-visible{box-shadow:0 0 0 2px #38bdf8!important}
+.mlbd-u24-tabs{display:flex;gap:6px;padding:6px 16px 12px;overflow-x:auto;scrollbar-width:none}
+.mlbd-u24-tabs::-webkit-scrollbar{display:none}
+.mlbd-u24-tabs button{flex:0 0 auto;height:34px;padding:0 13px;border:0;border-radius:6px;background:#414750;color:rgba(255,255,255,.85);font:700 13.5px/1 inherit;cursor:pointer;white-space:nowrap}
+.mlbd-u24-tabs button i{font-style:normal;opacity:.65;font-size:12px;margin-left:4px}
+.mlbd-u24-tabs button{color:rgba(255,255,255,.88)!important;outline:none!important;box-shadow:none!important}
+.mlbd-u24-tabs button.on{background:#00eaff!important;color:#0b1620!important;-webkit-text-fill-color:#0b1620!important}
+.mlbd-u24-tabs button.on i{opacity:.75;color:#0b1620!important}
+.mlbd-u24-tabs button:focus-visible{box-shadow:0 0 0 2px #38bdf8!important}
+.mlbd-u24-list{list-style:none;margin:0;padding:2px 14px 20px 14px;overflow-y:auto;flex:1;overscroll-behavior:contain}
+.mlbd-u24-list li{position:relative;padding-left:22px}
+.mlbd-u24-list li::before{content:"";position:absolute;left:5px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.08)}
+.mlbd-u24-list li::after{content:"";position:absolute;left:0;top:22px;width:12px;height:12px;border-radius:50%;background:#30343a;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.mlbd-u24-list li.fresh::after{background:#00eaff;box-shadow:0 0 0 3px rgba(0,234,255,.25)}
+.mlbd-u24-it{display:flex;gap:12px;align-items:stretch;margin:0 0 9px;padding:9px;border-radius:6px;background:#3a3f44;text-decoration:none!important;color:inherit!important;transition:background .15s}
+.mlbd-u24-it:hover{background:#414750}
+.mlbd-u24-it img,.mlbd-u24-it .ph{width:60px;height:88px;flex:0 0 60px;border-radius:6px;object-fit:cover;background:#414750}
+.mlbd-u24-bd{min-width:0;flex:1;display:flex;flex-direction:column;justify-content:center;gap:5px}
+.mlbd-u24-when{font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.mlbd-u24-when b{color:#38bdf8}
+.mlbd-u24-t{font-size:15px;font-weight:800;line-height:1.3;color:#e6eaf2;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.mlbd-u24-mt{display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;font-size:12.5px;line-height:1.3;color:rgba(255,255,255,.7)}
+.mlbd-u24-mt>span{white-space:nowrap}
+.mlbd-u24-chip{padding:2px 7px;border-radius:5px;font-size:11.5px;font-weight:800;line-height:1.35}
+.mlbd-u24-lang{color:rgba(255,255,255,.72);font-weight:700}
+.mlbd-u24-chip.new{background:rgba(52,211,153,.18);color:#6ee7b7}
+.mlbd-u24-chip.ep{background:rgba(250,204,21,.16);color:#fde047}
+.mlbd-u24-chip.up{background:rgba(56,189,248,.16);color:#7dd3fc}
+.mlbd-u24-rt{padding:2px 6px;border-radius:5px;background:rgba(251,191,36,.14);color:#fbbf24;font-size:11.5px;font-weight:800}
+.mlbd-u24-empty{padding:30px 10px;text-align:center;color:rgba(255,255,255,.6)}
+body.mlbd-u24-lock{overflow:hidden}
+@media(max-width:480px){.mlbd-u24{width:100%}.mlbd-u24-hd h2{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.mlbd-u24{transition:none}}
+</style>
+<div class="mlbd-u24-ov" id="mlbdU24Ov" hidden></div>
+<aside class="mlbd-u24" id="mlbdU24" aria-label="Last 24 hours" aria-hidden="true" data-noad hidden>
+  <div class="mlbd-u24-hd">
+    <div><h2>Last 24 hours</h2><small id="mlbdU24Sub">Loading…</small></div>
+    <button type="button" class="mlbd-u24-x" id="mlbdU24X" aria-label="Close">✕</button>
+  </div>
+  <div class="mlbd-u24-tabs" id="mlbdU24Tabs" role="tablist"></div>
+  <ol class="mlbd-u24-list" id="mlbdU24List"></ol>
+</aside>
+
+<script>
+(function(){
+  var box=document.getElementById('mlbdU24'),ov=document.getElementById('mlbdU24Ov');
+  if(!box)return;
+  function btns(v){document.querySelectorAll('[data-u24-open]').forEach(function(b){b.setAttribute('aria-expanded',v);});}
+  var data=null,tab='all',loading=false;
+  var TABS=[['all','All'],['episodes','New Episodes'],['movie','Movies'],['series','Series'],['drama','Drama'],['anime','Anime']];
+  var TYPE={movie:'Movie',series:'Series',drama:'Drama',anime:'Anime'};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function ago(ts){var s=Math.max(0,(Date.now()/1000|0)-ts);if(s<3600)return Math.max(1,Math.round(s/60))+' min ago';var h=Math.floor(s/3600);return h+(h===1?' hour ago':' hours ago');}
+  function pick(it){if(tab==='all')return true;if(tab==='episodes')return it.kind==='episodes';return it.type===tab;}
+  function chip(it){if(it.kind==='new')return '<span class="mlbd-u24-chip new">New</span>';if(it.kind==='episodes')return '<span class="mlbd-u24-chip ep">'+esc(it.note||'New episodes')+'</span>';return '<span class="mlbd-u24-chip up">Updated</span>';}
+  function draw(){
+    var c=data.counts||{};
+    document.getElementById('mlbdU24Sub').textContent=(c.all||0)+' updates';
+    document.getElementById('mlbdU24Tabs').innerHTML=TABS.filter(function(t){return t[0]==='all'||c[t[0]];}).map(function(t){return '<button type="button" role="tab" data-t="'+t[0]+'" class="'+(tab===t[0]?'on':'')+'" aria-selected="'+(tab===t[0])+'">'+t[1]+'<i>'+(c[t[0]]||0)+'</i></button>';}).join('');
+    var list=(data.items||[]).filter(pick);
+    document.getElementById('mlbdU24List').innerHTML=list.length?list.map(function(it){
+      var meta=chip(it)+(it.rating?'<span class="mlbd-u24-rt">★ '+Number(it.rating).toFixed(1)+'</span>':'')+(it.langs?'<span class="mlbd-u24-lang">'+esc(it.langs)+'</span>':'');
+      return '<li class="'+((Date.now()/1000-it.ts)<3600?'fresh':'')+'"><a class="mlbd-u24-it" data-mlbd-click-ad="movie-card" href="'+esc(it.href)+'">'
+        +(it.poster?'<img src="'+esc(it.poster)+'" alt="" loading="lazy" decoding="async" onerror="this.outerHTML=\'<span class=ph></span>\'">':'<span class="ph"></span>')
+        +'<span class="mlbd-u24-bd"><span class="mlbd-u24-when"><b>'+ago(it.ts)+'</b> · '+(TYPE[it.type]||'')+'</span><span class="mlbd-u24-t">'+esc(it.title)+'</span><span class="mlbd-u24-mt">'+meta+'</span></span></a></li>';
+    }).join(''):'<li class="mlbd-u24-empty">Nothing here in the last 24 hours.</li>';
+  }
+  var loadedAt=0;
+  function badge(n){document.querySelectorAll('[data-u24-open]').forEach(function(b){var e=b.querySelector('.mlbd-u24-n');
+    if(!n){if(e)e.remove();return;}
+    if(!e){e=document.createElement('b');e.className='mlbd-u24-n';b.appendChild(e);}
+    e.textContent=n>99?'99+':n;b.setAttribute('aria-label','Last 24 hours: '+n+' updates');});}
+  function load(){
+    if(loading)return;loading=true;
+    fetch('/updates/24h',{credentials:'same-origin'}).then(function(r){return r.json();}).then(function(j){data=j;loadedAt=Date.now();badge((j.counts||{}).all||0);draw();}).catch(function(){document.getElementById('mlbdU24List').innerHTML='<li class="mlbd-u24-empty">Could not load — try again.</li>';}).then(function(){loading=false;});
+  }
+  function open(){clearTimeout(box._h);box.hidden=false;void box.offsetWidth;box.classList.add('open');box.setAttribute('aria-hidden','false');btns('true');ov.hidden=false;document.body.classList.add('mlbd-u24-lock');if(!data||Date.now()-loadedAt>60000)load();box.setAttribute('tabindex','-1');setTimeout(function(){try{box.focus({preventScroll:true});}catch(e){}},50);}
+  function close(){box.classList.remove('open');clearTimeout(box._h);box._h=setTimeout(function(){if(!box.classList.contains('open'))box.hidden=true;},300);box.setAttribute('aria-hidden','true');btns('false');ov.hidden=true;document.body.classList.remove('mlbd-u24-lock');}
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-u24-open]');if(!b)return;e.preventDefault();e.stopPropagation();open();},true);
+  document.getElementById('mlbdU24X').addEventListener('click',close);
+  ov.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('open'))close();});
+  
+  function liveCount(){if(!document.querySelector('[data-u24-open]'))return;fetch('/updates/24h?c=1',{credentials:'same-origin'}).then(function(r){return r.json();}).then(function(j){if(j&&typeof j.n==='number')badge(j.n);}).catch(function(){});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',liveCount);else liveCount();
+  document.getElementById('mlbdU24Tabs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!data)return;tab=b.getAttribute('data-t');draw();document.getElementById('mlbdU24List').scrollTop=0;});
+})();
+</script>
+
+  </div>
+</nav>
+<div class="cat-box">
+<a href="/live" class="cat-btn"><svg class="cat-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 10c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m6 2c0-3.3-2.7-6-6-6s-6 2.7-6 6c0 2.2 1.2 4.1 3 5.2l1-1.7c-1.2-.7-2-2-2-3.4c0-2.2 1.8-4 4-4s4 1.8 4 4c0 1.5-.8 2.8-2 3.4l1 1.7c1.8-1 3-3 3-5.2M12 2C6.5 2 2 6.5 2 12c0 3.7 2 6.9 5 8.6l1-1.7c-2.4-1.4-4-4-4-6.9c0-4.4 3.6-8 8-8s8 3.6 8 8c0 3-1.6 5.5-4 6.9l1 1.7c3-1.7 5-4.9 5-8.6c0-5.5-4.5-10-10-10"/></svg> LiveNow</a>
+<a href="/language/bangla" class="cat-btn">🇧🇩 BANGLA</a>
+<a href="/language/bangla-dubbed" class="cat-btn">🎙 BANGLA DUB</a>
+<a href="/bollywood" class="cat-btn">🎬 BOLLYWOOD</a>
+<a href="/language/hindi" class="cat-btn">🇮🇳 HINDI</a>
+<a href="/language/hindi-dubbed" class="cat-btn">🎤 HINDI DUB</a>
+<a href="/language/dual-audio" class="cat-btn">🎧 DUAL AUDIO</a>
+<a href="/language/indonesian" class="cat-btn">🇮🇩 INDONESIAN</a>
+<a href="/language/english" class="cat-btn">🇺🇸 ENGLISH</a>
+<a href="/genre/action" class="cat-btn">⚔️ ACTION</a>
+<a href="/genre/thriller" class="cat-btn">🧩 THRILLER</a>
+<a href="/genre/horror" class="cat-btn">👻 HORROR</a>
+<a href="/genre/romance" class="cat-btn">💕 ROMANCE</a>
+<a href="/type/movies" class="cat-btn">🎬 MOVIES</a>
+<a href="/type/series" class="cat-btn">📺 WEB SERIES</a>
+<a href="/category/wwe" class="cat-btn">🤼 WWE🏅</a>
+<a href="/collection/mcu-marvel-cinematic-universe" class="cat-btn">🛡️ MCU</a>
+<a href="/collection/dc-universe-dceu-dcu" class="cat-btn">🦇 DC</a>
+</div><style>.mlbd-ottbar{width:var(--mlbd-topw,var(--mlbd-canvas));max-width:none;margin:4px auto 2px;padding:0;box-sizing:border-box}.mlbd-ottbar-hd{display:flex;align-items:center;justify-content:space-between;margin:0 0 5px}.mlbd-ottbar-hd b{font-size:12.5px;font-weight:800;letter-spacing:.6px;color:#e7ecf6;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px}.mlbd-ottbar-hd b::before{content:"";width:3px;height:14px;border-radius:2px;background:linear-gradient(#22d3ee,#6366f1)}.mlbd-ottbar-hd a{font-size:11.5px;color:#22d3ee;text-decoration:none;font-weight:700;white-space:nowrap}.mlbd-ott-wrap{position:relative}.mlbd-ott-row{--s:56px;display:flex;justify-content:space-between;gap:16px;overflow-x:auto;overflow-y:hidden;padding:6px 0 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}@media(min-width:1400px){.mlbd-ott-row{--s:80px;gap:12px}.mlbd-ott-lbl{font-size:12px}}.mlbd-ott-row::-webkit-scrollbar{display:none}.mlbd-ott-item{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:12px;text-decoration:none!important;width:calc(var(--s) + 10px)}.mlbd-ott-ava{position:relative;width:var(--s);height:var(--s);border-radius:50%;padding:2.5px;background:var(--oc);box-shadow:0 3px 9px rgba(0,0,0,.45);display:grid;place-items:center;transition:transform .16s ease,box-shadow .16s ease}.mlbd-ott-new{position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);z-index:3;background:linear-gradient(180deg,#f23b45,#d11322);color:#fff!important;font-weight:900;font-size:8.5px;letter-spacing:.2px;line-height:1;padding:3px 7px 2.5px;border-radius:999px;border:1.6px solid #0e1119;box-shadow:0 3px 8px rgba(0,0,0,.5);white-space:nowrap}.mlbd-ott-ava>span:first-child{width:100%;height:100%;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden}.mlbd-ott-ava img{width:100%;height:100%;object-fit:cover;border-radius:50%}.mlbd-ott-badge{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:15px;color:#fff;letter-spacing:-.5px}.mlbd-ott-item:hover .mlbd-ott-ava{transform:translateY(-3px);box-shadow:0 6px 15px rgba(0,0,0,.55)}.mlbd-ott-item:hover .mlbd-ott-lbl{color:#e7ecf6}.mlbd-ott-item.active .mlbd-ott-ava{box-shadow:0 0 0 2px #fff,0 3px 9px rgba(0,0,0,.45)}.mlbd-ott-lbl{font-size:11px;font-weight:700;color:#aab2c4;max-width:calc(var(--s) + 6px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;transition:color .15s}.mlbd-ott-item.active .mlbd-ott-lbl{color:#22d3ee;font-weight:800}@media(max-width:560px){.mlbd-ott-row{--s:46px;gap:12px;justify-content:flex-start}.mlbd-ott-lbl{font-size:10px}.mlbd-ottbar-hd{margin-bottom:5px}}</style><div class="mlbd-ottbar" data-noad data-mlbd-no-click-ad><div class="mlbd-ottbar-hd"><b>Watch by OTT</b><a href="/ott">All platforms →</a></div><div class="mlbd-ott-wrap"><div class="mlbd-ott-row" role="navigation" aria-label="OTT platforms"><a class="mlbd-ott-item" href="/ott/netflix" title="Netflix" style="--oc:#e50914"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/rK1KljqmbvO9HQa1PBFLILWah72.png" alt="Netflix" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 17</span></span><span class="mlbd-ott-lbl">Netflix</span></a><a class="mlbd-ott-item" href="/ott/prime" title="Prime" style="--oc:#00a8e1"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/gMZdpavHmxFNnLpMHwVxfqeux2g.png" alt="Prime" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 13</span></span><span class="mlbd-ott-lbl">Prime</span></a><a class="mlbd-ott-item" href="/ott/jiohotstar" title="JioHotstar" style="--oc:#7b2ff7"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/ledoS6EgdjTNq8F1e6wubUQer18.png" alt="JioHotstar" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 9</span></span><span class="mlbd-ott-lbl">JioHotstar</span></a><a class="mlbd-ott-item" href="/ott/sonyliv" title="SonyLiv" style="--oc:#0a1f44"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/coM4QWbmIOa0xJ5cGR9BRmoV25B.png" alt="SonyLiv" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 10</span></span><span class="mlbd-ott-lbl">SonyLiv</span></a><a class="mlbd-ott-item" href="/ott/zee5" title="Zee5" style="--oc:#6a1b9a"><span class="mlbd-ott-ava"><span><img src="https://movielinkbd.com/cdn/avatar_svzxes1795265348.png" alt="Zee5" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 3</span></span><span class="mlbd-ott-lbl">Zee5</span></a><a class="mlbd-ott-item" href="/ott/chorki" title="Chorki" style="--oc:#e30613"><span class="mlbd-ott-ava"><span><img src="https://movielinkbd.com/cdn/avatar_w4maay1795263722.png" alt="Chorki" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 1</span></span><span class="mlbd-ott-lbl">Chorki</span></a><a class="mlbd-ott-item" href="/ott/bongo" title="Bongo" style="--oc:#e4002b"><span class="mlbd-ott-ava"><span><img src="https://movielinkbd.com/cdn/avatar_2kcgje1795263855.png" alt="Bongo" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 1</span></span><span class="mlbd-ott-lbl">Bongo</span></a><a class="mlbd-ott-item" href="/ott/hoichoi" title="Hoichoi" style="--oc:#e50914"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/8dgAD4EzQWMsyudVwWCFg19998L.png" alt="Hoichoi" loading="lazy" width="56" height="56"></span></span><span class="mlbd-ott-lbl">Hoichoi</span></a><a class="mlbd-ott-item" href="/ott/deepto" title="Deepto Play" style="--oc:#1f6fd6"><span class="mlbd-ott-ava"><span><img src="https://movielinkbd.com/cdn/avatar_h4ojso1795263857.png" alt="Deepto Play" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 1</span></span><span class="mlbd-ott-lbl">Deepto Play</span></a><a class="mlbd-ott-item" href="/ott/iscreen" title="iScreen" style="--oc:#e4002b"><span class="mlbd-ott-ava"><span><img src="https://movielinkbd.com/cdn/avatar_1h6gux1795263859.png" alt="iScreen" loading="lazy" width="56" height="56"></span></span><span class="mlbd-ott-lbl">iScreen</span></a><a class="mlbd-ott-item" href="/ott/mxplayer" title="MX Player" style="--oc:#f8485e"><span class="mlbd-ott-ava"><span><img src="https://movielinkbd.com/cdn/avatar_98x6ka1795265316.png" alt="MX Player" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 4</span></span><span class="mlbd-ott-lbl">MX Player</span></a><a class="mlbd-ott-item" href="/ott/crunchyroll" title="Crunchyroll" style="--oc:#f47521"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png" alt="Crunchyroll" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 7</span></span><span class="mlbd-ott-lbl">Crunchyroll</span></a><a class="mlbd-ott-item" href="/ott/disney" title="Disney+" style="--oc:#113ccf"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/5eZ872CghnHFLB1j8grszbrx0dx.png" alt="Disney+" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 3</span></span><span class="mlbd-ott-lbl">Disney+</span></a><a class="mlbd-ott-item" href="/ott/viki" title="Viki" style="--oc:#ff5d8f"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/AoNsevRecTdVv4xQEf1oLRGO2yh.png" alt="Viki" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 4</span></span><span class="mlbd-ott-lbl">Viki</span></a><a class="mlbd-ott-item" href="/ott/paramount" title="Paramount+" style="--oc:#0064ff"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/pkx3klJlwW5JdtaulvDx6hDNtch.png" alt="Paramount+" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 1</span></span><span class="mlbd-ott-lbl">Paramount+</span></a><a class="mlbd-ott-item" href="/ott/hbomax" title="HBO Max" style="--oc:#7b2ff7"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/skypuy7SXuugIQeYg0IglmzoKaS.png" alt="HBO Max" loading="lazy" width="56" height="56"></span></span><span class="mlbd-ott-lbl">HBO Max</span></a><a class="mlbd-ott-item" href="/ott/hulu" title="Hulu" style="--oc:#1ce783"><span class="mlbd-ott-ava"><span><img src="https://image.tmdb.org/t/p/w154/44uAnmSqvA4yBOdbPWN8YgQHjWm.png" alt="Hulu" loading="lazy" width="56" height="56"></span><span class="mlbd-ott-new">NEW 1</span></span><span class="mlbd-ott-lbl">Hulu</span></a></div></div></div><div class="mlbd-sf">
+    <div class="mlbd-box">
+      <form id="mlbdForm" action="/search" method="GET" autocomplete="off" data-mlbd-suggest-form="1" data-noad data-mlbd-no-click-ad>
+        <div class="mlbd-container"><button type="button" id="mlbd-filt-toggle" class="mlbd-filt-toggle" aria-expanded="false" aria-controls="mlbd-filt-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg><span class="mlbd-filt-txt">Filter</span><i class="mlbd-filt-badge" hidden>0</i><svg class="mlbd-filt-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <input type="text" 
+            id="mlbdInput" 
+            name="q"
+            data-mlbd-suggest="1" 
+            autocomplete="off" 
+            required
+            value=""
+            placeholder="Movie বা Series-এর English নাম লিখুন"
+            class="mlbd-input"
+          >
+          <span id="mlbdClear" class="mlbd-clear">×</span>
+          <button class="mlbd-btn" type="submit">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </form>
+    </div><div class="mlbd-filt-backdrop" id="mlbd-filt-backdrop"></div><form class="mlbd-filt-panel" id="mlbd-filt-panel" method="get" action="/filter" aria-label="Smart filter"><div class="fp-top"><span class="fp-top-t">Filter</span><span class="fp-top-c"><b id="fp-n">—</b> results</span><button type="button" class="fp-close" id="mlbd-filt-close" aria-label="Close filter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="fp-tabs" role="tablist"><button type="button" class="fp-tab on" data-tab="cat" role="tab" aria-selected="true"><span class="fp-tl">Category</span><i class="fp-tc" hidden>0</i></button><button type="button" class="fp-tab" data-tab="genre" role="tab" aria-selected="false"><span class="fp-tl">Genre</span><i class="fp-tc" hidden>0</i></button><button type="button" class="fp-tab" data-tab="lang" role="tab" aria-selected="false"><span class="fp-tl">Language</span><i class="fp-tc" hidden>0</i></button><button type="button" class="fp-tab" data-tab="yr" role="tab" aria-selected="false"><span class="fp-tl">Year</span><i class="fp-tc" hidden>0</i></button></div><div class="fp-panes"><div class="fp-pane on" data-pane="cat"><div class="fp-list"><label class="fp-opt"><input type="checkbox" name="cat[]" value="movies"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎬</span><span class="fp-ol">Movies</span></label><label class="fp-opt"><input type="checkbox" name="cat[]" value="hollywood"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎞️</span><span class="fp-ol">Hollywood</span></label><label class="fp-opt"><input type="checkbox" name="cat[]" value="south"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🌶️</span><span class="fp-ol">South Indian</span></label><label class="fp-opt"><input type="checkbox" name="cat[]" value="kdrama"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎭</span><span class="fp-ol">K-C-J Drama 🇰🇷🇨🇳🇯🇵</span></label><label class="fp-opt"><input type="checkbox" name="cat[]" value="bollywood"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇮🇳</span><span class="fp-ol">Bollywood</span></label><label class="fp-opt"><input type="checkbox" name="cat[]" value="series"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">📺</span><span class="fp-ol">Web Series</span></label><label class="fp-opt"><input type="checkbox" name="cat[]" value="bengali"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇧🇩</span><span class="fp-ol">Bangla</span></label><label class="fp-opt"><input type="checkbox" name="cat[]" value="cartoon"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎨</span><span class="fp-ol">Animation</span></label><label class="fp-opt"><input type="checkbox" name="cat[]" value="anime"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🍥</span><span class="fp-ol">Anime</span></label><span class="fp-fade" aria-hidden="true"></span></div></div><div class="fp-pane" data-pane="genre"><div class="fp-sw"><input type="text" class="fp-search" placeholder="Genre খুঁজুন…" autocomplete="off" aria-label="Genre search"></div><div class="fp-list"><label class="fp-opt"><input type="checkbox" name="genre[]" value="action"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">⚔️</span><span class="fp-ol">Action</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="thriller"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🧩</span><span class="fp-ol">Thriller</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="horror"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">👻</span><span class="fp-ol">Horror</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="survival"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🏝️</span><span class="fp-ol">Survival</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="adventure"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🧭</span><span class="fp-ol">Adventure</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="romance"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">💕</span><span class="fp-ol">Romance</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="drama"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎭</span><span class="fp-ol">Drama</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="crime"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🔪</span><span class="fp-ol">Crime</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="scifi"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🚀</span><span class="fp-ol">Sci-Fi</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="fantasy"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🧙</span><span class="fp-ol">Fantasy</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="mystery"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🕵️</span><span class="fp-ol">Mystery</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="animation"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎨</span><span class="fp-ol">Animation</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="comedy"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">😂</span><span class="fp-ol">Comedy</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="documentary"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎥</span><span class="fp-ol">Documentary</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="family"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">👨‍👩‍👧</span><span class="fp-ol">Family</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="history"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🏛️</span><span class="fp-ol">Historical</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="music"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎵</span><span class="fp-ol">Music</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="musical"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎶</span><span class="fp-ol">Musical</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="war"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎖️</span><span class="fp-ol">War</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="western"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🤠</span><span class="fp-ol">Western</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="sport"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🏆</span><span class="fp-ol">Sports</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="biography"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">📖</span><span class="fp-ol">Biographical</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="superhero"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🦸</span><span class="fp-ol">Superhero</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="suspense"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">😨</span><span class="fp-ol">Suspense</span></label><label class="fp-opt"><input type="checkbox" name="genre[]" value="fifa"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">⚽</span><span class="fp-ol">FIFA</span></label><span class="fp-fade" aria-hidden="true"></span></div></div><div class="fp-pane" data-pane="lang"><div class="fp-sw"><input type="text" class="fp-search" placeholder="Language খুঁজুন…" autocomplete="off" aria-label="Language search"></div><div class="fp-list"><label class="fp-opt"><input type="checkbox" name="lang[]" value="bangla"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇧🇩</span><span class="fp-ol">Bangla</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="hindi"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇮🇳</span><span class="fp-ol">Hindi</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="hindidub"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎤</span><span class="fp-ol">Hindi Dubbed</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="dual"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎧</span><span class="fp-ol">Dual Audio</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="english"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇺🇸</span><span class="fp-ol">English</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="korean"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇰🇷</span><span class="fp-ol">Korean</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="japanese"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇯🇵</span><span class="fp-ol">Japanese</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="chinese"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇨🇳</span><span class="fp-ol">Chinese</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="tamil"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎷</span><span class="fp-ol">Tamil</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="telugu"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">⭐</span><span class="fp-ol">Telugu</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="malayalam"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🥥</span><span class="fp-ol">Malayalam</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="kannada"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🌴</span><span class="fp-ol">Kannada</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="marathi"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🌶️</span><span class="fp-ol">Marathi</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="punjabi"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🥁</span><span class="fp-ol">Punjabi</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="bangladub"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎙️</span><span class="fp-ol">Bangla Dubbed</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="french"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇫🇷</span><span class="fp-ol">French</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="german"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇩🇪</span><span class="fp-ol">German</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="gujrati"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🌸</span><span class="fp-ol">Gujrati</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="indonesian"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇮🇩</span><span class="fp-ol">Indonesian</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="italian"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🎬</span><span class="fp-ol">Italian</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="malaysian"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇲🇾</span><span class="fp-ol">Malaysian</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="others"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🌐</span><span class="fp-ol">Others</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="portuguese"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇵🇹</span><span class="fp-ol">Portuguese</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="spanish"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇪🇸</span><span class="fp-ol">Spanish</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="turkish"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇹🇷</span><span class="fp-ol">Turkish</span></label><label class="fp-opt"><input type="checkbox" name="lang[]" value="vietnamese"><span class="fp-box"></span><span class="fp-ic" aria-hidden="true">🇻🇳</span><span class="fp-ol">Vietnamese</span></label><span class="fp-fade" aria-hidden="true"></span></div></div><div class="fp-pane" data-pane="yr"><div class="fp-sw"><input type="text" class="fp-search" placeholder="Year খুঁজুন…" autocomplete="off" aria-label="Year search"></div><div class="fp-list"><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2026"><span class="fp-box"></span><span class="fp-ol">2026</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2025"><span class="fp-box"></span><span class="fp-ol">2025</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2024"><span class="fp-box"></span><span class="fp-ol">2024</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2023"><span class="fp-box"></span><span class="fp-ol">2023</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2022"><span class="fp-box"></span><span class="fp-ol">2022</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2021"><span class="fp-box"></span><span class="fp-ol">2021</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2020"><span class="fp-box"></span><span class="fp-ol">2020</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2019"><span class="fp-box"></span><span class="fp-ol">2019</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2018"><span class="fp-box"></span><span class="fp-ol">2018</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2017"><span class="fp-box"></span><span class="fp-ol">2017</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2016"><span class="fp-box"></span><span class="fp-ol">2016</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2015"><span class="fp-box"></span><span class="fp-ol">2015</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2014"><span class="fp-box"></span><span class="fp-ol">2014</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2013"><span class="fp-box"></span><span class="fp-ol">2013</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2012"><span class="fp-box"></span><span class="fp-ol">2012</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2011"><span class="fp-box"></span><span class="fp-ol">2011</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2010"><span class="fp-box"></span><span class="fp-ol">2010</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2009"><span class="fp-box"></span><span class="fp-ol">2009</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2008"><span class="fp-box"></span><span class="fp-ol">2008</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2007"><span class="fp-box"></span><span class="fp-ol">2007</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2006"><span class="fp-box"></span><span class="fp-ol">2006</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2005"><span class="fp-box"></span><span class="fp-ol">2005</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2004"><span class="fp-box"></span><span class="fp-ol">2004</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2003"><span class="fp-box"></span><span class="fp-ol">2003</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2002"><span class="fp-box"></span><span class="fp-ol">2002</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2001"><span class="fp-box"></span><span class="fp-ol">2001</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="2000"><span class="fp-box"></span><span class="fp-ol">2000</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1999"><span class="fp-box"></span><span class="fp-ol">1999</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1998"><span class="fp-box"></span><span class="fp-ol">1998</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1997"><span class="fp-box"></span><span class="fp-ol">1997</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1996"><span class="fp-box"></span><span class="fp-ol">1996</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1995"><span class="fp-box"></span><span class="fp-ol">1995</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1994"><span class="fp-box"></span><span class="fp-ol">1994</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1993"><span class="fp-box"></span><span class="fp-ol">1993</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1992"><span class="fp-box"></span><span class="fp-ol">1992</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1991"><span class="fp-box"></span><span class="fp-ol">1991</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1990"><span class="fp-box"></span><span class="fp-ol">1990</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1989"><span class="fp-box"></span><span class="fp-ol">1989</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1988"><span class="fp-box"></span><span class="fp-ol">1988</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1987"><span class="fp-box"></span><span class="fp-ol">1987</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1986"><span class="fp-box"></span><span class="fp-ol">1986</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1985"><span class="fp-box"></span><span class="fp-ol">1985</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1984"><span class="fp-box"></span><span class="fp-ol">1984</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1983"><span class="fp-box"></span><span class="fp-ol">1983</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1982"><span class="fp-box"></span><span class="fp-ol">1982</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1981"><span class="fp-box"></span><span class="fp-ol">1981</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1980"><span class="fp-box"></span><span class="fp-ol">1980</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1979"><span class="fp-box"></span><span class="fp-ol">1979</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1978"><span class="fp-box"></span><span class="fp-ol">1978</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1977"><span class="fp-box"></span><span class="fp-ol">1977</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1976"><span class="fp-box"></span><span class="fp-ol">1976</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1975"><span class="fp-box"></span><span class="fp-ol">1975</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1974"><span class="fp-box"></span><span class="fp-ol">1974</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1973"><span class="fp-box"></span><span class="fp-ol">1973</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1972"><span class="fp-box"></span><span class="fp-ol">1972</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1971"><span class="fp-box"></span><span class="fp-ol">1971</span></label><label class="fp-opt noic"><input type="checkbox" name="yr[]" value="1970"><span class="fp-box"></span><span class="fp-ol">1970</span></label><span class="fp-fade" aria-hidden="true"></span></div></div></div><div class="fp-foot"><a class="fp-reset" href="/filter">Reset</a><button type="submit" class="fp-apply"><span>Show Results</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></form><style>
+.mlbd-sf{position:relative;width:var(--mlbd-topw);margin:12px auto}
+.mlbd-sf>.mlbd-box{width:100%!important;margin:0!important}
+.mlbd-sf .mlbd-container{min-width:0}
+.mlbd-sf .mlbd-input{min-width:0}
+.mlbd-sf .mlbd-btn{flex:0 0 auto}
+
+.mlbd-filt-toggle{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;background:#172231;color:#dbe8f4;border:0;border-right:1px solid rgba(255,255,255,.14);padding:0 15px;font-weight:700;font-size:15px;cursor:pointer;outline:none;white-space:nowrap;transition:background .14s,color .14s}
+.mlbd-filt-toggle:hover{background:#1d2b3d;color:#fff}
+.mlbd-filt-toggle.has{color:#fff}
+.mlbd-filt-toggle>svg:first-child{width:18px;height:18px;stroke:#ffc107;fill:none;stroke-width:2.2;stroke-linecap:round}
+.mlbd-filt-badge{min-width:19px;height:19px;padding:0 5px;display:grid;place-items:center;border-radius:999px;background:#15a7bd;color:#06131b;font-size:.72rem;font-weight:800;font-style:normal;font-variant-numeric:tabular-nums}
+.mlbd-filt-chev{width:14px;height:14px;stroke:#90a2b2;fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s,stroke .15s}
+.mlbd-sf.open .mlbd-filt-chev{transform:rotate(180deg);stroke:#ffc107}
+@media(max-width:560px){.mlbd-filt-txt{display:none}.mlbd-filt-toggle{padding:0 13px;gap:5px}}
+
+.mlbd-filt-panel{display:none;position:absolute;z-index:140;left:0;right:0;top:calc(100% + 7px);background:#1e293b;border:1.5px solid #178a9d;border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.62);padding:0;overflow:hidden}
+.mlbd-sf.open .mlbd-filt-panel{display:block;animation:fppop .15s ease}
+@keyframes fppop{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:none}}
+
+.fp-top{display:flex;align-items:center;gap:12px;padding:14px 14px 13px;background:#19222f}
+.fp-top-t{font-size:1.06rem;font-weight:800;color:#f4f8fc;letter-spacing:-.01em}
+.fp-top-c{margin-left:auto;font-size:.9rem;color:#9fb0c3;font-weight:600;white-space:nowrap}
+.fp-top-c b{color:#f4f9fd;font-weight:800;font-size:1.06rem;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.fp-close{flex:0 0 auto;appearance:none;border:0;cursor:pointer;width:32px;height:32px;border-radius:7px;background:#243244;display:grid;place-items:center;transition:background .13s}
+.fp-close:hover{background:#2f4056}
+.fp-close svg{width:17px;height:17px;stroke:#cdd9e6;fill:none;stroke-width:2.3;stroke-linecap:round}
+...
