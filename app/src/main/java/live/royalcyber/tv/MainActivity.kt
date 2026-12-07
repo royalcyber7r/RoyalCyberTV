@@ -1,4 +1,3 @@
-
 package live.royalcyber.tv
 
 import android.app.AlertDialog
@@ -93,7 +92,7 @@ class MainActivity : AppCompatActivity() {
     private var searchWasVisible = false
     private var updateCheckStarted = false
 
-    private var normalPlayerHeight = 220
+    private val normalPlayerHeight = 220
     private var bottomNavigationBaseHeight = 76
 
     private val handler = Handler(Looper.getMainLooper())
@@ -106,11 +105,8 @@ class MainActivity : AppCompatActivity() {
     private val notificationPrefsName =
         "royalcyber_notification_prefs"
 
-    private val knownChannelsKey =
-        "known_channels"
-
-    private val pendingNotificationsKey =
-        "pending_notifications"
+    private val knownChannelsKey = "known_channels"
+    private val pendingNotificationsKey = "pending_notifications"
 
     private val hideControlsRunnable = Runnable {
         if (
@@ -123,13 +119,10 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    /*
-     * URL SETTINGS
-     *
-     * যেসব URL জানা আছে সেগুলো এখানে দেওয়া হয়েছে।
-     * যেসব URL এখনো দেওয়া হয়নি সেগুলো "" রাখা হয়েছে।
-     * পরে শুধু এই জায়গায় URL বসালেই হবে।
-     */
+    // ---------------------------------------------------------
+    // URL SETTINGS
+    // এখানে URL পরিবর্তন করলেই হবে।
+    // ---------------------------------------------------------
 
     private val baseMovieSite =
         "https://7pcc2y.movielinkbd.de"
@@ -245,7 +238,6 @@ class MainActivity : AppCompatActivity() {
         setupSocialLinks()
 
         showHomePage()
-
         loadChannelsFromJson()
 
         mainScrollView.post {
@@ -305,7 +297,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     // ---------------------------------------------------------
-    // HOME PAGE SECTIONS
+    // HOME PAGE
     // ---------------------------------------------------------
 
     private fun setupHomeSections() {
@@ -316,8 +308,9 @@ class MainActivity : AppCompatActivity() {
         buildCardRows(exploreContainer, exploreUrls, 2)
         buildCardRows(ottContainer, ottUrls, 2)
         buildCardRows(recentContainer, recentUrls, 2)
-        buildChipRows(genresContainer, genreUrls, true)
-        buildChipRows(languagesContainer, languageUrls, true)
+
+        buildChipRows(genresContainer, genreUrls)
+        buildChipRows(languagesContainer, languageUrls)
     }
 
     private fun buildCardRows(
@@ -327,9 +320,8 @@ class MainActivity : AppCompatActivity() {
     ) {
         container.removeAllViews()
 
-        val entries = items.entries.toList()
+        items.entries.toList().chunked(columns).forEach { rowItems ->
 
-        entries.chunked(columns).forEach { rowItems ->
             val row = LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER
@@ -340,6 +332,7 @@ class MainActivity : AppCompatActivity() {
             }
 
             rowItems.forEach { item ->
+
                 val card = TextView(this).apply {
                     text = item.key
                     gravity = Gravity.CENTER
@@ -347,13 +340,17 @@ class MainActivity : AppCompatActivity() {
                     setTextColor(Color.WHITE)
                     typeface = Typeface.DEFAULT_BOLD
                     setPadding(dp(8), dp(17), dp(8), dp(17))
+
                     background = roundedBackground(
                         Color.rgb(25, 39, 61),
                         dp(10).toFloat()
                     )
+
                     isClickable = true
                     isFocusable = true
+                    isFocusableInTouchMode = !isAndroidTV
                     contentDescription = item.key
+
                     setOnClickListener {
                         if (item.key.equals("Live TV", true)) {
                             showLiveTvPage()
@@ -389,21 +386,23 @@ class MainActivity : AppCompatActivity() {
 
     private fun buildChipRows(
         container: LinearLayout,
-        items: Map<String, String>,
-        twoColumns: Boolean
+        items: Map<String, String>
     ) {
         container.removeAllViews()
 
-        val entries = items.entries.toList()
-        val columns = if (twoColumns) 2 else 1
+        items.entries.toList().chunked(2).forEach { rowItems ->
 
-        entries.chunked(columns).forEach { rowItems ->
             val row = LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER
+                layoutParams = LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT
+                )
             }
 
             rowItems.forEach { item ->
+
                 val chip = TextView(this).apply {
                     text = item.key
                     gravity = Gravity.CENTER
@@ -411,12 +410,16 @@ class MainActivity : AppCompatActivity() {
                     setTextColor(Color.WHITE)
                     typeface = Typeface.DEFAULT_BOLD
                     setPadding(dp(5), dp(12), dp(5), dp(12))
+
                     background = roundedBackground(
                         Color.rgb(29, 39, 55),
                         dp(7).toFloat()
                     )
+
                     isClickable = true
                     isFocusable = true
+                    isFocusableInTouchMode = !isAndroidTV
+
                     setOnClickListener {
                         openConfiguredUrl(
                             baseMovieSite + item.value,
@@ -436,7 +439,7 @@ class MainActivity : AppCompatActivity() {
                 row.addView(chip, params)
             }
 
-            if (rowItems.size < columns) {
+            if (rowItems.size < 2) {
                 row.addView(
                     View(this),
                     LinearLayout.LayoutParams(0, dp(43), 1f)
@@ -461,10 +464,7 @@ class MainActivity : AppCompatActivity() {
         return (value * resources.displayMetrics.density).toInt()
     }
 
-    private fun openConfiguredUrl(
-        url: String,
-        title: String
-    ) {
+    private fun openConfiguredUrl(url: String, title: String) {
         if (url.isBlank()) {
             Toast.makeText(
                 this,
@@ -488,6 +488,7 @@ class MainActivity : AppCompatActivity() {
 
         homePage.visibility = View.VISIBLE
         liveTvPage.visibility = View.GONE
+
         searchBox.visibility = View.GONE
         searchBox.text.clear()
 
@@ -495,6 +496,7 @@ class MainActivity : AppCompatActivity() {
 
         if (isAndroidTV) {
             homePage.isFocusable = true
+            homePage.requestFocus()
         }
     }
 
@@ -513,15 +515,13 @@ class MainActivity : AppCompatActivity() {
 
         channelRecycler.post {
             updateRecyclerHeight()
-        }
 
-        mainScrollView.scrollTo(0, 0)
-
-        if (isAndroidTV) {
-            channelRecycler.post {
+            if (isAndroidTV) {
                 channelRecycler.requestFocus()
             }
         }
+
+        mainScrollView.scrollTo(0, 0)
     }
 
     // ---------------------------------------------------------
@@ -592,6 +592,7 @@ class MainActivity : AppCompatActivity() {
                         playChannel(channels[0], false)
                     }
                 }
+
             } catch (_: Exception) {
                 runOnUiThread {
                     if (!isFinishing && !isDestroyed) {
@@ -656,6 +657,7 @@ class MainActivity : AppCompatActivity() {
                 .apply()
 
             savePendingNotifications(pending)
+
         } catch (_: Exception) {
         }
     }
@@ -693,7 +695,9 @@ class MainActivity : AppCompatActivity() {
             val json = JSONArray()
 
             notifications.forEach {
-                if (it.isNotBlank()) json.put(it.trim())
+                if (it.isNotBlank()) {
+                    json.put(it.trim())
+                }
             }
 
             getSharedPreferences(
@@ -702,6 +706,7 @@ class MainActivity : AppCompatActivity() {
             ).edit()
                 .putString(pendingNotificationsKey, json.toString())
                 .apply()
+
         } catch (_: Exception) {
         }
     }
@@ -727,10 +732,14 @@ class MainActivity : AppCompatActivity() {
         AlertDialog.Builder(this)
             .setTitle("Notification")
             .setItems(items) { dialog, which ->
-                if (which !in pending.indices) return@setItems
+
+                if (which !in pending.indices) {
+                    return@setItems
+                }
 
                 val channelName = pending[which]
                 val remaining = pending.toMutableList()
+
                 remaining.removeAt(which)
                 savePendingNotifications(remaining)
 
@@ -810,6 +819,7 @@ class MainActivity : AppCompatActivity() {
         ViewCompat.setOnApplyWindowInsetsListener(
             bottomNavigation
         ) { view, insets ->
+
             val navInsets = insets.getInsets(
                 WindowInsetsCompat.Type.navigationBars()
             )
@@ -870,12 +880,7 @@ class MainActivity : AppCompatActivity() {
             (itemCount + columns - 1) / columns
         }
 
-        val rowHeightDp = 145
-        val bottomPaddingDp = 15
-
-        val heightPx = dp(
-            rows * rowHeightDp + bottomPaddingDp
-        )
+        val heightPx = dp(rows * 145 + 15)
 
         val params = channelRecycler.layoutParams
         params.height = heightPx
@@ -949,6 +954,7 @@ class MainActivity : AppCompatActivity() {
                     }
                 }
             )
+
         } catch (_: Exception) {
             player = null
 
@@ -965,6 +971,7 @@ class MainActivity : AppCompatActivity() {
     // ---------------------------------------------------------
 
     private fun setupPlayerControls() {
+
         playPauseButton.setOnClickListener {
             val exoPlayer = player ?: return@setOnClickListener
 
@@ -982,6 +989,7 @@ class MainActivity : AppCompatActivity() {
 
                 updatePlayPauseButton(exoPlayer.isPlaying)
                 showControlsTemporarily()
+
             } catch (_: Exception) {
             }
         }
@@ -991,6 +999,7 @@ class MainActivity : AppCompatActivity() {
                 player?.seekBack()
             } catch (_: Exception) {
             }
+
             showControlsTemporarily()
         }
 
@@ -999,6 +1008,7 @@ class MainActivity : AppCompatActivity() {
                 player?.seekForward()
             } catch (_: Exception) {
             }
+
             showControlsTemporarily()
         }
 
@@ -1094,6 +1104,7 @@ class MainActivity : AppCompatActivity() {
                     }
                 }
             }
+
         } catch (_: Exception) {
             liveText.text = "●  ERROR"
             updatePlayPauseButton(false)
@@ -1125,6 +1136,7 @@ class MainActivity : AppCompatActivity() {
             exoPlayer.playWhenReady = true
             exoPlayer.play()
             updatePlayPauseButton(true)
+
         } catch (_: Exception) {
         }
     }
@@ -1134,11 +1146,15 @@ class MainActivity : AppCompatActivity() {
     // ---------------------------------------------------------
 
     private fun setupSearch() {
+
         searchButton.setOnClickListener {
+
             if (homePage.visibility == View.VISIBLE) {
                 showLiveTvPage()
+
                 searchBox.visibility = View.VISIBLE
                 searchBox.requestFocus()
+
                 return@setOnClickListener
             }
 
@@ -1157,6 +1173,7 @@ class MainActivity : AppCompatActivity() {
 
         searchBox.addTextChangedListener(
             object : TextWatcher {
+
                 override fun beforeTextChanged(
                     s: CharSequence?,
                     start: Int,
@@ -1190,9 +1207,7 @@ class MainActivity : AppCompatActivity() {
                     }
                 }
 
-                override fun afterTextChanged(
-                    s: Editable?
-                ) = Unit
+                override fun afterTextChanged(s: Editable?) = Unit
             }
         )
     }
@@ -1243,11 +1258,15 @@ class MainActivity : AppCompatActivity() {
         handler.removeCallbacks(hideControlsRunnable)
 
         window.decorView.post {
-            if (isFullscreen) applyFullscreenPlayerSize()
+            if (isFullscreen) {
+                applyFullscreenPlayerSize()
+            }
         }
 
         window.decorView.postDelayed({
-            if (isFullscreen) applyFullscreenPlayerSize()
+            if (isFullscreen) {
+                applyFullscreenPlayerSize()
+            }
         }, 250)
     }
 
@@ -1259,7 +1278,9 @@ class MainActivity : AppCompatActivity() {
 
         if (width <= 0 || height <= 0) {
             window.decorView.post {
-                if (isFullscreen) applyFullscreenPlayerSize()
+                if (isFullscreen) {
+                    applyFullscreenPlayerSize()
+                }
             }
             return
         }
@@ -1289,7 +1310,9 @@ class MainActivity : AppCompatActivity() {
         showSystemBars()
 
         window.decorView.postDelayed({
-            if (!isFullscreen) restoreNormalLayout()
+            if (!isFullscreen) {
+                restoreNormalLayout()
+            }
         }, 250)
     }
 
@@ -1305,20 +1328,30 @@ class MainActivity : AppCompatActivity() {
             headerLayout.visibility = View.VISIBLE
             bottomNavigation.visibility = View.VISIBLE
 
+            // Home এবং Live TV-এর Visibility আলাদা রাখা হচ্ছে।
             if (liveTvPage.visibility == View.VISIBLE) {
+                homePage.visibility = View.GONE
+                liveTvPage.visibility = View.VISIBLE
+
                 currentChannelPanel.visibility = View.VISIBLE
                 channelTitle.visibility = View.VISIBLE
                 channelRecycler.visibility = View.VISIBLE
-                footerLayout.visibility = View.VISIBLE
             } else {
-                currentChannelPanel.visibility = View.VISIBLE
-                channelTitle.visibility = View.VISIBLE
-                channelRecycler.visibility = View.VISIBLE
-                footerLayout.visibility = View.VISIBLE
+                homePage.visibility = View.VISIBLE
+                liveTvPage.visibility = View.GONE
             }
 
+            footerLayout.visibility = View.VISIBLE
+
             searchBox.visibility =
-                if (searchWasVisible) View.VISIBLE else View.GONE
+                if (
+                    liveTvPage.visibility == View.VISIBLE &&
+                    searchWasVisible
+                ) {
+                    View.VISIBLE
+                } else {
+                    View.GONE
+                }
 
             mainScrollView.isVerticalScrollBarEnabled = true
             mainScrollView.overScrollMode = View.OVER_SCROLL_NEVER
@@ -1336,6 +1369,7 @@ class MainActivity : AppCompatActivity() {
             playerControls.visibility = View.VISIBLE
             showControlsTemporarily()
             playerContainer.requestLayout()
+
         } catch (_: Exception) {
         }
     }
@@ -1348,9 +1382,11 @@ class MainActivity : AppCompatActivity() {
             )
 
             controller.hide(WindowInsetsCompat.Type.systemBars())
+
             controller.systemBarsBehavior =
                 WindowInsetsControllerCompat
                     .BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+
         } catch (_: Exception) {
         }
     }
@@ -1364,6 +1400,7 @@ class MainActivity : AppCompatActivity() {
 
             controller.show(WindowInsetsCompat.Type.systemBars())
             ViewCompat.requestApplyInsets(bottomNavigation)
+
         } catch (_: Exception) {
         }
     }
@@ -1401,6 +1438,7 @@ class MainActivity : AppCompatActivity() {
     // ---------------------------------------------------------
 
     private fun setupBottomMenu() {
+
         findViewById<View>(R.id.menu_home).setOnClickListener {
             showHomePage()
         }
@@ -1455,6 +1493,7 @@ class MainActivity : AppCompatActivity() {
     // ---------------------------------------------------------
 
     private fun setupSocialLinks() {
+
         footerFacebook.setOnClickListener {
             openUrl("https://www.facebook.com/royalcyber.7r")
         }
@@ -1482,13 +1521,16 @@ class MainActivity : AppCompatActivity() {
                 Intent.ACTION_VIEW,
                 Uri.parse(url)
             )
+
             startActivity(intent)
+
         } catch (_: ActivityNotFoundException) {
             Toast.makeText(
                 this,
                 "Link খোলা যাচ্ছে না",
                 Toast.LENGTH_SHORT
             ).show()
+
         } catch (_: Exception) {
             Toast.makeText(
                 this,
@@ -1524,7 +1566,9 @@ class MainActivity : AppCompatActivity() {
             hideSystemBars()
 
             window.decorView.post {
-                if (isFullscreen) applyFullscreenPlayerSize()
+                if (isFullscreen) {
+                    applyFullscreenPlayerSize()
+                }
             }
         } else {
             ViewCompat.requestApplyInsets(bottomNavigation)
@@ -1532,6 +1576,7 @@ class MainActivity : AppCompatActivity() {
 
         player?.let { exoPlayer ->
             when (exoPlayer.playbackState) {
+
                 Player.STATE_IDLE,
                 Player.STATE_ENDED -> {
                     if (currentChannel != null) {
