@@ -1,5 +1,6 @@
 package live.royalcyber.tv
 
+import android.annotation.SuppressLint
 import android.app.AlertDialog
 import android.content.ActivityNotFoundException
 import android.content.Intent
@@ -19,6 +20,10 @@ import android.text.TextWatcher
 import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
+import android.webkit.WebChromeClient
+import android.webkit.WebResourceRequest
+import android.webkit.WebView
+import android.webkit.WebViewClient
 import android.widget.EditText
 import android.widget.ImageButton
 import android.widget.ImageView
@@ -111,6 +116,10 @@ class MainActivity : AppCompatActivity() {
     private var searchWasVisible = false
     private var updateCheckStarted = false
 
+    // OTT WebView
+    private var ottWebView: WebView? = null
+    private var ottWebContainer: LinearLayout? = null
+
     private val normalPlayerHeight = 220
     private var bottomNavigationBaseHeight = 76
 
@@ -161,9 +170,6 @@ class MainActivity : AppCompatActivity() {
         "Anime" to "",
         "Music" to ""
     )
-
-    // OTT URL এখন JSON থেকে আসবে।
-    // এখানে আর OTT URL ফাঁকা Map ব্যবহার করা হচ্ছে না।
 
     private val recentUrls = linkedMapOf(
         "Movie" to "",
@@ -233,7 +239,6 @@ class MainActivity : AppCompatActivity() {
 
     private val handlerUpdateDelay = 1500L
 
-    // লোগো ক্যাশ
     private val ottLogoCache =
         ConcurrentHashMap<String, android.graphics.Bitmap>()
 
@@ -329,7 +334,6 @@ class MainActivity : AppCompatActivity() {
 
         buildCardRows(exploreContainer, exploreUrls, 2)
 
-        // OTT JSON থেকে আলাদাভাবে তৈরি হবে।
         ottContainer.removeAllViews()
 
         buildCardRows(recentContainer, recentUrls, 2)
@@ -471,7 +475,7 @@ class MainActivity : AppCompatActivity() {
                     buildOttPlatformRows(platforms)
                 }
 
-            } catch (e: Exception) {
+            } catch (_: Exception) {
                 runOnUiThread {
                     if (!isFinishing && !isDestroyed) {
                         ottContainer.removeAllViews()
@@ -553,8 +557,9 @@ class MainActivity : AppCompatActivity() {
                     isFocusableInTouchMode = !isAndroidTV
                     contentDescription = platform.name
 
+                    // OTT এখন অ্যাপের ভেতরে খুলবে
                     setOnClickListener {
-                        openConfiguredUrl(
+                        openOttInApp(
                             platform.url,
                             platform.name
                         )
@@ -617,6 +622,242 @@ class MainActivity : AppCompatActivity() {
             }
 
             ottContainer.addView(row)
+        }
+    }
+
+    // ---------------------------------------------------------
+    // OTT IN-APP WEBVIEW
+    // ---------------------------------------------------------
+
+    @SuppressLint("SetJavaScriptEnabled")
+    private fun openOttInApp(
+        url: String,
+        title: String
+    ) {
+        if (url.isBlank()) {
+            Toast.makeText(
+                this,
+                "$title URL এখনো সেট করা হয়নি",
+                Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
+
+        val uri = try {
+            Uri.parse(url)
+        } catch (_: Exception) {
+            null
+        }
+
+        if (
+            uri == null ||
+            (uri.scheme != "https" && uri.scheme != "http") ||
+            uri.host.isNullOrBlank()
+        ) {
+            Toast.makeText(
+                this,
+                "সঠিক OTT URL দেওয়া হয়নি",
+                Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
+
+        // আগে অন্য WebView থাকলে বন্ধ করবে
+        closeOttWebView()
+
+        // OTT চালু করার সময় Live TV Player pause
+        try {
+            player?.pause()
+        } catch (_: Exception) {
+        }
+
+        val root = findViewById<ViewGroup>(android.R.id.content)
+
+        val container = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setBackgroundColor(Color.BLACK)
+
+            layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+
+            isFocusable = true
+            isFocusableInTouchMode = true
+        }
+
+        // OTT Toolbar
+        val toolbar = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(dp(8), 0, dp(12), 0)
+            setBackgroundColor(Color.rgb(15, 25, 40))
+        }
+
+        // Back Button
+        val backButton = TextView(this).apply {
+            text = "‹"
+            textSize = 36f
+            setTextColor(Color.WHITE)
+            gravity = Gravity.CENTER
+            typeface = Typeface.DEFAULT
+            setPadding(dp(8), 0, dp(8), dp(5))
+
+            isClickable = true
+            isFocusable = true
+
+            setOnClickListener {
+                handleOttBack()
+            }
+        }
+
+        toolbar.addView(
+            backButton,
+            LinearLayout.LayoutParams(
+                dp(52),
+                dp(52)
+            )
+        )
+
+        // OTT Title
+        val titleView = TextView(this).apply {
+            text = title
+            textSize = 16f
+            setTextColor(Color.WHITE)
+            typeface = Typeface.DEFAULT_BOLD
+            maxLines = 1
+            gravity = Gravity.CENTER_VERTICAL
+        }
+
+        toolbar.addView(
+            titleView,
+            LinearLayout.LayoutParams(
+                0,
+                dp(52),
+                1f
+            )
+        )
+
+        // WebView
+        val webView = WebView(this)
+
+        webView.settings.apply {
+            javaScriptEnabled = true
+            domStorageEnabled = true
+            databaseEnabled = true
+            loadsImagesAutomatically = true
+            javaScriptCanOpenWindowsAutomatically = true
+            mediaPlaybackRequiresUserGesture = false
+            setSupportMultipleWindows(false)
+            builtInZoomControls = false
+            displayZoomControls = false
+            loadWithOverviewMode = true
+            useWideViewPort = true
+        }
+
+        webView.setBackgroundColor(Color.BLACK)
+
+        webView.webViewClient = object : WebViewClient() {
+
+            override fun shouldOverrideUrlLoading(
+                view: WebView,
+                request: WebResourceRequest
+            ): Boolean {
+
+                val scheme = request.url.scheme?.lowercase()
+
+                // HTTP/HTTPS লিংক অ্যাপের WebView-তেই খুলবে
+                return when (scheme) {
+                    "http", "https" -> false
+                    else -> true
+                }
+            }
+        }
+
+        webView.webChromeClient = WebChromeClient()
+
+        // Toolbar এবং WebView যোগ করা
+        container.addView(
+            toolbar,
+            LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                dp(52)
+            )
+        )
+
+        container.addView(
+            webView,
+            LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                0,
+                1f
+            )
+        )
+
+        // Main Activity-র উপরে OTT পেজ দেখানো
+        root.addView(container)
+
+        ottWebView = webView
+        ottWebContainer = container
+
+        // OTT URL load
+        webView.loadUrl(uri.toString())
+
+        // Android TV-তে WebView focus
+        if (isAndroidTV) {
+            webView.requestFocus()
+        }
+    }
+
+    // ---------------------------------------------------------
+    // OTT BACK HANDLER
+    // ---------------------------------------------------------
+
+    private fun handleOttBack() {
+        val webView = ottWebView
+
+        if (webView == null) {
+            closeOttWebView()
+            return
+        }
+
+        try {
+            if (webView.canGoBack()) {
+                webView.goBack()
+            } else {
+                closeOttWebView()
+            }
+        } catch (_: Exception) {
+            closeOttWebView()
+        }
+    }
+
+    // ---------------------------------------------------------
+    // CLOSE OTT WEBVIEW
+    // ---------------------------------------------------------
+
+    private fun closeOttWebView() {
+
+        val webView = ottWebView
+        val container = ottWebContainer
+
+        ottWebView = null
+        ottWebContainer = null
+
+        try {
+            webView?.stopLoading()
+            webView?.loadUrl("about:blank")
+            webView?.clearHistory()
+            webView?.removeAllViews()
+            webView?.destroy()
+        } catch (_: Exception) {
+        }
+
+        try {
+            container?.let {
+                (it.parent as? ViewGroup)?.removeView(it)
+            }
+        } catch (_: Exception) {
         }
     }
 
@@ -1815,6 +2056,10 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    // ---------------------------------------------------------
+    // EXTERNAL URL
+    // ---------------------------------------------------------
+
     private fun openUrl(url: String) {
         try {
             val intent = Intent(
@@ -1846,12 +2091,24 @@ class MainActivity : AppCompatActivity() {
 
     @Deprecated("Deprecated in Android")
     override fun onBackPressed() {
+
         when {
-            isFullscreen -> exitFullscreen()
+            // OTT WebView খোলা থাকলে আগে সেটি পরিচালনা করবে
+            ottWebView != null -> {
+                handleOttBack()
+            }
 
-            liveTvPage.visibility == View.VISIBLE -> showHomePage()
+            isFullscreen -> {
+                exitFullscreen()
+            }
 
-            else -> super.onBackPressed()
+            liveTvPage.visibility == View.VISIBLE -> {
+                showHomePage()
+            }
+
+            else -> {
+                super.onBackPressed()
+            }
         }
     }
 
@@ -1861,6 +2118,8 @@ class MainActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
+
+        ottWebView?.onResume()
 
         if (isFullscreen) {
             hideSystemBars()
@@ -1872,6 +2131,11 @@ class MainActivity : AppCompatActivity() {
             }
         } else {
             ViewCompat.requestApplyInsets(bottomNavigation)
+        }
+
+        // OTT খোলা থাকলে Live TV Player চালু করবে না
+        if (ottWebView != null) {
+            return
         }
 
         player?.let { exoPlayer ->
@@ -1901,6 +2165,7 @@ class MainActivity : AppCompatActivity() {
 
     override fun onPause() {
         try {
+            ottWebView?.onPause()
             player?.pause()
         } catch (_: Exception) {
         }
@@ -1914,6 +2179,9 @@ class MainActivity : AppCompatActivity() {
 
     override fun onDestroy() {
         handler.removeCallbacksAndMessages(null)
+
+        // Activity বন্ধ হলে OTT WebView পরিষ্কার করবে
+        closeOttWebView()
 
         try {
             playerView.player = null
