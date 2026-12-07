@@ -1,830 +1,890 @@
-<?xml version="1.0" encoding="utf-8"?>
 
+<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-
     android:id="@+id/root_layout"
-
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-
     android:orientation="vertical"
-    android:background="#000000"
-
+    android:background="#080808"
     android:fitsSystemWindows="true">
 
-
-    <!-- ========================================================= -->
     <!-- MAIN SCROLL -->
-    <!-- ========================================================= -->
-
     <ScrollView
         android:id="@+id/main_scroll_view"
-
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-
         android:fillViewport="true"
-        android:background="#000000"
-
+        android:background="#080808"
         android:overScrollMode="never">
-
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-
             android:orientation="vertical"
-            android:background="#000000">
+            android:background="#080808">
 
-
-            <!-- ================================================= -->
             <!-- HEADER -->
-            <!-- ================================================= -->
-
             <LinearLayout
                 android:id="@+id/header_layout"
-
                 android:layout_width="match_parent"
-                android:layout_height="70dp"
-
+                android:layout_height="68dp"
                 android:orientation="horizontal"
                 android:gravity="center_vertical"
-
-                android:paddingStart="12dp"
-                android:paddingEnd="4dp"
-
+                android:paddingStart="14dp"
+                android:paddingEnd="10dp"
                 android:background="#111111">
-
-
-                <!-- ================================================= -->
-                <!-- ROYAL CYBER LOGO -->
-                <!-- ================================================= -->
 
                 <ImageView
                     android:id="@+id/app_logo"
-
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
-
-                    android:layout_marginEnd="8dp"
-
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:layout_marginEnd="9dp"
                     android:src="@drawable/royalcyber_logo"
-
                     android:scaleType="fitCenter"
+                    android:contentDescription="RoyalCyberTV Logo"/>
 
-                    android:contentDescription="RoyalCyberTV Logo" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
 
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ROYALCYBER"
+                        android:textColor="#D9B45B"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:singleLine="true"/>
 
-                <!-- ================================================= -->
-                <!-- APP NAME -->
-                <!-- ================================================= -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="PREMIUM ENTERTAINMENT"
+                        android:textColor="#999999"
+                        android:textSize="9sp"
+                        android:letterSpacing="0.12"
+                        android:singleLine="true"/>
+
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/search_button"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:background="@android:color/transparent"
+                    android:src="@android:drawable/ic_menu_search"
+                    android:tint="#D9B45B"
+                    android:padding="10dp"
+                    android:contentDescription="Search"
+                    android:clickable="true"
+                    android:focusable="true"/>
+
+            </LinearLayout>
+
+            <!-- SEARCH -->
+            <EditText
+                android:id="@+id/search_box"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginEnd="15dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="8dp"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:hint="Search Channel..."
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:textSize="15sp"
+                android:singleLine="true"
+                android:background="#202020"
+                android:visibility="gone"/>
+
+            <!-- HERO BANNER -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_marginEnd="14dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="15dp"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="#19140C">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ROYALCYBER TV"
+                    android:textColor="#D9B45B"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.15"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Your World of Entertainment"
+                    android:textColor="#FFFFFF"
+                    android:textSize="24sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Live TV • Movies • Web Series"
+                    android:textColor="#BDBDBD"
+                    android:textSize="13sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:paddingStart="13dp"
+                    android:paddingEnd="13dp"
+                    android:paddingTop="7dp"
+                    android:paddingBottom="7dp"
+                    android:text="PREMIUM EXPERIENCE"
+                    android:textColor="#111111"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:background="#D9B45B"/>
+
+            </LinearLayout>
+
+            <!-- PLAYER SECTION TITLE -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
 
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-
                     android:layout_weight="1"
+                    android:text="FEATURED LIVE TV"
+                    android:textColor="#D9B45B"
+                    android:textSize="13sp"
+                    android:textStyle="bold"/>
 
-                    android:text="ROYALCYBERIPTV"
-
-                    android:textColor="#FFFFFF"
-                    android:textSize="21sp"
-                    android:textStyle="bold"
-
-                    android:singleLine="true"
-
-                    android:ellipsize="end" />
-
-
-                <!-- ================================================= -->
-                <!-- SEARCH BUTTON -->
-                <!-- ================================================= -->
-
-                <ImageButton
-                    android:id="@+id/search_button"
-
-                    android:layout_width="52dp"
-                    android:layout_height="52dp"
-
-                    android:background="@android:color/transparent"
-
-                    android:src="@android:drawable/ic_menu_search"
-                    android:tint="#FFFFFF"
-
-                    android:padding="10dp"
-
-                    android:contentDescription="Search"
-
-                    android:clickable="true"
-                    android:focusable="true" />
-
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="● LIVE"
+                    android:textColor="#FF3535"
+                    android:textSize="11sp"
+                    android:textStyle="bold"/>
 
             </LinearLayout>
 
-
-            <!-- ================================================= -->
-            <!-- SEARCH BOX -->
-            <!-- ================================================= -->
-
-            <EditText
-                android:id="@+id/search_box"
-
-                android:layout_width="match_parent"
-                android:layout_height="50dp"
-
-                android:layout_marginStart="15dp"
-                android:layout_marginEnd="15dp"
-                android:layout_marginTop="8dp"
-                android:layout_marginBottom="8dp"
-
-                android:paddingStart="15dp"
-                android:paddingEnd="15dp"
-
-                android:hint="Search Channel..."
-
-                android:textColor="#FFFFFF"
-                android:textColorHint="#888888"
-
-                android:textSize="16sp"
-
-                android:singleLine="true"
-
-                android:background="#222222"
-
-                android:visibility="gone" />
-
-
-            <!-- ================================================= -->
             <!-- VIDEO PLAYER -->
-            <!-- ================================================= -->
-
             <FrameLayout
                 android:id="@+id/player_container"
-
                 android:layout_width="match_parent"
                 android:layout_height="220dp"
-
                 android:background="#000000">
-
-
-                <!-- ================================================= -->
-                <!-- EXOPLAYER -->
-                <!-- ================================================= -->
 
                 <androidx.media3.ui.PlayerView
                     android:id="@+id/player_view"
-
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-
                     android:background="#000000"
-
                     android:keepScreenOn="true"
-
                     app:use_controller="false"
                     app:show_buffering="when_playing"
-                    app:resize_mode="fit" />
+                    app:resize_mode="fit"/>
 
-
-                <!-- ================================================= -->
                 <!-- CUSTOM PLAYER CONTROLS -->
-                <!-- ================================================= -->
-
                 <FrameLayout
                     android:id="@+id/player_controls"
-
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-
                     android:background="@android:color/transparent"
-
                     android:clickable="false"
                     android:focusable="false">
-
-
-                    <!-- ================================================= -->
-                    <!-- CENTER CONTROLS -->
-                    <!-- ================================================= -->
 
                     <LinearLayout
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-
                         android:layout_gravity="center"
-
                         android:orientation="horizontal"
                         android:gravity="center_vertical">
 
-
-                        <!-- ================================================= -->
-                        <!-- REWIND -->
-                        <!-- ================================================= -->
-
                         <TextView
                             android:id="@+id/rewind_button"
-
-                            android:layout_width="65dp"
-                            android:layout_height="65dp"
-
+                            android:layout_width="58dp"
+                            android:layout_height="60dp"
                             android:gravity="center"
-
                             android:text="↶&#10;10"
                             android:textColor="#FFFFFF"
-
-                            android:textSize="15sp"
+                            android:textSize="14sp"
                             android:textStyle="bold"
-
                             android:includeFontPadding="false"
-
                             android:background="@android:color/transparent"
-
                             android:clickable="true"
-                            android:focusable="true" />
-
-
-                        <!-- ================================================= -->
-                        <!-- PLAY / PAUSE -->
-                        <!-- ================================================= -->
+                            android:focusable="true"/>
 
                         <TextView
                             android:id="@+id/play_pause_button"
-
-                            android:layout_width="76dp"
-                            android:layout_height="76dp"
-
+                            android:layout_width="72dp"
+                            android:layout_height="72dp"
                             android:gravity="center"
-
                             android:text="▶"
-                            android:textColor="#FFFFFF"
-
-                            android:textSize="38sp"
-                            android:textStyle="normal"
-
+                            android:textColor="#D9B45B"
+                            android:textSize="36sp"
                             android:includeFontPadding="false"
-
                             android:background="@android:color/transparent"
-
                             android:clickable="true"
-                            android:focusable="true"
-
-                            android:elevation="0dp" />
-
-
-                        <!-- ================================================= -->
-                        <!-- FORWARD -->
-                        <!-- ================================================= -->
+                            android:focusable="true"/>
 
                         <TextView
                             android:id="@+id/forward_button"
-
-                            android:layout_width="65dp"
-                            android:layout_height="65dp"
-
+                            android:layout_width="58dp"
+                            android:layout_height="60dp"
                             android:gravity="center"
-
                             android:text="↷&#10;10"
                             android:textColor="#FFFFFF"
-
-                            android:textSize="15sp"
+                            android:textSize="14sp"
                             android:textStyle="bold"
-
                             android:includeFontPadding="false"
-
                             android:background="@android:color/transparent"
-
                             android:clickable="true"
-                            android:focusable="true" />
-
+                            android:focusable="true"/>
 
                     </LinearLayout>
 
-
-                    <!-- ================================================= -->
-                    <!-- LIVE -->
-                    <!-- ================================================= -->
-
                     <TextView
                         android:id="@+id/live_text"
-
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-
                         android:layout_gravity="bottom|start"
-
-                        android:layout_marginStart="18dp"
-                        android:layout_marginBottom="17dp"
-
-                        android:text="●  LIVE"
-
-                        android:textColor="#FFFFFF"
-                        android:textSize="14sp"
-                        android:textStyle="bold" />      
-
-                
-
-                    <!-- ================================================= -->
-                    <!-- FULLSCREEN BUTTON -->
-                    <!-- ================================================= -->
+                        android:layout_marginStart="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:text="● LIVE"
+                        android:textColor="#FF3535"
+                        android:textSize="12sp"
+                        android:textStyle="bold"/>
 
                     <ImageButton
                         android:id="@+id/fullscreen_button"
-
-                        android:layout_width="50dp"
-                        android:layout_height="50dp"
-
+                        android:layout_width="46dp"
+                        android:layout_height="46dp"
                         android:layout_gravity="bottom|end"
-
-                        android:layout_marginEnd="4dp"
+                        android:layout_marginEnd="5dp"
                         android:layout_marginBottom="2dp"
-
                         android:background="@android:color/transparent"
-
                         android:src="@drawable/exo_styled_controls_fullscreen_enter"
                         android:tint="#FFFFFF"
-
                         android:padding="9dp"
-
                         android:contentDescription="Fullscreen"
-
                         android:clickable="true"
-                        android:focusable="true"
-
-                        android:elevation="0dp" />
-
+                        android:focusable="true"/>
 
                 </FrameLayout>
 
-
             </FrameLayout>
 
-
-            <!-- ================================================= -->
             <!-- CURRENT CHANNEL -->
-            <!-- ================================================= -->
-
             <LinearLayout
-
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-
                 android:orientation="vertical"
-
-                android:paddingStart="28dp"
-                android:paddingTop="15dp"
-                android:paddingEnd="20dp"
-                android:paddingBottom="15dp"
-
-                android:background="#111111">
-
+                android:paddingStart="17dp"
+                android:paddingTop="13dp"
+                android:paddingEnd="17dp"
+                android:paddingBottom="13dp"
+                android:background="#151515">
 
                 <TextView
                     android:id="@+id/current_channel_name"
-
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-
-                    android:text="T Sports"
-
+                    android:text="ROYALCYBER TV"
                     android:textColor="#FFFFFF"
-                    android:textSize="23sp"
-                    android:textStyle="bold" />
-
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-
-                    android:text="Live"
-
-                    android:textColor="#FF2020"
-                    android:textSize="16sp"
-
-                    android:layout_marginTop="2dp" />
-
-
-            </LinearLayout>
-
-
-            <!-- ================================================= -->
-            <!-- CHANNEL TITLE -->
-            <!-- ================================================= -->
-
-            <TextView
-                android:id="@+id/channel_title"
-
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-
-                android:paddingStart="28dp"
-                android:paddingTop="25dp"
-                android:paddingBottom="15dp"
-
-                android:text="Live TV Channels"
-
-                android:textColor="#FFFFFF"
-                android:textSize="27sp"
-                android:textStyle="bold"
-
-                android:background="#000000" />
-
-
-            <!-- ================================================= -->
-            <!-- CHANNEL GUIDE -->
-            <!-- 3 COLUMNS -->
-            <!-- ================================================= -->
-
-            <androidx.recyclerview.widget.RecyclerView
-                android:id="@+id/channel_recycler"
-
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-
-                android:paddingStart="10dp"
-                android:paddingEnd="10dp"
-                android:paddingBottom="15dp"
-
-                android:clipToPadding="false"
-
-                android:background="#000000"
-
-                android:overScrollMode="never" />
-
-
-            <!-- ================================================= -->
-            <!-- FOLLOW US -->
-            <!-- ================================================= -->
-
-            <LinearLayout
-                android:id="@+id/footer_layout"
-
-                android:layout_width="match_parent"
-                android:layout_height="135dp"
-
-                android:orientation="vertical"
-
-                android:gravity="center"
-
-                android:background="#111111">
-
-
-                <!-- ================================================= -->
-                <!-- FOLLOW US TEXT -->
-                <!-- ================================================= -->
+                    android:textSize="19sp"
+                    android:textStyle="bold"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="Now Playing"
+                    android:textColor="#D9B45B"
+                    android:textSize="12sp"/>
 
-                    android:text="Follow Us"
+            </LinearLayout>
 
+            <!-- CATEGORY SECTION -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="22dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="EXPLORE"
+                    android:textColor="#D9B45B"
+                    android:textSize="12sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginTop="4dp"
+                    android:text="Browse Entertainment"
                     android:textColor="#FFFFFF"
                     android:textSize="20sp"
-                    android:textStyle="normal"
+                    android:textStyle="bold"/>
 
-                    android:layout_marginBottom="12dp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:paddingTop="13dp"
+                    android:paddingBottom="8dp">
 
+                    <LinearLayout
+                        android:id="@+id/category_live"
+                        android:layout_width="0dp"
+                        android:layout_height="92dp"
+                        android:layout_weight="1"
+                        android:layout_margin="5dp"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="#211B10"
+                        android:clickable="true"
+                        android:focusable="true">
 
-                <!-- ================================================= -->
-                <!-- SOCIAL ICONS -->
-                <!-- ================================================= -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="📺"
+                            android:textSize="25sp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:text="LIVE TV"
+                            android:textColor="#D9B45B"
+                            android:textSize="11sp"
+                            android:textStyle="bold"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/category_movies"
+                        android:layout_width="0dp"
+                        android:layout_height="92dp"
+                        android:layout_weight="1"
+                        android:layout_margin="5dp"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="#211B10"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🎬"
+                            android:textSize="25sp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:text="MOVIES"
+                            android:textColor="#D9B45B"
+                            android:textSize="11sp"
+                            android:textStyle="bold"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/category_series"
+                        android:layout_width="0dp"
+                        android:layout_height="92dp"
+                        android:layout_weight="1"
+                        android:layout_margin="5dp"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="#211B10"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🍿"
+                            android:textSize="25sp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:text="WEB SERIES"
+                            android:textColor="#D9B45B"
+                            android:textSize="10sp"
+                            android:textStyle="bold"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- OTT PLATFORMS -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="17dp"
+                android:paddingBottom="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="STREAMING PLATFORMS"
+                    android:textColor="#D9B45B"
+                    android:textSize="12sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginTop="4dp"
+                    android:text="Watch Your Favourite"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold"/>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="13dp"
+                    android:scrollbars="none"
+                    android:overScrollMode="never">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:paddingStart="11dp"
+                        android:paddingEnd="11dp">
+
+                        <LinearLayout
+                            android:id="@+id/platform_bioscope"
+                            android:layout_width="125dp"
+                            android:layout_height="100dp"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:background="#202020"
+                            android:clickable="true"
+                            android:focusable="true">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="BIOSCOPE"
+                                android:textColor="#EAC15C"
+                                android:textSize="17sp"
+                                android:textStyle="bold"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:text="Bangla Entertainment"
+                                android:textColor="#AAAAAA"
+                                android:textSize="10sp"/>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/platform_toffee"
+                            android:layout_width="125dp"
+                            android:layout_height="100dp"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:background="#202020"
+                            android:clickable="true"
+                            android:focusable="true">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="TOFFEE"
+                                android:textColor="#FFB52E"
+                                android:textSize="18sp"
+                                android:textStyle="bold"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:text="Live &amp; On Demand"
+                                android:textColor="#AAAAAA"
+                                android:textSize="10sp"/>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/platform_netflix"
+                            android:layout_width="125dp"
+                            android:layout_height="100dp"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:background="#202020"
+                            android:clickable="true"
+                            android:focusable="true">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="NETFLIX"
+                                android:textColor="#E50914"
+                                android:textSize="18sp"
+                                android:textStyle="bold"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:text="Movies &amp; Series"
+                                android:textColor="#AAAAAA"
+                                android:textSize="10sp"/>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/platform_bongo"
+                            android:layout_width="125dp"
+                            android:layout_height="100dp"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:background="#202020"
+                            android:clickable="true"
+                            android:focusable="true">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="BONGO"
+                                android:textColor="#F5A623"
+                                android:textSize="18sp"
+                                android:textStyle="bold"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:text="Bangla Movies"
+                                android:textColor="#AAAAAA"
+                                android:textSize="10sp"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </HorizontalScrollView>
+
+            </LinearLayout>
+
+            <!-- CHANNEL TITLE -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingTop="20dp"
+                android:paddingBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LIVE ENTERTAINMENT"
+                    android:textColor="#D9B45B"
+                    android:textSize="11sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/channel_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Live TV Channels"
+                    android:textColor="#FFFFFF"
+                    android:textSize="21sp"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+
+            <!-- CHANNEL GRID -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/channel_recycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingBottom="15dp"
+                android:clipToPadding="false"
+                android:background="#080808"
+                android:overScrollMode="never"/>
+
+            <!-- FOLLOW US -->
+            <LinearLayout
+                android:id="@+id/footer_layout"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="#111111">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="FOLLOW ROYALCYBER"
+                    android:textColor="#D9B45B"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="13dp"/>
 
                 <LinearLayout
                     android:layout_width="wrap_content"
                     android:layout_height="45dp"
-
                     android:orientation="horizontal"
                     android:gravity="center">
 
-
-                    <!-- ================================================= -->
-                    <!-- FACEBOOK -->
-                    <!-- ================================================= -->
-
                     <ImageView
                         android:id="@+id/footer_facebook"
-
                         android:layout_width="38dp"
                         android:layout_height="38dp"
-
-                        android:layout_marginStart="12dp"
-                        android:layout_marginEnd="12dp"
-
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
                         android:padding="2dp"
-
                         android:src="@drawable/ic_facebook"
-
                         android:contentDescription="Facebook"
-
                         android:clickable="true"
-                        android:focusable="true" />
-
-
-                    <!-- ================================================= -->
-                    <!-- YOUTUBE -->
-                    <!-- ================================================= -->
+                        android:focusable="true"/>
 
                     <ImageView
                         android:id="@+id/footer_youtube"
-
                         android:layout_width="40dp"
-                        android:layout_height="34dp"
-
-                        android:layout_marginStart="12dp"
-                        android:layout_marginEnd="12dp"
-
+                        android:layout_height="36dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
                         android:padding="1dp"
-
                         android:src="@drawable/ic_youtube"
-
                         android:contentDescription="YouTube"
-
                         android:clickable="true"
-                        android:focusable="true" />
-
-
-                    <!-- ================================================= -->
-                    <!-- INSTAGRAM -->
-                    <!-- ================================================= -->
+                        android:focusable="true"/>
 
                     <ImageView
                         android:id="@+id/footer_instagram"
-
                         android:layout_width="38dp"
                         android:layout_height="38dp"
-
-                        android:layout_marginStart="12dp"
-                        android:layout_marginEnd="12dp"
-
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
                         android:padding="1dp"
-
                         android:src="@drawable/ic_instagram"
-
                         android:contentDescription="Instagram"
-
                         android:clickable="true"
-                        android:focusable="true" />
-
-
-                    <!-- ================================================= -->
-                    <!-- TIKTOK -->
-                    <!-- ================================================= -->
+                        android:focusable="true"/>
 
                     <ImageView
                         android:id="@+id/footer_tiktok"
-
                         android:layout_width="38dp"
                         android:layout_height="38dp"
-
-                        android:layout_marginStart="12dp"
-                        android:layout_marginEnd="12dp"
-
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
                         android:padding="2dp"
-
                         android:src="@drawable/ic_tiktok"
-
                         android:contentDescription="TikTok"
-
                         android:clickable="true"
-                        android:focusable="true" />
-
+                        android:focusable="true"/>
 
                 </LinearLayout>
 
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp"
+                    android:text="ROYALCYBER TV • PREMIUM ENTERTAINMENT"
+                    android:textColor="#777777"
+                    android:textSize="9sp"/>
 
             </LinearLayout>
 
-
         </LinearLayout>
-
 
     </ScrollView>
 
-
-    <!-- ========================================================= -->
     <!-- FIXED BOTTOM NAVIGATION -->
-    <!-- ========================================================= -->
-
     <LinearLayout
         android:id="@+id/bottom_navigation"
-
         android:layout_width="match_parent"
         android:layout_height="76dp"
-
         android:orientation="horizontal"
-
         android:gravity="center"
-
         android:background="#111111"
-
         android:elevation="12dp"
-
         android:fitsSystemWindows="true">
 
-
-        <!-- ================================================= -->
         <!-- HOME -->
-        <!-- ================================================= -->
-
         <LinearLayout
             android:id="@+id/menu_home"
-
             android:layout_width="0dp"
             android:layout_height="match_parent"
-
             android:layout_weight="1"
-
             android:gravity="center"
-
             android:orientation="vertical"
-
             android:paddingTop="4dp"
             android:paddingBottom="4dp"
-
             android:clickable="true"
             android:focusable="true">
 
-
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-
                 android:text="⌂"
-
-                android:textColor="#FFFFFF"
-                android:textSize="27sp"
-
-                android:includeFontPadding="false" />
-
+                android:textColor="#D9B45B"
+                android:textSize="26sp"
+                android:includeFontPadding="false"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-
                 android:text="Home"
-
                 android:textColor="#FFFFFF"
-                android:textSize="13sp"
-
-                android:includeFontPadding="false" />
-
+                android:textSize="11sp"
+                android:includeFontPadding="false"/>
 
         </LinearLayout>
 
-
-        <!-- ================================================= -->
         <!-- NOTIFICATION -->
-        <!-- ================================================= -->
-
         <LinearLayout
             android:id="@+id/menu_notification"
-
             android:layout_width="0dp"
             android:layout_height="match_parent"
-
             android:layout_weight="1"
-
             android:gravity="center"
-
             android:orientation="vertical"
-
             android:paddingTop="4dp"
             android:paddingBottom="4dp"
-
             android:clickable="true"
             android:focusable="true">
 
-
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-
                 android:text="♟"
-
                 android:textColor="#FFFFFF"
-                android:textSize="24sp"
-
-                android:includeFontPadding="false" />
-
+                android:textSize="23sp"
+                android:includeFontPadding="false"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-
-                android:text="Notification"
-
+                android:text="Alerts"
                 android:textColor="#FFFFFF"
-                android:textSize="13sp"
-
-                android:includeFontPadding="false" />
-
+                android:textSize="11sp"
+                android:includeFontPadding="false"/>
 
         </LinearLayout>
 
-
-        <!-- ================================================= -->
         <!-- UPDATE -->
-        <!-- ================================================= -->
-
         <LinearLayout
             android:id="@+id/menu_update"
-
             android:layout_width="0dp"
             android:layout_height="match_parent"
-
             android:layout_weight="1"
-
             android:gravity="center"
-
             android:orientation="vertical"
-
             android:paddingTop="4dp"
             android:paddingBottom="4dp"
-
             android:clickable="true"
             android:focusable="true">
 
-
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-
                 android:text="⟳"
-
                 android:textColor="#FFFFFF"
-                android:textSize="27sp"
-
-                android:includeFontPadding="false" />
-
+                android:textSize="25sp"
+                android:includeFontPadding="false"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-
                 android:text="Update"
-
                 android:textColor="#FFFFFF"
-                android:textSize="13sp"
-
-                android:includeFontPadding="false" />
-
+                android:textSize="11sp"
+                android:includeFontPadding="false"/>
 
         </LinearLayout>
 
-
-        <!-- ================================================= -->
         <!-- CHANNEL -->
-        <!-- ================================================= -->
-
         <LinearLayout
             android:id="@+id/menu_channel"
-
             android:layout_width="0dp"
             android:layout_height="match_parent"
-
             android:layout_weight="1"
-
             android:gravity="center"
-
             android:orientation="vertical"
-
             android:paddingTop="4dp"
             android:paddingBottom="4dp"
-
             android:clickable="true"
             android:focusable="true">
 
-
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-
                 android:text="▶"
-
                 android:textColor="#FFFFFF"
-                android:textSize="24sp"
-
-                android:includeFontPadding="false" />
-
+                android:textSize="22sp"
+                android:includeFontPadding="false"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-
-                android:text="Channel"
-
+                android:text="Channels"
                 android:textColor="#FFFFFF"
-                android:textSize="13sp"
-
-                android:includeFontPadding="false" />
-
+                android:textSize="11sp"
+                android:includeFontPadding="false"/>
 
         </LinearLayout>
 
-
     </LinearLayout>
-
 
 </LinearLayout>
