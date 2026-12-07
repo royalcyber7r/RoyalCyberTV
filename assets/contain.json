@@ -1,0 +1,47 @@
+{
+  "explore": [
+    {
+      "name": "Live TV",
+      "logo": "ic_live_tv",
+      "url": "LIVE_TV"
+    },
+    {
+      "name": "Movie",
+      "logo": "ic_movie",
+      "url": "https://7pcc2y.movielinkbd.de/type/movies"
+    },
+    {
+      "name": "Web Series",
+      "logo": "ic_series",
+      "url": "https://7pcc2y.movielinkbd.de/type/series"
+    },
+    {
+      "name": "Romance",
+      "logo": "ic_romance",
+      "url": "PAGE_URL"
+    },
+    {
+      "name": "Kids",
+      "logo": "ic_kids",
+      "url": "PAGE_URL"
+    },
+    {
+      "name": "WWE",
+      "logo": "ic_wwe",
+      "url": "PAGE_URL"
+    },
+    {
+      "name": "Anime",
+      "logo": "ic_anime",
+      "url": "PAGE_URL"
+    },
+    {
+      "name": "Music",
+      "logo": "ic_music",
+      "url": "PAGE_URL"
+    }
+  ],
+  "recent": [],
+  "genres": [],
+  "languages": []
+}
