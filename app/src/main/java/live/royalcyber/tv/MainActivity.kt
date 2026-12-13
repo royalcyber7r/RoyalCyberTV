@@ -92,9 +92,6 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var exploreContainer: LinearLayout
     private lateinit var ottContainer: LinearLayout
-    private lateinit var recentContainer: LinearLayout
-    private lateinit var genresContainer: LinearLayout
-    private lateinit var languagesContainer: LinearLayout
 
     private lateinit var playerView: PlayerView
     private lateinit var playerContainer: View
@@ -191,9 +188,6 @@ class MainActivity : AppCompatActivity() {
     // URL SETTINGS
     // ---------------------------------------------------------
 
-    private val baseMovieSite =
-        "https://7pcc2y.movielinkbd.de"
-
     private val channelsJsonUrl =
         "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/assets/channels.json"
 
@@ -209,72 +203,6 @@ class MainActivity : AppCompatActivity() {
         "WWE" to "",
         "Anime" to "",
         "Music" to ""
-    )
-
-    private val recentUrls = linkedMapOf(
-        "Movie" to "",
-        "Web Series" to "",
-        "Romance" to "",
-        "Kids" to "",
-        "WWE" to "",
-        "Anime" to "",
-        "Music" to ""
-    )
-
-    private val genreUrls = linkedMapOf(
-        "ACTION" to "/genre/action",
-        "ADVENTURE" to "/genre/adventure",
-        "ANIMATION" to "/genre/animation",
-        "BIOGRAPHICAL" to "/genre/biographical",
-        "COMEDY" to "/genre/comedy",
-        "CRIME" to "/genre/crime",
-        "DOCUMENTARY" to "/genre/documentary",
-        "DRAMA" to "/genre/drama",
-        "FAMILY" to "/genre/family",
-        "FANTASY" to "/genre/fantasy",
-        "HISTORICAL" to "/genre/historical",
-        "HORROR" to "/genre/horror",
-        "MUSIC" to "/genre/music",
-        "MUSICAL" to "/genre/musical",
-        "MYSTERY" to "/genre/mystery",
-        "ROMANCE" to "/genre/romance",
-        "SCI-FI" to "/genre/sci-fi",
-        "SPORTS" to "/genre/sports",
-        "FIFA" to "/fifa",
-        "SUPERHERO" to "/genre/superhero",
-        "SURVIVAL" to "/genre/survival",
-        "SUSPENSE" to "/genre/suspense",
-        "THRILLER" to "/genre/thriller",
-        "WAR" to "/genre/war"
-    )
-
-    private val languageUrls = linkedMapOf(
-        "BANGLA" to "/language/bangla",
-        "BANGLA DUBBED" to "/language/bangla-dubbed",
-        "CHINESE" to "/language/chinese",
-        "DUAL AUDIO" to "/language/dual-audio",
-        "ENGLISH" to "/language/english",
-        "FRENCH" to "/language/french",
-        "GERMAN" to "/language/german",
-        "GUJRATI" to "/language/gujrati",
-        "HINDI" to "/language/hindi",
-        "HINDI DUBBED" to "/language/hindi-dubbed",
-        "INDONESIAN" to "/language/indonesian",
-        "ITALIAN" to "/language/italian",
-        "JAPANESE" to "/language/japanese",
-        "KANNADA" to "/language/kannada",
-        "KOREAN" to "/language/korean",
-        "MALAYALAM" to "/language/malayalam",
-        "MALAYSIAN" to "/language/malaysian",
-        "MARATHI" to "/language/marathi",
-        "OTHERS" to "/language/others",
-        "PORTUGUESE" to "/language/portuguese",
-        "PUNJABI" to "/language/punjabi",
-        "SPANISH" to "/language/spanish",
-        "TAMIL" to "/language/tamil",
-        "TELUGU" to "/language/telugu",
-        "TURKISH" to "/language/turkish",
-        "VIETNAMESE" to "/language/vietnamese"
     )
 
     private val handlerUpdateDelay = 1500L
@@ -336,9 +264,6 @@ class MainActivity : AppCompatActivity() {
 
         exploreContainer = findViewById(R.id.explore_container)
         ottContainer = findViewById(R.id.ott_container)
-        recentContainer = findViewById(R.id.recent_container)
-        genresContainer = findViewById(R.id.genres_container)
-        languagesContainer = findViewById(R.id.languages_container)
 
         playerView = findViewById(R.id.player_view)
         playerContainer = findViewById(R.id.player_container)
@@ -371,9 +296,6 @@ class MainActivity : AppCompatActivity() {
     private fun setupHomeSections() {
         buildCardRows(exploreContainer, exploreUrls, 2)
         ottContainer.removeAllViews()
-        buildCardRows(recentContainer, recentUrls, 2)
-        buildChipRows(genresContainer, genreUrls)
-        buildChipRows(languagesContainer, languageUrls)
     }
 
     // ---------------------------------------------------------
@@ -424,19 +346,27 @@ class MainActivity : AppCompatActivity() {
         var downX = 0f
         flipper.setOnTouchListener { _, event ->
             when (event.action) {
-                MotionEvent.ACTION_DOWN -> { downX = event.x; true }
+                MotionEvent.ACTION_DOWN -> {
+                    downX = event.x
+                    true
+                }
+
                 MotionEvent.ACTION_UP -> {
                     val delta = event.x - downX
                     if (kotlin.math.abs(delta) > dp(45)) {
-                        if (delta < 0) flipper.showNext() else flipper.showPrevious()
+                        if (delta < 0) flipper.showNext()
+                        else flipper.showPrevious()
+
                         heroSlideIndex = flipper.displayedChild
                         updateHeroDots()
                     }
                     true
                 }
+
                 else -> true
             }
         }
+
         handler.removeCallbacks(heroSlideRunnable)
         handler.postDelayed(heroSlideRunnable, 5000L)
     }
@@ -452,11 +382,15 @@ class MainActivity : AppCompatActivity() {
             setBackgroundColor(Color.rgb(38 + index * 2, 43, 55))
             contentDescription = slide.title
         }
+
         frame.addView(poster, FrameLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
             ViewGroup.LayoutParams.MATCH_PARENT
         ))
-        if (slide.imageUrl.isNotBlank()) loadHeroImage(slide.imageUrl, poster)
+
+        if (slide.imageUrl.isNotBlank()) {
+            loadHeroImage(slide.imageUrl, poster)
+        }
 
         val shade = View(this).apply {
             background = GradientDrawable(
@@ -464,6 +398,7 @@ class MainActivity : AppCompatActivity() {
                 intArrayOf(Color.TRANSPARENT, 0xDD000000.toInt())
             )
         }
+
         frame.addView(shade, FrameLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
             ViewGroup.LayoutParams.MATCH_PARENT
@@ -474,12 +409,14 @@ class MainActivity : AppCompatActivity() {
             gravity = Gravity.BOTTOM
             setPadding(dp(22), dp(18), dp(22), dp(24))
         }
+
         val meta = TextView(this).apply {
             text = "${slide.category}   •   ${slide.year}   •   ${slide.duration}"
             textSize = 14f
             setTextColor(Color.WHITE)
             typeface = Typeface.DEFAULT_BOLD
         }
+
         val title = TextView(this).apply {
             text = slide.title
             textSize = 29f
@@ -488,63 +425,90 @@ class MainActivity : AppCompatActivity() {
             maxLines = 2
             setPadding(0, dp(8), 0, dp(18))
         }
+
         val watch = TextView(this).apply {
             text = "▶   Watch Free"
             gravity = Gravity.CENTER
             textSize = 20f
             setTextColor(Color.WHITE)
             typeface = Typeface.DEFAULT_BOLD
+
             background = GradientDrawable().apply {
                 setColor(0x33000000)
                 setStroke(dp(2), Color.WHITE)
                 cornerRadius = dp(50).toFloat()
             }
+
             setPadding(dp(18), dp(15), dp(18), dp(15))
             isClickable = true
             isFocusable = true
+
             setOnClickListener {
-                if (slide.category.equals("Live TV", true)) showLiveTvPage()
-                else openOttInApp(slide.url, slide.title)
+                if (slide.category.equals("Live TV", true)) {
+                    showLiveTvPage()
+                } else {
+                    openOttInApp(slide.url, slide.title)
+                }
             }
         }
+
         content.addView(meta)
         content.addView(title)
+
         content.addView(watch, LinearLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT, dp(66)
         ))
+
         frame.addView(content, FrameLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
             ViewGroup.LayoutParams.MATCH_PARENT
         ))
+
         return frame
     }
 
     private fun loadHeroImage(imageUrl: String, imageView: ImageView) {
         Thread {
             var connection: HttpURLConnection? = null
+
             try {
                 connection = URL(imageUrl).openConnection() as HttpURLConnection
                 connection.connectTimeout = 10000
                 connection.readTimeout = 10000
-                val bitmap = connection.inputStream.use { BitmapFactory.decodeStream(it) }
-                if (bitmap != null) runOnUiThread {
-                    if (!isFinishing && !isDestroyed) imageView.setImageBitmap(bitmap)
+
+                val bitmap = connection.inputStream.use {
+                    BitmapFactory.decodeStream(it)
+                }
+
+                if (bitmap != null) {
+                    runOnUiThread {
+                        if (!isFinishing && !isDestroyed) {
+                            imageView.setImageBitmap(bitmap)
+                        }
+                    }
                 }
             } catch (_: Exception) {
-            } finally { connection?.disconnect() }
+            } finally {
+                connection?.disconnect()
+            }
         }.start()
     }
 
     private fun updateHeroDots() {
         val dots = heroDots ?: return
         dots.removeAllViews()
+
         heroSlides.indices.forEach { index ->
             val dot = TextView(this).apply {
                 text = if (index == heroSlideIndex) "●" else "•"
                 textSize = if (index == heroSlideIndex) 17f else 15f
-                setTextColor(if (index == heroSlideIndex) Color.WHITE else 0xFF9299A8.toInt())
+                setTextColor(
+                    if (index == heroSlideIndex) Color.WHITE
+                    else 0xFF9299A8.toInt()
+                )
                 setPadding(dp(5), 0, dp(5), 0)
             }
+
             dots.addView(dot)
         }
     }
@@ -717,6 +681,7 @@ class MainActivity : AppCompatActivity() {
         platforms: List<OttPlatform>
     ) {
         ottContainer.removeAllViews()
+
         if (platforms.isEmpty()) {
             val emptyText = TextView(this).apply {
                 text = "কোনো OTT Platform পাওয়া যায়নি"
@@ -725,6 +690,7 @@ class MainActivity : AppCompatActivity() {
                 gravity = Gravity.CENTER
                 setPadding(dp(10), dp(15), dp(10), dp(15))
             }
+
             ottContainer.addView(emptyText)
             return
         }
@@ -735,30 +701,49 @@ class MainActivity : AppCompatActivity() {
             clipToPadding = false
             setPadding(dp(10), dp(4), dp(10), dp(8))
         }
+
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
         }
 
         platforms.forEach { platform ->
+
             val card = LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL
                 gravity = Gravity.CENTER
                 setPadding(dp(9), dp(12), dp(9), dp(10))
-                background = roundedBackground(Color.rgb(25, 39, 61), dp(16).toFloat())
+
+                background = roundedBackground(
+                    Color.rgb(25, 39, 61),
+                    dp(16).toFloat()
+                )
+
                 isClickable = true
                 isFocusable = true
                 isFocusableInTouchMode = !isAndroidTV
                 contentDescription = platform.name
-                setOnClickListener { openOttInApp(platform.url, platform.name) }
+
+                setOnClickListener {
+                    openOttInApp(platform.url, platform.name)
+                }
             }
+
             val logoView = ImageView(this).apply {
                 scaleType = ImageView.ScaleType.CENTER_CROP
-                background = roundedBackground(Color.rgb(12, 16, 24), dp(60).toFloat())
+                background = roundedBackground(
+                    Color.rgb(12, 16, 24),
+                    dp(60).toFloat()
+                )
                 clipToOutline = true
                 contentDescription = "${platform.name} logo"
             }
-            card.addView(logoView, LinearLayout.LayoutParams(dp(68), dp(68)))
+
+            card.addView(
+                logoView,
+                LinearLayout.LayoutParams(dp(68), dp(68))
+            )
+
             val nameView = TextView(this).apply {
                 text = platform.name
                 gravity = Gravity.CENTER
@@ -768,18 +753,36 @@ class MainActivity : AppCompatActivity() {
                 maxLines = 2
                 setPadding(0, dp(7), 0, 0)
             }
-            card.addView(nameView, LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, dp(38)
-            ))
-            row.addView(card, LinearLayout.LayoutParams(dp(112), dp(132)).apply {
-                setMargins(dp(5), dp(3), dp(5), dp(3))
-            })
-            if (platform.logo.isNotBlank()) loadOttLogo(platform.logo, logoView)
+
+            card.addView(
+                nameView,
+                LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    dp(38)
+                )
+            )
+
+            row.addView(
+                card,
+                LinearLayout.LayoutParams(dp(112), dp(132)).apply {
+                    setMargins(dp(5), dp(3), dp(5), dp(3))
+                }
+            )
+
+            if (platform.logo.isNotBlank()) {
+                loadOttLogo(platform.logo, logoView)
+            }
         }
+
         horizontalScroll.addView(row)
-        ottContainer.addView(horizontalScroll, LinearLayout.LayoutParams(
-            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT
-        ))
+
+        ottContainer.addView(
+            horizontalScroll,
+            LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT
+            )
+        )
     }
 
     // ---------------------------------------------------------
@@ -819,10 +822,8 @@ class MainActivity : AppCompatActivity() {
             return
         }
 
-        // আগে অন্য WebView থাকলে বন্ধ করবে
         closeOttWebView()
 
-        // OTT চালু করার সময় Live TV Player pause
         try {
             player?.pause()
         } catch (_: Exception) {
@@ -843,7 +844,6 @@ class MainActivity : AppCompatActivity() {
             isFocusableInTouchMode = true
         }
 
-        // OTT Toolbar
         val toolbar = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
@@ -851,7 +851,6 @@ class MainActivity : AppCompatActivity() {
             setBackgroundColor(Color.rgb(15, 25, 40))
         }
 
-        // Back Button
         val backButton = TextView(this).apply {
             text = "‹"
             textSize = 36f
@@ -870,13 +869,9 @@ class MainActivity : AppCompatActivity() {
 
         toolbar.addView(
             backButton,
-            LinearLayout.LayoutParams(
-                dp(52),
-                dp(52)
-            )
+            LinearLayout.LayoutParams(dp(52), dp(52))
         )
 
-        // OTT Title
         val titleView = TextView(this).apply {
             text = title
             textSize = 16f
@@ -888,14 +883,9 @@ class MainActivity : AppCompatActivity() {
 
         toolbar.addView(
             titleView,
-            LinearLayout.LayoutParams(
-                0,
-                dp(52),
-                1f
-            )
+            LinearLayout.LayoutParams(0, dp(52), 1f)
         )
 
-        // WebView
         val webView = WebView(this)
 
         webView.settings.apply {
@@ -923,7 +913,6 @@ class MainActivity : AppCompatActivity() {
 
                 val scheme = request.url.scheme?.lowercase()
 
-                // HTTP/HTTPS লিংক অ্যাপের WebView-তেই খুলবে
                 return when (scheme) {
                     "http", "https" -> false
                     else -> true
@@ -933,7 +922,6 @@ class MainActivity : AppCompatActivity() {
 
         webView.webChromeClient = WebChromeClient()
 
-        // Toolbar এবং WebView যোগ করা
         container.addView(
             toolbar,
             LinearLayout.LayoutParams(
@@ -951,16 +939,13 @@ class MainActivity : AppCompatActivity() {
             )
         )
 
-        // Main Activity-র উপরে OTT পেজ দেখানো
         root.addView(container)
 
         ottWebView = webView
         ottWebContainer = container
 
-        // OTT URL load
         webView.loadUrl(uri.toString())
 
-        // Android TV-তে WebView focus
         if (isAndroidTV) {
             webView.requestFocus()
         }
@@ -1072,76 +1057,6 @@ class MainActivity : AppCompatActivity() {
                 connection?.disconnect()
             }
         }.start()
-    }
-
-    // ---------------------------------------------------------
-    // CHIP ROWS
-    // ---------------------------------------------------------
-
-    private fun buildChipRows(
-        container: LinearLayout,
-        items: Map<String, String>
-    ) {
-        container.removeAllViews()
-
-        items.entries.toList().chunked(2).forEach { rowItems ->
-
-            val row = LinearLayout(this).apply {
-                orientation = LinearLayout.HORIZONTAL
-                gravity = Gravity.CENTER
-                layoutParams = LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT,
-                    ViewGroup.LayoutParams.WRAP_CONTENT
-                )
-            }
-
-            rowItems.forEach { item ->
-
-                val chip = TextView(this).apply {
-                    text = item.key
-                    gravity = Gravity.CENTER
-                    textSize = 12f
-                    setTextColor(Color.WHITE)
-                    typeface = Typeface.DEFAULT_BOLD
-                    setPadding(dp(5), dp(12), dp(5), dp(12))
-
-                    background = roundedBackground(
-                        Color.rgb(29, 39, 55),
-                        dp(7).toFloat()
-                    )
-
-                    isClickable = true
-                    isFocusable = true
-                    isFocusableInTouchMode = !isAndroidTV
-
-                    setOnClickListener {
-                        openConfiguredUrl(
-                            baseMovieSite + item.value,
-                            item.key
-                        )
-                    }
-                }
-
-                val params = LinearLayout.LayoutParams(
-                    0,
-                    dp(43),
-                    1f
-                ).apply {
-                    setMargins(dp(4), dp(4), dp(4), dp(4))
-                }
-
-                row.addView(chip, params)
-            }
-
-            if (rowItems.size < 2) {
-                row.addView(
-                    View(this),
-                    LinearLayout.LayoutParams(0, dp(43), 1f)
-                )
-            }
-
-            container.addView(row)
-        }
     }
 
     // ---------------------------------------------------------
@@ -1846,18 +1761,26 @@ class MainActivity : AppCompatActivity() {
 
     private fun setupSearch() {
         val parent = searchBox.parent as? ViewGroup
+
         if (parent != null && searchResultsContainer == null) {
             val results = LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL
                 setPadding(dp(12), dp(4), dp(12), dp(8))
                 visibility = View.GONE
             }
+
             val index = parent.indexOfChild(searchBox)
-            parent.addView(results, (index + 1).coerceAtMost(parent.childCount))
+
+            parent.addView(
+                results,
+                (index + 1).coerceAtMost(parent.childCount)
+            )
+
             searchResultsContainer = results
         }
 
         searchBox.hint = "Search movies, series, channels, OTT..."
+
         searchButton.setOnClickListener {
             if (searchBox.visibility == View.GONE) {
                 searchBox.visibility = View.VISIBLE
@@ -1866,65 +1789,123 @@ class MainActivity : AppCompatActivity() {
                 searchBox.text.clear()
                 searchBox.visibility = View.GONE
                 searchResultsContainer?.visibility = View.GONE
-                if (isAndroidTV && liveTvPage.visibility == View.VISIBLE) channelRecycler.requestFocus()
+
+                if (
+                    isAndroidTV &&
+                    liveTvPage.visibility == View.VISIBLE
+                ) {
+                    channelRecycler.requestFocus()
+                }
             }
         }
 
         searchBox.addTextChangedListener(object : TextWatcher {
-            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit
-            override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {
+
+            override fun beforeTextChanged(
+                s: CharSequence?,
+                start: Int,
+                count: Int,
+                after: Int
+            ) = Unit
+
+            override fun onTextChanged(
+                s: CharSequence?,
+                start: Int,
+                before: Int,
+                count: Int
+            ) {
                 val query = s?.toString()?.trim().orEmpty()
+
                 updateGlobalSearchResults(query)
-                val filteredChannels = if (query.isBlank()) channels else channels.filter {
-                    it.name.contains(query, ignoreCase = true)
+
+                val filteredChannels = if (query.isBlank()) {
+                    channels
+                } else {
+                    channels.filter {
+                        it.name.contains(query, ignoreCase = true)
+                    }
                 }
+
                 if (::channelAdapter.isInitialized) {
                     channelAdapter.updateList(filteredChannels)
-                    channelRecycler.post { updateRecyclerHeight() }
+                    channelRecycler.post {
+                        updateRecyclerHeight()
+                    }
                 }
             }
+
             override fun afterTextChanged(s: Editable?) = Unit
         })
     }
 
     private fun updateGlobalSearchResults(query: String) {
         val container = searchResultsContainer ?: return
+
         container.removeAllViews()
+
         if (query.isBlank()) {
             container.visibility = View.GONE
             return
         }
+
         container.visibility = View.VISIBLE
 
         val matches = mutableListOf<Triple<String, String, () -> Unit>>()
-        channels.filter { it.name.contains(query, true) }.forEach { channel ->
-            matches.add(Triple(channel.name, "Live TV Channel") {
-                showLiveTvPage()
-                playChannel(channel, false)
-            })
-        }
-        ottPlatforms.filter { it.name.contains(query, true) }.forEach { platform ->
-            matches.add(Triple(platform.name, "OTT Platform") {
-                openOttInApp(platform.url, platform.name)
-            })
-        }
-        heroSlides.filter { it.title.contains(query, true) || it.category.contains(query, true) }.forEach { slide ->
-            matches.add(Triple(slide.title, "${slide.category} • Featured") {
-                if (slide.category.equals("Live TV", true)) showLiveTvPage()
-                else openOttInApp(slide.url, slide.title)
-            })
-        }
-        (exploreUrls.keys + recentUrls.keys + genreUrls.keys + languageUrls.keys)
-            .distinct().filter { it.contains(query, true) }
+
+        channels
+            .filter { it.name.contains(query, true) }
+            .forEach { channel ->
+                matches.add(
+                    Triple(channel.name, "Live TV Channel") {
+                        showLiveTvPage()
+                        playChannel(channel, false)
+                    }
+                )
+            }
+
+        ottPlatforms
+            .filter { it.name.contains(query, true) }
+            .forEach { platform ->
+                matches.add(
+                    Triple(platform.name, "OTT Platform") {
+                        openOttInApp(platform.url, platform.name)
+                    }
+                )
+            }
+
+        heroSlides
+            .filter {
+                it.title.contains(query, true) ||
+                    it.category.contains(query, true)
+            }
+            .forEach { slide ->
+                matches.add(
+                    Triple(slide.title, "${slide.category} • Featured") {
+                        if (slide.category.equals("Live TV", true)) {
+                            showLiveTvPage()
+                        } else {
+                            openOttInApp(slide.url, slide.title)
+                        }
+                    }
+                )
+            }
+
+        // শুধু Explore Categories সার্চ হবে।
+        exploreUrls.keys
+            .filter { it.contains(query, true) }
             .forEach { name ->
-                val url = exploreUrls[name] ?: recentUrls[name]
-                ?: genreUrls[name]?.let { baseMovieSite + it }
-                ?: languageUrls[name]?.let { baseMovieSite + it }
-                ?: ""
-                matches.add(Triple(name, "Content Category") {
-                    if (name.equals("Live TV", true)) showLiveTvPage()
-                    else openConfiguredUrl(url, name)
-                })
+
+                val url = exploreUrls[name] ?: ""
+
+                matches.add(
+                    Triple(name, "Content Category") {
+                        if (name.equals("Live TV", true)) {
+                            showLiveTvPage()
+                        } else {
+                            openConfiguredUrl(url, name)
+                        }
+                    }
+                )
             }
 
         if (matches.isEmpty()) {
@@ -1934,35 +1915,58 @@ class MainActivity : AppCompatActivity() {
                 textSize = 14f
                 setPadding(dp(12), dp(14), dp(12), dp(14))
             }
+
             container.addView(empty)
             return
         }
-        matches.distinctBy { it.first }.take(30).forEach { match ->
-            val item = LinearLayout(this).apply {
-                orientation = LinearLayout.VERTICAL
-                setPadding(dp(14), dp(10), dp(14), dp(10))
-                background = roundedBackground(Color.rgb(25, 39, 61), dp(9).toFloat())
-                isClickable = true
-                isFocusable = true
-                setOnClickListener { match.third.invoke() }
+
+        matches.distinctBy { it.first }
+            .take(30)
+            .forEach { match ->
+
+                val item = LinearLayout(this).apply {
+                    orientation = LinearLayout.VERTICAL
+                    setPadding(dp(14), dp(10), dp(14), dp(10))
+
+                    background = roundedBackground(
+                        Color.rgb(25, 39, 61),
+                        dp(9).toFloat()
+                    )
+
+                    isClickable = true
+                    isFocusable = true
+
+                    setOnClickListener {
+                        match.third.invoke()
+                    }
+                }
+
+                val title = TextView(this).apply {
+                    text = match.first
+                    setTextColor(Color.WHITE)
+                    textSize = 15f
+                    typeface = Typeface.DEFAULT_BOLD
+                }
+
+                val type = TextView(this).apply {
+                    text = match.second
+                    setTextColor(0xFF9EABC0.toInt())
+                    textSize = 11f
+                }
+
+                item.addView(title)
+                item.addView(type)
+
+                container.addView(
+                    item,
+                    LinearLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                        ViewGroup.LayoutParams.WRAP_CONTENT
+                    ).apply {
+                        setMargins(0, dp(3), 0, dp(3))
+                    }
+                )
             }
-            val title = TextView(this).apply {
-                text = match.first
-                setTextColor(Color.WHITE)
-                textSize = 15f
-                typeface = Typeface.DEFAULT_BOLD
-            }
-            val type = TextView(this).apply {
-                text = match.second
-                setTextColor(0xFF9EABC0.toInt())
-                textSize = 11f
-            }
-            item.addView(title)
-            item.addView(type)
-            container.addView(item, LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT
-            ).apply { setMargins(0, dp(3), 0, dp(3)) })
-        }
     }
 
     // ---------------------------------------------------------
@@ -2304,7 +2308,6 @@ class MainActivity : AppCompatActivity() {
     override fun onBackPressed() {
 
         when {
-            // OTT WebView খোলা থাকলে আগে সেটি পরিচালনা করবে
             ottWebView != null -> {
                 handleOttBack()
             }
@@ -2329,7 +2332,11 @@ class MainActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
-        if (heroFlipper != null) handler.postDelayed(heroSlideRunnable, 5000L)
+
+        if (heroFlipper != null) {
+            handler.postDelayed(heroSlideRunnable, 5000L)
+        }
+
         ottWebView?.onResume()
 
         if (isFullscreen) {
@@ -2376,6 +2383,7 @@ class MainActivity : AppCompatActivity() {
 
     override fun onPause() {
         handler.removeCallbacks(heroSlideRunnable)
+
         try {
             ottWebView?.onPause()
             player?.pause()
@@ -2391,10 +2399,10 @@ class MainActivity : AppCompatActivity() {
 
     override fun onDestroy() {
         handler.removeCallbacksAndMessages(null)
+
         heroFlipper = null
         heroDots = null
 
-        // Activity বন্ধ হলে OTT WebView পরিষ্কার করবে
         closeOttWebView()
 
         try {
