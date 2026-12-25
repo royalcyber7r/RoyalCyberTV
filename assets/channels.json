@@ -232,7 +232,7 @@
 {
 "name": "Boishakhi TV",
 "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/BoishakhiTV-150x1501.jpg?x95285",
-"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/boishakhi-tv/index.m3u8"
+"streamUrl": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
 },
 {
 "name": "ATN News HD",
@@ -490,7 +490,16 @@
 "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jhankar-tv.png",
 "streamUrl": "https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8"
 },
-    
+
+
+
+{
+"name": "Ten_cricket_hd",
+"logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",
+"streamUrl": "https://iptvlive-beta.vercel.app/ten-cricket-hd/index.m3u8"
+},
+
+  
 {
 "name": "ESPN",
 "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_aa4e43db11b3d698b78989797debf18c_playmist_espn400x400.jpg",
@@ -597,23 +606,23 @@
 {
 "name": "Sony Sports 1",
 "logo": "https://i.postimg.cc/65fsWLS1/20240823_024136.png",
-"streamUrl": "https://drk6xq0vhn.gpcdn.net/live/ten_1_hd_720/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/sony-sports-ten-1-hd/index.m3u8"
 },
 
 {
 "name": "Sony Sports 2",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/187x0-icon.png",
-"streamUrl": "https://stream.ottplus.live/live/ten_2_hd_abr/live/ten_2_hd_720/chunks.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/sony-sports-ten-2-hd/index.m3u8"
 },
 {
 "name": "Sony Sports 5",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/sonyten5.png",
-"streamUrl": "https://stream.ottplus.live/live/ten_5_hd_abr/live/ten_5_hd_720/chunks.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/sony-sports-ten-5-hd/index.m3u8"
 },
 {
 "name": "Euro Sports",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Eurosport.png",
-"streamUrl": "https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/euro-sport-hd/index.m3u8"
 },
   
 
