@@ -310,6 +310,7 @@
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/entertv.png",
 "streamUrl": "https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8"
 },
+ 
 {
 "name": "News Live Bangla",
 "logo": "https://papaji.freetvindia.com/media/News_Live_Bangla.png",
@@ -355,7 +356,11 @@
 "streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8"
 },
 
-
+{
+"name": "Sony Aath",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Sony_Aath.png",
+"streamUrl": "https://iptvlive-beta.vercel.app/sony-aath/index.m3u8"
+},
 {
 "name": "Zee Bangla Sonar",
 "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
@@ -879,11 +884,7 @@
 "streamUrl": "https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8"
 },
 
-{
-"name": "Sony Aath",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Sony_Aath.png",
-"streamUrl": "https://stream.ottplus.live/live/sony_aath_abr/index.m3u8"
-},
+
 {
 "name": "Colours Cineplex",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/COLORS-CINEPLEX.png",
