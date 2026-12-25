@@ -15,7 +15,6 @@ import android.view.ViewGroup
 import android.widget.EditText
 import android.widget.ImageButton
 import android.widget.ImageView
-import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
 
@@ -54,7 +53,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var searchBox: EditText
     private lateinit var fullscreenButton: ImageButton
 
-    private lateinit var mainScrollView: ScrollView
+    private lateinit var rootLayout: View
     private lateinit var headerLayout: View
     private lateinit var currentChannelName: TextView
     private lateinit var channelTitle: TextView
@@ -252,11 +251,6 @@ class MainActivity : AppCompatActivity() {
         setupBottomMenu()
         setupSocialLinks()
 
-
-        mainScrollView.post {
-
-            updateRecyclerHeight()
-        }
 
 
         /*
@@ -1370,145 +1364,55 @@ class MainActivity : AppCompatActivity() {
        OPEN CHANNEL FROM NOTIFICATION
        ========================================================= */
 
-    private fun openChannelFromNotification(
-        channel: Channel
-    ) {
+private fun openChannelFromNotification(
+    channel: Channel
+) {
 
-        if (
-            isFinishing ||
-            isDestroyed
-        ) {
-            return
-        }
-
-
-        if (isFullscreen) {
-
-            exitFullscreen()
-        }
-
-
-        if (
-            searchBox.visibility ==
-            View.VISIBLE
-        ) {
-
-            searchBox.visibility =
-                View.GONE
-
-            searchBox.text.clear()
-        }
-
-
-        channelAdapter.updateList(
-            channels
-        )
-
-
-        channelRecycler.post {
-
-            updateRecyclerHeight()
-        }
-
-
-        playChannel(
-            channel,
-            false
-        )
-
-
-        mainScrollView.post {
-
-            if (
-                isFinishing ||
-                isDestroyed
-            ) {
-
-                return@post
-            }
-
-
-            channelRecycler.post {
-
-                if (
-                    isFinishing ||
-                    isDestroyed
-                ) {
-
-                    return@post
-                }
-
-
-                val channelIndex =
-                    channels.indexOfFirst {
-
-                        it.name
-                            .trim()
-                            .equals(
-                                channel.name.trim(),
-                                ignoreCase = true
-                            )
-                    }
-
-
-                if (
-                    channelIndex < 0
-                ) {
-
-                    return@post
-                }
-
-
-                channelRecycler.scrollToPosition(
-                    channelIndex
-                )
-
-
-                channelRecycler.post {
-
-                    if (
-                        isFinishing ||
-                        isDestroyed
-                    ) {
-
-                        return@post
-                    }
-
-
-                    val holder =
-                        channelRecycler
-                            .findViewHolderForAdapterPosition(
-                                channelIndex
-                            )
-
-
-                    val itemTop =
-                        holder
-                            ?.itemView
-                            ?.top
-                            ?: 0
-
-
-                    mainScrollView.smoothScrollTo(
-                        0,
-                        channelRecycler.top +
-                            itemTop
-                    )
-
-
-                    if (
-                        isAndroidTV
-                    ) {
-
-                        holder
-                            ?.itemView
-                            ?.requestFocus()
-                    }
-                }
-            }
-        }
+    if (isFinishing || isDestroyed) {
+        return
     }
 
+    if (isFullscreen) {
+        exitFullscreen()
+    }
+
+    if (searchBox.visibility == View.VISIBLE) {
+        searchBox.visibility = View.GONE
+        searchBox.text.clear()
+    }
+
+    channelAdapter.updateList(channels)
+
+    playChannel(channel, false)
+
+    val channelIndex = channels.indexOfFirst {
+        it.name.trim().equals(
+            channel.name.trim(),
+            ignoreCase = true
+        )
+    }
+
+    if (channelIndex < 0) {
+        return
+    }
+
+    channelRecycler.post {
+
+        channelRecycler.scrollToPosition(
+            channelIndex
+        )
+
+        if (isAndroidTV) {
+
+            channelRecycler
+                .findViewHolderForAdapterPosition(
+                    channelIndex
+                )
+                ?.itemView
+                ?.requestFocus()
+        }
+    }
+}
 
     /* =========================================================
        BOTTOM NAVIGATION INSETS
@@ -1622,10 +1526,10 @@ class MainActivity : AppCompatActivity() {
             )
 
 
-        mainScrollView =
-            findViewById(
-                R.id.main_scroll_view
-            )
+        rootLayout =
+    findViewById(
+        R.id.root_layout
+    )
 
 
         headerLayout =
@@ -1756,7 +1660,7 @@ class MainActivity : AppCompatActivity() {
 
 
         channelRecycler.isNestedScrollingEnabled =
-            false
+    true
 
 
         channelRecycler.setHasFixedSize(
@@ -1790,21 +1694,16 @@ class MainActivity : AppCompatActivity() {
 
     private fun updateRecyclerHeight() {
 
-        if (
-            !::channelAdapter.isInitialized
-        ) {
+    if (!::channelRecycler.isInitialized) {
+        return
+    }
 
-            return
-        }
+    // RecyclerView XML-এর weight অনুযায়ী
+    // অবশিষ্ট জায়গা ব্যবহার করবে।
+    // সব Channel নিজে স্ক্রল হবে।
 
-
-        if (
-            !::channelRecycler.isInitialized
-        ) {
-
-            return
-        }
-
+    channelRecycler.requestLayout()
+}
 
         val itemCount =
             channelAdapter.itemCount
@@ -2322,25 +2221,7 @@ class MainActivity : AppCompatActivity() {
             showControlsTemporarily()
 
 
-            if (
-                scrollHomeToTop &&
-                !isFullscreen
-            ) {
-
-                mainScrollView.post {
-
-                    if (
-                        !isFinishing &&
-                        !isDestroyed
-                    ) {
-
-                        mainScrollView.smoothScrollTo(
-                            0,
-                            0
-                        )
-                    }
-                }
-            }
+        
 
 
         } catch (
@@ -2577,18 +2458,7 @@ class MainActivity : AppCompatActivity() {
                 View.VISIBLE
 
 
-        mainScrollView.scrollTo(
-            0,
-            0
-        )
-
-
-        mainScrollView.isVerticalScrollBarEnabled =
-            false
-
-
-        mainScrollView.overScrollMode =
-            View.OVER_SCROLL_NEVER
+    
 
 
         requestedOrientation =
@@ -2674,20 +2544,17 @@ class MainActivity : AppCompatActivity() {
 
 
         if (
-            !::mainScrollView.isInitialized ||
-            !::playerContainer.isInitialized
-        ) {
+    !::rootLayout.isInitialized ||
+    !::playerContainer.isInitialized
+) {
+    return
+}
 
-            return
-        }
+val viewportWidth =
+    rootLayout.width
 
-
-        val viewportWidth =
-            mainScrollView.width
-
-
-        val viewportHeight =
-            mainScrollView.height
+val viewportHeight =
+    rootLayout.height
 
 
         if (
@@ -2728,10 +2595,7 @@ class MainActivity : AppCompatActivity() {
                 params
 
 
-            mainScrollView.scrollTo(
-                0,
-                0
-            )
+        
 
 
             playerContainer.requestLayout()
@@ -2864,36 +2728,19 @@ class MainActivity : AppCompatActivity() {
                 }
 
 
-            mainScrollView.isVerticalScrollBarEnabled =
-                true
+        
 
 
-            mainScrollView.overScrollMode =
-                View.OVER_SCROLL_NEVER
+            rootLayout.post {
 
+    if (
+        !isFinishing &&
+        !isDestroyed
+    ) {
 
-            mainScrollView.scrollTo(
-                0,
-                0
-            )
-
-
-            mainScrollView.post {
-
-                if (
-                    !isFinishing &&
-                    !isDestroyed
-                ) {
-
-                    updateRecyclerHeight()
-
-
-                    mainScrollView.scrollTo(
-                        0,
-                        0
-                    )
-                }
-            }
+        updateRecyclerHeight()
+    }
+}
 
 
             ViewCompat.requestApplyInsets(
@@ -3012,18 +2859,7 @@ class MainActivity : AppCompatActivity() {
                     hideSystemBars()
 
 
-                    mainScrollView.isVerticalScrollBarEnabled =
-                        false
-
-
-                    mainScrollView.overScrollMode =
-                        View.OVER_SCROLL_NEVER
-
-
-                    mainScrollView.scrollTo(
-                        0,
-                        0
-                    )
+                
 
 
                     applyFullscreenPlayerSize()
@@ -3047,27 +2883,17 @@ class MainActivity : AppCompatActivity() {
     private fun setupBottomMenu() {
 
         findViewById<View>(
-            R.id.menu_home
-        ).setOnClickListener {
+    R.id.menu_home
+).setOnClickListener {
 
-            if (
-                isFullscreen
-            ) {
+    if (isFullscreen) {
 
-                exitFullscreen()
+        exitFullscreen()
+        return@setOnClickListener
+    }
 
-                return@setOnClickListener
-            }
-
-
-            mainScrollView.post {
-
-                mainScrollView.smoothScrollTo(
-                    0,
-                    0
-                )
-            }
-        }
+    channelRecycler.scrollToPosition(0)
+}
 
 
         findViewById<View>(
@@ -3091,36 +2917,24 @@ class MainActivity : AppCompatActivity() {
 
 
         findViewById<View>(
-            R.id.menu_channel
-        ).setOnClickListener {
+    R.id.menu_channel
+).setOnClickListener {
 
-            if (
-                isFullscreen
-            ) {
+    if (isFullscreen) {
 
-                exitFullscreen()
+        exitFullscreen()
+        return@setOnClickListener
+    }
 
-                return@setOnClickListener
-            }
+    channelRecycler.post {
 
+        channelRecycler.scrollToPosition(0)
 
-            channelRecycler.post {
-
-                mainScrollView.smoothScrollTo(
-                    0,
-                    channelRecycler.top
-                )
-
-
-                if (
-                    isAndroidTV
-                ) {
-
-                    channelRecycler.requestFocus()
-                }
-            }
+        if (isAndroidTV) {
+            channelRecycler.requestFocus()
         }
     }
+}
 
 
     /* =========================================================
@@ -3205,11 +3019,10 @@ class MainActivity : AppCompatActivity() {
 
 
         if (
-            !::mainScrollView.isInitialized
-        ) {
-
-            return
-        }
+    !::rootLayout.isInitialized
+) {
+    return
+}
 
 
         if (
