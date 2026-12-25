@@ -330,9 +330,30 @@
 "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv.jpg",
 "streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8"
 },
+{
+"name": "Channel 16",
+"logo": "https://static.wikia.nocookie.net/etv-gspn-bangla/images/d/d0/Channel_16_Logo.png",
+"streamUrl": "https://iptvlive.ahmed-bd-org.workers.dev/channel-16-1/index.m3u8"
+},
+{
+"name": "Duronto TV (720p)",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Duronto_TV_Logo.png",
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/duronto-tv/index.m3u8"
+},
+{
+"name": "SRK TV",
+"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1746005940155.png",
+"streamUrl": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8"
+},
+  
+{
+"name": "Enter TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/entertv.png",
+"streamUrl": "https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8"
+},
 
   
-Indian 
+
 {
 "name": "Star Bangla @In",
 "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-bangla.png",
@@ -359,9 +380,16 @@ Indian
 "logo": "https://i.postimg.cc/x8BwX6QW/20240823_022929.png",
 "streamUrl": "https://drk6xq0vhn.gpcdn.net/live/zee_tv_hd_abr/index.m3u8"
 },
+{
+"name": "Sananda TV",
+"logo": "https://static.wikia.nocookie.net/logopedia/images/4/49/Sananda_TV_logo.jpeg",
+"streamUrl": "https://live.sanandatelevision.in/sananda/index.m3u8"
+},
+  
 
 
-Sports  
+
+  
 {
 "name": "ESPN",
 "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_aa4e43db11b3d698b78989797debf18c_playmist_espn400x400.jpg",
@@ -461,9 +489,19 @@ Sports
 "logo": "https://example.com/logo.png",
 "streamUrl": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8"
 },
+{
+"name": "MTRSPT",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/MTRSPT1_blkred_rgb-1024x410.webp",
+"streamUrl": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
+},
+{
+"name": "Trace Sport",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Trace_Sports.webp",
+"streamUrl": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+},
   
 
-Others
+
   
 {
 "name": "Wild Flix Hindi",
@@ -648,34 +686,9 @@ Others
 "streamUrl": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8"
 },
 {
-"name": "Channel 16",
-"logo": "https://static.wikia.nocookie.net/etv-gspn-bangla/images/d/d0/Channel_16_Logo.png",
-"streamUrl": "https://iptvlive.ahmed-bd-org.workers.dev/channel-16-1/index.m3u8"
-},
-{
-"name": "Sananda TV",
-"logo": "https://static.wikia.nocookie.net/logopedia/images/4/49/Sananda_TV_logo.jpeg",
-"streamUrl": "https://live.sanandatelevision.in/sananda/index.m3u8"
-},
-{
-"name": "Duronto TV (720p)",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Duronto_TV_Logo.png",
-"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/duronto-tv/index.m3u8"
-},
-{
 "name": "Horse & Country",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Horse_Country.webp",
 "streamUrl": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
-},
-{
-"name": "MTRSPT",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/MTRSPT1_blkred_rgb-1024x410.webp",
-"streamUrl": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
-},
-{
-"name": "Trace Sport",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Trace_Sports.webp",
-"streamUrl": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
 },
 {
 "name": "Music TV",
@@ -698,11 +711,7 @@ Others
 "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6a/Discovery_HD_2009.png",
 "streamUrl": "http://202.70.146.135:8000/play/a05z/index.m3u8"
 },
-{
-"name": "Enter TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/entertv.png",
-"streamUrl": "https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8"
-},
+
 {
 "name": "CR | Star Sports 1 Hindi",
 "logo": "https://static.epg.best/cn/StarSports1.cn.png",
@@ -840,9 +849,6 @@ Others
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/COLORS-CINEPLEX.png",
 "streamUrl": "https://vods2.aynaott.com/hindimovies/index.m3u8"
 },
-
-
-
   
 {
 "name": "Sony Max HD",
@@ -905,8 +911,6 @@ Others
 "streamUrl": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8"
 },
   
-
-
 
 {
 "name": "Sangeet Bangla HD",
@@ -1003,11 +1007,6 @@ Others
 "name": "India Today",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZw3lZN_0pLcMA5ZUhuDEc6oDRgPbaEZGtRA&s",
 "streamUrl": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8"
-},
-{
-"name": "SRK TV",
-"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1746005940155.png",
-"streamUrl": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8"
 },
 {
 "name": "DD Bangla HD",
