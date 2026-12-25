@@ -174,7 +174,163 @@ Bangladeshi
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/RAJDHANI-CABLE.webp",
 "streamUrl": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
 },
+{
+"name": "Rupshi Bangla",
+"logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png",
+"streamUrl": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8"
+},
 
+{
+"name": "PeaceTV Bangla HD",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/banglapc.png",
+"streamUrl": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8"
+},
+  
+{
+"name": "Thikana Tv",
+"logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg",
+"streamUrl": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
+},
+{
+"name": "Drama 24",
+"logo": "https://yt3.googleusercontent.com/ytc/AIdro_mRNcwLGFRiDadXg634lWGLZRX94k4kFVCQne23qV2b-G0=w544-c-h544-k-c0x00ffffff-no-l90-rj",
+"streamUrl": "https://vods2.aynaott.com/gseriesDrama/index.m3u8"
+},
+{
+"name": "Jamuna TV",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpAd7TpOPf8Jbo71Y9Pke4Y7APhCsQu0sJeV121SbGzErsYmogJaf9SZs&s=10",
+"streamUrl": "https://stream.ottplus.live/live/jamuna_tv_abr/index.m3u8"
+},
+{
+"name": "ATN Music",
+"logo": "https://yt3.googleusercontent.com/fl29COpVoSRu4iXG505zsyWag0d9kdB-I-C2mm8h7ePDiT2SSTqGWyt93ObOHWcLdh0wa7yd=s900-c-k-c0x00ffffff-no-rj",
+"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8"
+},
+{
+"name": "Channel S",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Channel_S.png",
+"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
+},
+{
+"name": "Ekhon TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/ekhon.jpg",
+"streamUrl": "https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8"
+},
+{
+"name": "Nexus TV",
+"logo": "https://yt3.googleusercontent.com/acZUkF66bm_ut3x__Ut9lCkfc8UXAR-IvsKEqQk_bEgyceypzynXcdR65e9rVnKdGRWsSRRgOg=s900-c-k-c0x00ffffff-no-rj",
+"streamUrl": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8"
+},
+{
+"name": "NTV",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBajLCVfnTQd8X3xf8XZkLJIzNKdj35CqJww&s",
+"streamUrl": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/tracks-v1a1/mono.ts.m3u8"
+},
+{
+"name": "RTV",
+"logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvbd.jpg?x95285",
+"streamUrl": "https://tvsen5.aynaott.com/RtvHD/index.m3u8"
+},
+{
+"name": "Deepto TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Deepto_TV.webp",
+"streamUrl": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8"
+},
+{
+"name": "My TV",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTwzEuhaRG7YKVDoXfXDYcdlvNkShrJje8Em3lzCPghg&s",
+"streamUrl": "https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8"
+},
+{
+"name": "Maasranga TV HD",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Maasranga_Television.jpg",
+"streamUrl": "https://tvsen5.aynaott.com/maasrangatv/index.m3u8"
+},
+{
+"name": "Channel i HD",
+"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1740567626692.png",
+"streamUrl": "https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8"
+},
+{
+"name": "Desh TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/deshtv.jpg",
+"streamUrl": "https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8"
+},
+{
+"name": "Ananda TV",
+"logo": "https://www.jagobd.com/wp-content/uploads/2018/04/Anandatvupdate.jpg?x95285",
+"streamUrl": "https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8"
+},
+{
+"name": "Ekushey TV HD",
+"logo": "https://s4.gifyu.com/images/image534fa27d7683f33d.png",
+"streamUrl": "https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8"
+},
+{
+"name": "Asian TV HD",
+"logo": "https://assets-prod.services.toffeelive.com/MyK__poBEef-9-uVmf5l/posters/1eadef5b-28e7-4dc2-b42f-c67a3357c9a0.png",
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/asian-tv/index.m3u8"
+},
+{
+"name": "Boishakhi TV",
+"logo": "https://www.jagobd.com/wp-content/uploads/2015/10/BoishakhiTV-150x1501.jpg?x95285",
+"streamUrl": "https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8"
+},
+{
+"name": "ATN News HD",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_PzLYrDkO7qND7MCx4Tk_awS9J9PwOzcH6Q&s=",
+"streamUrl": "https://tvsen6.aynaott.com/da6WMXAk/index.m3u8"
+},
+{
+"name": "DeshBidesh",
+"logo": "https://i.imgur.com/Ek1Ohj6.png",
+"streamUrl": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8"
+},
+{
+"name": "Ekator TV HD",
+"logo": "https://s4.gifyu.com/images/imagea02f4314e761661d.png",
+"streamUrl": "https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8"
+},
+{
+"name": "Channel 24 HD",
+"logo": "https://www.jagobd.com/wp-content/uploads/2016/02/channel24.jpg?x95285",
+"streamUrl": "https://drk6xq0vhn.gpcdn.net/live/channel_24_abr/index.m3u8"
+},
+{
+"name": "Channel 1 4K",
+"logo": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/images/2025/02/24/channel_1.png",
+"streamUrl": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
+},
+{
+"name": "DBC News",
+"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186306600.png",
+"streamUrl": "https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8"
+},
+{
+"name": "News 24 HD",
+"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186895850.png",
+"streamUrl": "https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8"
+},
+{
+"name": "BTV HD",
+"logo": "https://i.pinimg.com/736x/c3/8c/b7/c38cb7aa28d273128b42f70a428e611e.jpg",
+"streamUrl": "https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8"
+},
+{
+"name": "BTV Sangsad",
+"logo": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Sangsad_Television_Emblem.svg/250px-Sangsad_Television_Emblem.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+"streamUrl": "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8"
+},
+{
+"name": "SA TV HD",
+"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770187361105.png",
+"streamUrl": "https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8"
+},
+{
+"name": "Green TV",
+"logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv.jpg",
+"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8"
+},
 
   
 Indian 
@@ -624,17 +780,6 @@ Indian
 "streamUrl": "https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8"
 },
 
-{
-"name": "Rupshi Bangla",
-"logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png",
-"streamUrl": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8"
-},
-
-{
-"name": "PeaceTV Bangla HD",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/banglapc.png",
-"streamUrl": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8"
-},
 
 {
 "name": "Tapmad",
@@ -750,160 +895,20 @@ Indian
 "streamUrl": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8"
 },
 {
-"name": "Thikana Tv",
-"logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg",
-"streamUrl": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
-},
-{
-"name": "Drama 24",
-"logo": "https://yt3.googleusercontent.com/ytc/AIdro_mRNcwLGFRiDadXg634lWGLZRX94k4kFVCQne23qV2b-G0=w544-c-h544-k-c0x00ffffff-no-l90-rj",
-"streamUrl": "https://vods2.aynaott.com/gseriesDrama/index.m3u8"
-},
-{
 "name": "Joo Music",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbNd6fN0L21ZYgbAtkKGaS-t-cqTGfbk0svw&s",
 "streamUrl": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8"
 },
-{
-"name": "Jamuna TV",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpAd7TpOPf8Jbo71Y9Pke4Y7APhCsQu0sJeV121SbGzErsYmogJaf9SZs&s=10",
-"streamUrl": "https://stream.ottplus.live/live/jamuna_tv_abr/index.m3u8"
-},
-{
-"name": "ATN Music",
-"logo": "https://yt3.googleusercontent.com/fl29COpVoSRu4iXG505zsyWag0d9kdB-I-C2mm8h7ePDiT2SSTqGWyt93ObOHWcLdh0wa7yd=s900-c-k-c0x00ffffff-no-rj",
-"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8"
-},
-{
-"name": "Channel S",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Channel_S.png",
-"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
-},
-{
-"name": "Ekhon TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/ekhon.jpg",
-"streamUrl": "https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8"
-},
-{
-"name": "Nexus TV",
-"logo": "https://yt3.googleusercontent.com/acZUkF66bm_ut3x__Ut9lCkfc8UXAR-IvsKEqQk_bEgyceypzynXcdR65e9rVnKdGRWsSRRgOg=s900-c-k-c0x00ffffff-no-rj",
-"streamUrl": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8"
-},
-{
-"name": "NTV",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBajLCVfnTQd8X3xf8XZkLJIzNKdj35CqJww&s",
-"streamUrl": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/tracks-v1a1/mono.ts.m3u8"
-},
-{
-"name": "RTV",
-"logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvbd.jpg?x95285",
-"streamUrl": "https://tvsen5.aynaott.com/RtvHD/index.m3u8"
-},
-{
-"name": "Deepto TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Deepto_TV.webp",
-"streamUrl": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8"
-},
-{
-"name": "My TV",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTwzEuhaRG7YKVDoXfXDYcdlvNkShrJje8Em3lzCPghg&s",
-"streamUrl": "https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8"
-},
-{
-"name": "Maasranga TV HD",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Maasranga_Television.jpg",
-"streamUrl": "https://tvsen5.aynaott.com/maasrangatv/index.m3u8"
-},
-{
-"name": "Channel i HD",
-"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1740567626692.png",
-"streamUrl": "https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8"
-},
-{
-"name": "Desh TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/deshtv.jpg",
-"streamUrl": "https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8"
-},
-{
-"name": "Ananda TV",
-"logo": "https://www.jagobd.com/wp-content/uploads/2018/04/Anandatvupdate.jpg?x95285",
-"streamUrl": "https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8"
-},
-{
-"name": "Ekushey TV HD",
-"logo": "https://s4.gifyu.com/images/image534fa27d7683f33d.png",
-"streamUrl": "https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8"
-},
-{
-"name": "Asian TV HD",
-"logo": "https://assets-prod.services.toffeelive.com/MyK__poBEef-9-uVmf5l/posters/1eadef5b-28e7-4dc2-b42f-c67a3357c9a0.png",
-"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/asian-tv/index.m3u8"
-},
-{
-"name": "Boishakhi TV",
-"logo": "https://www.jagobd.com/wp-content/uploads/2015/10/BoishakhiTV-150x1501.jpg?x95285",
-"streamUrl": "https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8"
-},
+  
+
+
+
 {
 "name": "Sangeet Bangla HD",
 "logo": "https://yt3.googleusercontent.com/FGx9xqm5eU1DZXDk4ZDRQDK9fyhvZ2LR6gKXhZcJeFunvG9SwT8SB01SxbiD3GDL8MqMKxWXHQ=s900-c-k-c0x00ffffff-no-rj",
 "streamUrl": "https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8"
 },
-{
-"name": "ATN News HD",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_PzLYrDkO7qND7MCx4Tk_awS9J9PwOzcH6Q&s=",
-"streamUrl": "https://tvsen6.aynaott.com/da6WMXAk/index.m3u8"
-},
-{
-"name": "DeshBidesh",
-"logo": "https://i.imgur.com/Ek1Ohj6.png",
-"streamUrl": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8"
-},
-{
-"name": "Ekator TV HD",
-"logo": "https://s4.gifyu.com/images/imagea02f4314e761661d.png",
-"streamUrl": "https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8"
-},
-{
-"name": "Channel 24 HD",
-"logo": "https://www.jagobd.com/wp-content/uploads/2016/02/channel24.jpg?x95285",
-"streamUrl": "https://drk6xq0vhn.gpcdn.net/live/channel_24_abr/index.m3u8"
-},
-{
-"name": "Channel 1 4K",
-"logo": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/images/2025/02/24/channel_1.png",
-"streamUrl": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
-},
-{
-"name": "DBC News",
-"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186306600.png",
-"streamUrl": "https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8"
-},
-{
-"name": "News 24 HD",
-"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186895850.png",
-"streamUrl": "https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8"
-},
-{
-"name": "BTV HD",
-"logo": "https://i.pinimg.com/736x/c3/8c/b7/c38cb7aa28d273128b42f70a428e611e.jpg",
-"streamUrl": "https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8"
-},
-{
-"name": "BTV Sangsad",
-"logo": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Sangsad_Television_Emblem.svg/250px-Sangsad_Television_Emblem.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-"streamUrl": "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8"
-},
-{
-"name": "SA TV HD",
-"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770187361105.png",
-"streamUrl": "https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8"
-},
-{
-"name": "Green TV",
-"logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv.jpg",
-"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8"
-},
+  
 {
 "name": "T Sports",
 "logo": "https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj",
