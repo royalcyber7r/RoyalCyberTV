@@ -105,7 +105,7 @@
 {
 "name": "Gazi Tv",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/GAZIPUR-BD.png",
-"streamUrl": "http://103.135.253.32:8080/Gazi-TV/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/g-tv/index.m3u8"
 },
 {
 "name": "ATN Bangla",
@@ -182,7 +182,7 @@
 {
 "name": "NTV",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBajLCVfnTQd8X3xf8XZkLJIzNKdj35CqJww&s",
-"streamUrl": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/tracks-v1a1/mono.ts.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/n-tv/index.m3u8"
 },
 {
 "name": "RTV",
@@ -197,7 +197,7 @@
 {
 "name": "My TV",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTwzEuhaRG7YKVDoXfXDYcdlvNkShrJje8Em3lzCPghg&s",
-"streamUrl": "https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/my-tv/index.m3u8"
 },
 {
 "name": "Maasranga TV HD",
@@ -212,17 +212,17 @@
 {
 "name": "Desh TV",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/deshtv.jpg",
-"streamUrl": "https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/desh-tv-1/index.m3u8"
 },
 {
 "name": "Ananda TV",
 "logo": "https://www.jagobd.com/wp-content/uploads/2018/04/Anandatvupdate.jpg?x95285",
-"streamUrl": "https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/ananda-tv/index.m3u8"
 },
 {
 "name": "Ekushey TV HD",
 "logo": "https://s4.gifyu.com/images/image534fa27d7683f33d.png",
-"streamUrl": "https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/ekushey-tv/index.m3u8"
 },
 {
 "name": "Asian TV HD",
