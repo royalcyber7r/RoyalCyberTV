@@ -13,8 +13,8 @@
   
 {
 "name": "Star News BD",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/wildflix",
-"streamUrl": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8"
+"logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770189826301.png",
+"streamUrl": "https://iptvlive-beta.vercel.app/star-news/index.m3u8"
 }, 
 {
 "name": "Channel 52",
@@ -84,7 +84,7 @@
 {
 "name": "Global TV",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Global_Television_HD.webp",
-"streamUrl": "https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/global-tv-hd/index.m3u8"
 }, 
 {
 "name": "Bijoy Tv",
@@ -100,7 +100,7 @@
 {
 "name": "Mohona Tv",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/mohonatv.png",
-"streamUrl": "https://stream.ottplus.live/live/mohona_tv_abr/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/mohona-tv/index.m3u8"
 },
 {
 "name": "Gazi Tv",
@@ -177,7 +177,7 @@
 {
 "name": "Nexus TV",
 "logo": "https://yt3.googleusercontent.com/acZUkF66bm_ut3x__Ut9lCkfc8UXAR-IvsKEqQk_bEgyceypzynXcdR65e9rVnKdGRWsSRRgOg=s900-c-k-c0x00ffffff-no-rj",
-"streamUrl": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/nexus-tv/index.m3u8"
 },
 {
 "name": "NTV",
