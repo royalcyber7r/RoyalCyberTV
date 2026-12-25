@@ -1,10 +1,134 @@
 [
+Bangladeshi
 {
 "name": "RoyalCyber TV",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/refs/heads/main/app/src/main/res/drawable/royalcyber_logo.png",
 "streamUrl": "https://desktop-mhatjsh.tail9ff891.ts.net/mystream/index.m3u8"
 },
+  
+{
+"name": "Amar Bangla Digital",
+"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png",
+"streamUrl": "http://115.187.41.216:8080/hls/amardigital/index.m3u8"
+},  
+{
+"name": "NRB TV",
+"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nrb-tv.png",
+"streamUrl": "https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8"
+},  
+{
+"name": "ME Tv",
+"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/me-tv.png",
+"streamUrl": "https://iptvbd.live/metv1080/1080.m3u8"
+},  
+{
+"name": "Channel 9 HD",
+"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-9.png",
+"streamUrl": "https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8"
+},  
+{
+"name": "News Live Bangla",
+"logo": "https://papaji.freetvindia.com/media/News_Live_Bangla.png",
+"streamUrl": "https://mumt06.tangotv.in/qYyB8fXVINDRADHANU/index.m3u8"
+},  
+{
+"name": "Jalsha Bangla BD",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/wildflix",
+"streamUrl": "https://dish.porosh.com.bd/hls/jalshabangla.m3u8"
+},
+{
+"name": "Time Tv BD",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/wildflix",
+"streamUrl": "https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8"
+},
+  
+{
+"name": "Star News BD",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/wildflix",
+"streamUrl": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8"
+}, 
+{
+"name": "Channel 52",
+"logo": "https://yt3.googleusercontent.com/ytc/AIdro_nkJKVbw8obzDxMqr3icQerQ6PvZlkDFjbBaYRBfn83Lw=s160-c-k-c0x00ffffff-no-rj",
+"streamUrl": "http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8"
+},
+{
+"name": "Moon TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/refs/heads/main/app/src/main/res/drawable/royalcyber_logo.png",
+"streamUrl": "http://115.187.41.216:8080/hls/montvbangla/index.m3u8"
+},
 
+{
+"name": "Nan TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/refs/heads/main/app/src/main/res/drawable/royalcyber_logo.png",
+"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8"
+},
+{
+"name": "Independent Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Independent.webp",
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/independent-tv/index.m3u8"
+},
+  
+{
+"name": "Iqra Bangla Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/iqrabaglatv.jpg",
+"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8"
+},
+
+{
+"name": "Nagorik Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Nagoriktv.png",
+"streamUrl": "https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8"
+},
+
+{
+"name": "Bangla Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/banglatv.png",
+"streamUrl": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8"
+},
+{
+"name": "Somoy Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/somoy.png",
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/somoy-tv/index.m3u8"
+},
+{
+"name": "JagoNews 24",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/jago24.png",
+"streamUrl": "https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8"
+},
+{
+"name": "Madani Channel Bangla",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/263-2636352_keep-watching-madani-channel-madani-channel-logo-png.png",
+"streamUrl": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
+},
+{
+"name": "News 21 Bangla TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/ok2.png",
+"streamUrl": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
+},
+
+{
+"name": "JonmoBhumi TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/JonmoBhumi.jpg",
+"streamUrl": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8"
+},
+{
+"name": "Doyel TV",
+"logo": "https://i.imgur.com/8pR8Q4J.png",
+"streamUrl": "https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8"
+},
+{
+"name": "Deen TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/DeenTV.webp",
+"streamUrl": "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8"
+},
+
+{
+"name": "Global TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Global_Television_HD.webp",
+"streamUrl": "https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8"
+},  
+Indian 
 {
 "name": "ESPN",
 "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_aa4e43db11b3d698b78989797debf18c_playmist_espn400x400.jpg",
@@ -51,47 +175,6 @@
 "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jhankar-tv.png",
 "streamUrl": "https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8"
 },
-{
-"name": "Amar Bangla Digital",
-"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png",
-"streamUrl": "http://115.187.41.216:8080/hls/amardigital/index.m3u8"
-},  
-{
-"name": "NRB TV",
-"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nrb-tv.png",
-"streamUrl": "https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8"
-},  
-{
-"name": "ME Tv",
-"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/me-tv.png",
-"streamUrl": "https://iptvbd.live/metv1080/1080.m3u8"
-},  
-{
-"name": "Channel 9 HD",
-"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-9.png",
-"streamUrl": "https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8"
-},  
-{
-"name": "News Live Bangla",
-"logo": "https://papaji.freetvindia.com/media/News_Live_Bangla.png",
-"streamUrl": "https://mumt06.tangotv.in/qYyB8fXVINDRADHANU/index.m3u8"
-},  
-{
-"name": "Jalsha Bangla BD",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/wildflix",
-"streamUrl": "https://dish.porosh.com.bd/hls/jalshabangla.m3u8"
-},
-{
-"name": "Time Tv BD",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/wildflix",
-"streamUrl": "https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8"
-},
-  
-{
-"name": "Star News BD",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/wildflix",
-"streamUrl": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8"
-}, 
   
 {
 "name": "Colour Bangla Cinema",
@@ -152,11 +235,6 @@
 },
 
 {
-"name": "Channel 52",
-"logo": "https://yt3.googleusercontent.com/ytc/AIdro_nkJKVbw8obzDxMqr3icQerQ6PvZlkDFjbBaYRBfn83Lw=s160-c-k-c0x00ffffff-no-rj",
-"streamUrl": "http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8"
-},
-{
 "name": "Star Sports 2",
 "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-2.png",
 "streamUrl": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
@@ -213,17 +291,6 @@
 "name": "Peace TV English",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/refs/heads/main/app/src/main/res/drawable/royalcyber_logo.png",
 "streamUrl": "https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8"
-},
-{
-"name": "Moon TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/refs/heads/main/app/src/main/res/drawable/royalcyber_logo.png",
-"streamUrl": "http://115.187.41.216:8080/hls/montvbangla/index.m3u8"
-},
-
-{
-"name": "Nan TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/refs/heads/main/app/src/main/res/drawable/royalcyber_logo.png",
-"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8"
 },
 {
 "name": "BeIN Sports Extra 2",
@@ -348,44 +415,13 @@
 "streamUrl": "https://dish.porosh.com.bd/hls/jtvnews.m3u8"
 },
 
-{
-"name": "Independent Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Independent.webp",
-"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/independent-tv/index.m3u8"
-},
 
 {
 "name": "Mr Ben",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/iqrabaglatv",
 "streamUrl": "https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8"
 },
-{
-"name": "Iqra Bangla Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/iqrabaglatv.jpg",
-"streamUrl": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8"
-},
 
-{
-"name": "Nagorik Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Nagoriktv.png",
-"streamUrl": "https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8"
-},
-
-{
-"name": "Bangla Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/banglatv.png",
-"streamUrl": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8"
-},
-{
-"name": "Somoy Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/somoy.png",
-"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/somoy-tv/index.m3u8"
-},
-{
-"name": "JagoNews 24",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/jago24.png",
-"streamUrl": "https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8"
-},
 {
 "name": "Colors Bangla HD",
 "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3e/Colors_Bangla_HD.jpg",
@@ -437,16 +473,6 @@
 "streamUrl": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
 },
 {
-"name": "Madani Channel Bangla",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/263-2636352_keep-watching-madani-channel-madani-channel-logo-png.png",
-"streamUrl": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
-},
-{
-"name": "News 21 Bangla TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/ok2.png",
-"streamUrl": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
-},
-{
 "name": "Sony Max HD",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/SONY_MAX_Logo_2022.png",
 "streamUrl": "https://drk6xq0vhn.gpcdn.net/live/max_hd_abr/index.m3u8"
@@ -483,21 +509,6 @@
 "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KHUSHBOO_BANGLA/images/LOGO_HD/image.png",
 "streamUrl": "https://cdn.pishow.tv/ott/live/1473/master.m3u8"
 },
-{
-"name": "JonmoBhumi TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/JonmoBhumi.jpg",
-"streamUrl": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8"
-},
-{
-"name": "Doyel TV",
-"logo": "https://i.imgur.com/8pR8Q4J.png",
-"streamUrl": "https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8"
-},
-{
-"name": "Deen TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/DeenTV.webp",
-"streamUrl": "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8"
-},
 
 {
 "name": "DW",
@@ -514,12 +525,6 @@
 "name": "Cricket Gold",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Cricket-Gold.png",
 "streamUrl": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8"
-},
-
-{
-"name": "Global TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Global_Television_HD.webp",
-"streamUrl": "https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8"
 },
 {
 "name": "Shemaroo TV",
