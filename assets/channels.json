@@ -42,7 +42,7 @@
 {
 "name": "Bangla Tv",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/banglatv.png",
-"streamUrl": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8"
+"streamUrl": "https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8"
 },
 {
 "name": "Somoy Tv",
@@ -89,7 +89,7 @@
 {
 "name": "Bijoy Tv",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/bijoy.png",
-"streamUrl": "https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8"
+"streamUrl": "https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8"
 },
   
 {
@@ -110,7 +110,7 @@
 {
 "name": "ATN Bangla",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/ATN-BANGLA.png",
-"streamUrl": "https://tvsen5.aynaott.com/atnbangla/index.m3u8"
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/atn-bangla/index.m3u8"
 },
 {
 "name": "BanglaVision",
@@ -182,7 +182,7 @@
 {
 "name": "NTV",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBajLCVfnTQd8X3xf8XZkLJIzNKdj35CqJww&s",
-"streamUrl": "https://iptvlive-beta.vercel.app/n-tv/index.m3u8"
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/ntv/index.m3u8"
 },
 {
 "name": "RTV",
@@ -202,7 +202,7 @@
 {
 "name": "Maasranga TV HD",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Maasranga_Television.jpg",
-"streamUrl": "https://tvsen5.aynaott.com/maasrangatv/index.m3u8"
+"streamUrl": "https://mtv.sunplex.live/MAASRANGA/index.m3u8"
 },
 {
 "name": "Channel i HD",
@@ -232,12 +232,12 @@
 {
 "name": "Boishakhi TV",
 "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/BoishakhiTV-150x1501.jpg?x95285",
-"streamUrl": "https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8"
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/boishakhi-tv/index.m3u8"
 },
 {
 "name": "ATN News HD",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_PzLYrDkO7qND7MCx4Tk_awS9J9PwOzcH6Q&s=",
-"streamUrl": "https://tvsen6.aynaott.com/da6WMXAk/index.m3u8"
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/atn-news/index.m3u8"
 },
 {
 "name": "DeshBidesh",
@@ -247,7 +247,7 @@
 {
 "name": "Ekator TV HD",
 "logo": "https://s4.gifyu.com/images/imagea02f4314e761661d.png",
-"streamUrl": "https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8"
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/ekattor-tv/index.m3u8"
 },
 {
 "name": "Channel 24 HD",
@@ -262,7 +262,7 @@
 {
 "name": "DBC News",
 "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186306600.png",
-"streamUrl": "https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8"
+"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/dbc-news/index.m3u8"
 },
 {
 "name": "News 24 HD",
