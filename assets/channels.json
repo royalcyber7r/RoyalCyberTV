@@ -127,7 +127,56 @@ Bangladeshi
 "name": "Global TV",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Global_Television_HD.webp",
 "streamUrl": "https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8"
-},  
+}, 
+{
+"name": "Bijoy Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/bijoy.png",
+"streamUrl": "https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8"
+},
+  
+{
+"name": "Ronggen Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Rongeen_TV.webp",
+"streamUrl": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
+},
+{
+"name": "Mohona Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/mohonatv.png",
+"streamUrl": "https://stream.ottplus.live/live/mohona_tv_abr/index.m3u8"
+},
+{
+"name": "Gazi Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/GAZIPUR-BD.png",
+"streamUrl": "http://103.135.253.32:8080/Gazi-TV/index.m3u8"
+},
+{
+"name": "ATN Bangla",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/ATN-BANGLA.png",
+"streamUrl": "https://tvsen5.aynaott.com/atnbangla/index.m3u8"
+},
+{
+"name": "BanglaVision",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/BANGLAVISION.png",
+"streamUrl": "https://tvsen5.aynaott.com/banglavision/index.m3u8"
+},
+{
+"name": "Deshi TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/DESHI-TV.png",
+"streamUrl": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8"
+},
+{
+"name": "Movie Bangla TV",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/BANGLA-MOVIE-TV.png",
+"streamUrl": "http://alvetv.com/moviebanglatv/8080/index.m3u8"
+},
+{
+"name": "Rajdhani Cable",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/RAJDHANI-CABLE.webp",
+"streamUrl": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
+},
+
+
+  
 Indian 
 {
 "name": "ESPN",
@@ -606,11 +655,6 @@ Indian
 },
 
 {
-"name": "Bijoy Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/bijoy.png",
-"streamUrl": "https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8"
-},
-{
 "name": "Star Jalsha HD",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Star_Jalsha_logo_2023.png",
 "streamUrl": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8"
@@ -642,54 +686,18 @@ Indian
 "streamUrl": "https://stream.ottplus.live/live/sony_aath_abr/index.m3u8"
 },
 {
-"name": "Mohona Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/mohonatv.png",
-"streamUrl": "https://stream.ottplus.live/live/mohona_tv_abr/index.m3u8"
-},
-{
 "name": "Colours Cineplex",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/COLORS-CINEPLEX.png",
 "streamUrl": "https://vods2.aynaott.com/hindimovies/index.m3u8"
 },
-{
-"name": "Ronggen Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Rongeen_TV.webp",
-"streamUrl": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
-},
+
+
+
+  
 {
 "name": "Sony Max HD",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/SONY_MAX_Logo_2022.png",
 "streamUrl": "https://stream.ottplus.bd/live/sony_max_sd_abr/live/sony_max_sd_720/chunks.m3u8"
-},
-{
-"name": "Gazi Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/GAZIPUR-BD.png",
-"streamUrl": "http://103.135.253.32:8080/Gazi-TV/index.m3u8"
-},
-{
-"name": "ATN Bangla",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/ATN-BANGLA.png",
-"streamUrl": "https://tvsen5.aynaott.com/atnbangla/index.m3u8"
-},
-{
-"name": "BanglaVision",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/BANGLAVISION.png",
-"streamUrl": "https://tvsen5.aynaott.com/banglavision/index.m3u8"
-},
-{
-"name": "Deshi TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/DESHI-TV.png",
-"streamUrl": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8"
-},
-{
-"name": "Movie Bangla TV",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/BANGLA-MOVIE-TV.png",
-"streamUrl": "http://alvetv.com/moviebanglatv/8080/index.m3u8"
-},
-{
-"name": "Rajdhani Cable",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/RAJDHANI-CABLE.webp",
-"streamUrl": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
 },
 {
 "name": "Akash Aath",
