@@ -15,6 +15,7 @@ import android.view.ViewGroup
 import android.widget.EditText
 import android.widget.ImageButton
 import android.widget.ImageView
+import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
 
@@ -53,7 +54,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var searchBox: EditText
     private lateinit var fullscreenButton: ImageButton
 
-    private lateinit var rootLayout: View
+    private lateinit var mainScrollView: ScrollView
     private lateinit var headerLayout: View
     private lateinit var currentChannelName: TextView
     private lateinit var channelTitle: TextView
@@ -251,6 +252,11 @@ class MainActivity : AppCompatActivity() {
         setupBottomMenu()
         setupSocialLinks()
 
+
+        mainScrollView.post {
+
+            updateRecyclerHeight()
+        }
 
 
         /*
@@ -1364,55 +1370,145 @@ class MainActivity : AppCompatActivity() {
        OPEN CHANNEL FROM NOTIFICATION
        ========================================================= */
 
-private fun openChannelFromNotification(
-    channel: Channel
-) {
+    private fun openChannelFromNotification(
+        channel: Channel
+    ) {
 
-    if (isFinishing || isDestroyed) {
-        return
-    }
+        if (
+            isFinishing ||
+            isDestroyed
+        ) {
+            return
+        }
 
-    if (isFullscreen) {
-        exitFullscreen()
-    }
 
-    if (searchBox.visibility == View.VISIBLE) {
-        searchBox.visibility = View.GONE
-        searchBox.text.clear()
-    }
+        if (isFullscreen) {
 
-    channelAdapter.updateList(channels)
+            exitFullscreen()
+        }
 
-    playChannel(channel, false)
 
-    val channelIndex = channels.indexOfFirst {
-        it.name.trim().equals(
-            channel.name.trim(),
-            ignoreCase = true
-        )
-    }
+        if (
+            searchBox.visibility ==
+            View.VISIBLE
+        ) {
 
-    if (channelIndex < 0) {
-        return
-    }
+            searchBox.visibility =
+                View.GONE
 
-    channelRecycler.post {
+            searchBox.text.clear()
+        }
 
-        channelRecycler.scrollToPosition(
-            channelIndex
+
+        channelAdapter.updateList(
+            channels
         )
 
-        if (isAndroidTV) {
 
-            channelRecycler
-                .findViewHolderForAdapterPosition(
+        channelRecycler.post {
+
+            updateRecyclerHeight()
+        }
+
+
+        playChannel(
+            channel,
+            false
+        )
+
+
+        mainScrollView.post {
+
+            if (
+                isFinishing ||
+                isDestroyed
+            ) {
+
+                return@post
+            }
+
+
+            channelRecycler.post {
+
+                if (
+                    isFinishing ||
+                    isDestroyed
+                ) {
+
+                    return@post
+                }
+
+
+                val channelIndex =
+                    channels.indexOfFirst {
+
+                        it.name
+                            .trim()
+                            .equals(
+                                channel.name.trim(),
+                                ignoreCase = true
+                            )
+                    }
+
+
+                if (
+                    channelIndex < 0
+                ) {
+
+                    return@post
+                }
+
+
+                channelRecycler.scrollToPosition(
                     channelIndex
                 )
-                ?.itemView
-                ?.requestFocus()
+
+
+                channelRecycler.post {
+
+                    if (
+                        isFinishing ||
+                        isDestroyed
+                    ) {
+
+                        return@post
+                    }
+
+
+                    val holder =
+                        channelRecycler
+                            .findViewHolderForAdapterPosition(
+                                channelIndex
+                            )
+
+
+                    val itemTop =
+                        holder
+                            ?.itemView
+                            ?.top
+                            ?: 0
+
+
+                    mainScrollView.smoothScrollTo(
+                        0,
+                        channelRecycler.top +
+                            itemTop
+                    )
+
+
+                    if (
+                        isAndroidTV
+                    ) {
+
+                        holder
+                            ?.itemView
+                            ?.requestFocus()
+                    }
+                }
+            }
         }
     }
-}
+
 
     /* =========================================================
        BOTTOM NAVIGATION INSETS
@@ -1526,10 +1622,10 @@ private fun openChannelFromNotification(
             )
 
 
-        rootLayout =
-    findViewById(
-        R.id.root_layout
-    )
+        mainScrollView =
+            findViewById(
+                R.id.main_scroll_view
+            )
 
 
         headerLayout =
@@ -1660,7 +1756,7 @@ private fun openChannelFromNotification(
 
 
         channelRecycler.isNestedScrollingEnabled =
-    true
+            false
 
 
         channelRecycler.setHasFixedSize(
@@ -1694,16 +1790,21 @@ private fun openChannelFromNotification(
 
     private fun updateRecyclerHeight() {
 
-    if (!::channelRecycler.isInitialized) {
-        return
-    }
+        if (
+            !::channelAdapter.isInitialized
+        ) {
 
-    // RecyclerView XML-এর weight অনুযায়ী
-    // অবশিষ্ট জায়গা ব্যবহার করবে।
-    // সব Channel নিজে স্ক্রল হবে।
+            return
+        }
 
-    channelRecycler.requestLayout()
-}
+
+        if (
+            !::channelRecycler.isInitialized
+        ) {
+
+            return
+        }
+
 
         val itemCount =
             channelAdapter.itemCount
@@ -2221,7 +2322,25 @@ private fun openChannelFromNotification(
             showControlsTemporarily()
 
 
-        
+            if (
+                scrollHomeToTop &&
+                !isFullscreen
+            ) {
+
+                mainScrollView.post {
+
+                    if (
+                        !isFinishing &&
+                        !isDestroyed
+                    ) {
+
+                        mainScrollView.smoothScrollTo(
+                            0,
+                            0
+                        )
+                    }
+                }
+            }
 
 
         } catch (
@@ -2458,7 +2577,18 @@ private fun openChannelFromNotification(
                 View.VISIBLE
 
 
-    
+        mainScrollView.scrollTo(
+            0,
+            0
+        )
+
+
+        mainScrollView.isVerticalScrollBarEnabled =
+            false
+
+
+        mainScrollView.overScrollMode =
+            View.OVER_SCROLL_NEVER
 
 
         requestedOrientation =
@@ -2544,17 +2674,20 @@ private fun openChannelFromNotification(
 
 
         if (
-    !::rootLayout.isInitialized ||
-    !::playerContainer.isInitialized
-) {
-    return
-}
+            !::mainScrollView.isInitialized ||
+            !::playerContainer.isInitialized
+        ) {
 
-val viewportWidth =
-    rootLayout.width
+            return
+        }
 
-val viewportHeight =
-    rootLayout.height
+
+        val viewportWidth =
+            mainScrollView.width
+
+
+        val viewportHeight =
+            mainScrollView.height
 
 
         if (
@@ -2595,7 +2728,10 @@ val viewportHeight =
                 params
 
 
-        
+            mainScrollView.scrollTo(
+                0,
+                0
+            )
 
 
             playerContainer.requestLayout()
@@ -2728,19 +2864,36 @@ val viewportHeight =
                 }
 
 
-        
+            mainScrollView.isVerticalScrollBarEnabled =
+                true
 
 
-            rootLayout.post {
+            mainScrollView.overScrollMode =
+                View.OVER_SCROLL_NEVER
 
-    if (
-        !isFinishing &&
-        !isDestroyed
-    ) {
 
-        updateRecyclerHeight()
-    }
-}
+            mainScrollView.scrollTo(
+                0,
+                0
+            )
+
+
+            mainScrollView.post {
+
+                if (
+                    !isFinishing &&
+                    !isDestroyed
+                ) {
+
+                    updateRecyclerHeight()
+
+
+                    mainScrollView.scrollTo(
+                        0,
+                        0
+                    )
+                }
+            }
 
 
             ViewCompat.requestApplyInsets(
@@ -2859,7 +3012,18 @@ val viewportHeight =
                     hideSystemBars()
 
 
-                
+                    mainScrollView.isVerticalScrollBarEnabled =
+                        false
+
+
+                    mainScrollView.overScrollMode =
+                        View.OVER_SCROLL_NEVER
+
+
+                    mainScrollView.scrollTo(
+                        0,
+                        0
+                    )
 
 
                     applyFullscreenPlayerSize()
@@ -2883,17 +3047,27 @@ val viewportHeight =
     private fun setupBottomMenu() {
 
         findViewById<View>(
-    R.id.menu_home
-).setOnClickListener {
+            R.id.menu_home
+        ).setOnClickListener {
 
-    if (isFullscreen) {
+            if (
+                isFullscreen
+            ) {
 
-        exitFullscreen()
-        return@setOnClickListener
-    }
+                exitFullscreen()
 
-    channelRecycler.scrollToPosition(0)
-}
+                return@setOnClickListener
+            }
+
+
+            mainScrollView.post {
+
+                mainScrollView.smoothScrollTo(
+                    0,
+                    0
+                )
+            }
+        }
 
 
         findViewById<View>(
@@ -2917,24 +3091,36 @@ val viewportHeight =
 
 
         findViewById<View>(
-    R.id.menu_channel
-).setOnClickListener {
+            R.id.menu_channel
+        ).setOnClickListener {
 
-    if (isFullscreen) {
+            if (
+                isFullscreen
+            ) {
 
-        exitFullscreen()
-        return@setOnClickListener
-    }
+                exitFullscreen()
 
-    channelRecycler.post {
+                return@setOnClickListener
+            }
 
-        channelRecycler.scrollToPosition(0)
 
-        if (isAndroidTV) {
-            channelRecycler.requestFocus()
+            channelRecycler.post {
+
+                mainScrollView.smoothScrollTo(
+                    0,
+                    channelRecycler.top
+                )
+
+
+                if (
+                    isAndroidTV
+                ) {
+
+                    channelRecycler.requestFocus()
+                }
+            }
         }
     }
-}
 
 
     /* =========================================================
@@ -3019,10 +3205,11 @@ val viewportHeight =
 
 
         if (
-    !::rootLayout.isInitialized
-) {
-    return
-}
+            !::mainScrollView.isInitialized
+        ) {
+
+            return
+        }
 
 
         if (
