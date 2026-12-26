@@ -384,7 +384,7 @@
 {
 "name": "Sony HD",
 "logo": "https://www.sonypicturesnetworks.com/images/logos/SET-LOGO-HD.png",
-"streamUrl": "https://drk6xq0vhn.gpcdn.net/live/sony_ent_hd_abr/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/sony-entertainmaint-hd/index.m3u8"
 },
 {
 "name": "Star Plus HD",
@@ -407,9 +407,14 @@
 "streamUrl": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8"
 },
 {
+"name": "Zee Anmol",
+"logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_91e5c02f768a89fd2261c4863ff3667b_goplay_1f05eec6_0454_4932_b8b5_4fc57f1ad78d.png",
+"streamUrl": "https://iptvlive-beta.vercel.app/zee-anmol/index.m3u8"
+},
+{
 "name": "Zee Tv HD",
 "logo": "https://i.postimg.cc/x8BwX6QW/20240823_022929.png",
-"streamUrl": "https://drk6xq0vhn.gpcdn.net/live/zee_tv_hd_abr/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/zee-tv/index.m3u8"
 },
 {
 "name": "Zee Bollywood",
