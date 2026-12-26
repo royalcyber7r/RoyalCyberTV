@@ -102,7 +102,7 @@
 {
 "name": "ATN Bangla",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/ATN-BANGLA.png",
-"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/atn-bangla/index.m3u8"
+"streamUrl": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8"
 },
 {
 "name": "BanglaVision",
@@ -265,9 +265,9 @@
 "streamUrl": "https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8"
 },
 {
-"name": "BTV HD",
+"name": "BTV NEWS",
 "logo": "https://i.pinimg.com/736x/c3/8c/b7/c38cb7aa28d273128b42f70a428e611e.jpg",
-"streamUrl": "https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8"
+"streamUrl": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8"
 },
 {
 "name": "BTV Sangsad",
