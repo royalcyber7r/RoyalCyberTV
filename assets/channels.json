@@ -970,7 +970,17 @@
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Gopal_Bhar.webp",
 "streamUrl": "https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8"
 },
-
+  
+{
+"name": "Panjabi Hits",
+"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/punjabi-hits.png",
+"streamUrl": "https://stream.ottlive.co.in/punjabihits/index.m3u8"
+},
+{
+"name": "Hindi Hits",
+"logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hindi-hits.png",
+"streamUrl": "https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8"
+},
 {
 "name": "9X Jalwa",
 "logo": "https://i.postimg.cc/BnSQC8xm/unnamed.jpg",
