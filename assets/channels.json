@@ -167,7 +167,7 @@
 {
 "name": "Ekhon TV",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/ekhon.jpg",
-"streamUrl": "https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8"
+"streamUrl": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8"
 },
 {
 "name": "Nexus TV",
@@ -182,7 +182,7 @@
 {
 "name": "RTV",
 "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvbd.jpg?x95285",
-"streamUrl": "https://tvsen5.aynaott.com/RtvHD/index.m3u8"
+"streamUrl": "https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8"
 },
 {
 "name": "Deepto TV",
@@ -481,6 +481,11 @@
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/movieclub.webp",
 "streamUrl": "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8"
 },
+{
+"name": "Colours Cineplex HD",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/COLORS-CINEPLEX.png",
+"streamUrl": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8"
+},  
 {
 "name": "Colours Cineplex",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/COLORS-CINEPLEX.png",
