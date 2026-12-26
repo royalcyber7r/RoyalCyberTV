@@ -641,6 +641,11 @@
 "name": "TSN3",
 "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tsn-3-ca.png",
 "streamUrl": "https://tvsen7.aynaott.com/tsn3/index.m3u8"
+},
+{
+"name": "Goal TV",
+"logo": "https://s3.aynaott.com/storage/495e1816602db61aa4c2a348a257bd0a",
+"streamUrl": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8"
 },  
 {
 "name": "Star Sports Select 1",
