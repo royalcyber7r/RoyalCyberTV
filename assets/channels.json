@@ -222,7 +222,7 @@
 {
 "name": "Asian TV HD",
 "logo": "https://assets-prod.services.toffeelive.com/MyK__poBEef-9-uVmf5l/posters/1eadef5b-28e7-4dc2-b42f-c67a3357c9a0.png",
-"streamUrl": "https://iptv-proxy.ahmed-bd-org.workers.dev/asian-tv/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/asian-tv/index.m3u8"
 },
 {
 "name": "Boishakhi TV",
@@ -277,7 +277,7 @@
 {
 "name": "SA TV HD",
 "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770187361105.png",
-"streamUrl": "https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/sa-tv/index.m3u8"
 },
 {
 "name": "Green TV",
@@ -374,12 +374,12 @@
 {
 "name": "Sony Max HD",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/SONY_MAX_Logo_2022.png",
-"streamUrl": "https://drk6xq0vhn.gpcdn.net/live/max_hd_abr/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/sony-max/index.m3u8"
 },
 {
 "name": "Sony Max 2",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/SONY_MAX_Logo_2022.png",
-"streamUrl": "https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/sony-max-2/index.m3u8"
 },
 {
 "name": "Sony HD",
@@ -424,7 +424,7 @@
 {
 "name": "Z Cenema",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/z-cenema.jpg",
-"streamUrl": "https://d1g8wgjurz8via.cloudfront.net/bpk-tv/NGCHD/default/NGCHD.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/zee-cinema-hd/index.m3u8"
 },
 {
 "name": "Colour Bangla Cinema",
@@ -435,16 +435,21 @@
 "name": "Goldmines",
 "logo": "https://i.postimg.cc/7ZNqRywh/20240823-023440.png",
 "streamUrl": "https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8"
-},    
+},
+{
+"name": "And Picture",
+"logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c94b5f83043674fcdf5a635173a20c50_goplay_pictures_2025.png",
+"streamUrl": "https://iptvlive-beta.vercel.app/and-picture/index.m3u8"
+},  
 {
 "name": "&TV",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/refs/heads/main/app/src/main/res/drawable/royalcyber_logo.png",
-"streamUrl": "https://drk6xq0vhn.gpcdn.net/live/and_tv_hd_abr/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/and-tv/index.m3u8"
 },
 {
 "name": "Hum Tv",
 "logo": "https://i.postimg.cc/vT4DKmf3/20240925_075103.png",
-"streamUrl": "http://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/hum-tv/index.m3u8"
 },
 {
 "name": "Jalsha Movies HD",
@@ -821,7 +826,7 @@
 {
 "name": "Arirang TV",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/refs/heads/main/app/src/main/res/drawable/royalcyber_logo.png",
-"streamUrl": "https://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/arirang-world/index.m3u8"
 },
 {
 "name": "NHL Network",
@@ -851,7 +856,7 @@
 {
 "name": "Animal Planet HD",
 "logo": "https://i.postimg.cc/43NXkFx5/20240823_023458.png",
-"streamUrl": "https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/animal-planet-hd/index.m3u8"
 },  
 {
 "name": "History TV18",
@@ -866,7 +871,7 @@
 {
 "name": "Discovery HD",
 "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6a/Discovery_HD_2009.png",
-"streamUrl": "http://202.70.146.135:8000/play/a05z/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/discovery-hd/index.m3u8"
 },
 {
 "name": "Red Bull TV",
