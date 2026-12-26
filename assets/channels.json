@@ -300,7 +300,21 @@
 "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1746005940155.png",
 "streamUrl": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8"
 },
-  
+{
+"name": "Quran TV",
+"logo": "https://i.postimg.cc/T3f1NQyV/20260524-024937.png",
+"streamUrl": "https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8"
+},
+{
+"name": "Al Arabiya Al Hadath HD",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/al_arabiya.png",
+"streamUrl": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/alarabiapublish/alhadath_720p/chunks.m3u8"
+},
+{
+"name": "Modina Live",
+"logo": "https://images-na.ssl-images-amazon.com/images/I/71CywdrFaZL.png",
+"streamUrl": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8"
+}  
 {
 "name": "Enter TV",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/entertv.png",
@@ -440,6 +454,61 @@
 "streamUrl": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8"
 },
 {
+"name": "Oscar Movies Bhojpuri",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Oscar_movies_bhojpuri.webp",
+"streamUrl": "https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8"
+},
+{
+"name": "Hi Dosti Tv",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/hidosti.PNG",
+"streamUrl": "https://mumt03.tangotv.in/Dsly5z3HHIDOST/index.m3u8"
+},
+{
+"name": "South Station",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/logo-southstation.png",
+"streamUrl": "https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8"
+},
+{
+"name": "Movie Club",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/movieclub.webp",
+"streamUrl": "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8"
+},
+{
+"name": "Colours Cineplex",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/COLORS-CINEPLEX.png",
+"streamUrl": "https://vods2.aynaott.com/hindimovies/index.m3u8"
+},
+{
+"name": "B4U Movies",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/b4umovie.webp",
+"streamUrl": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8"
+},
+{
+"name": "Goldmines Movies HD",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUso-0xopQb02-1w2nw5xxHpydkdNNFS5Cqg&s",
+"streamUrl": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8"
+},
+{
+"name": "Hindi Movie Classic 24",
+"logo": "https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084",
+"streamUrl": "https://vods2.aynaott.com/hindimovies/index.m3u8"
+},
+{
+"name": "Eros Now",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/f/fe/ErosNow_Stag_New_18_White.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+"streamUrl": "https://live20.bozztv.com/giatvplayout7/giatv-209612/tracks-v1a1/mono.ts.m3u8"
+},
+{
+"name": "Action Hollywood Movies",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1S-kP0WIjZAjBtqhr-g7dYQl5rudjKOK6vkQJRNpwyENYrqHa0Y7MnHiI&s=10",
+"streamUrl": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8"
+},
+{
+"name": "WAM",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvrI0UZWtzXNzpIdpiJmKFbgVDUnMr0DkQyvrnjTbt5DQDwsxPGjvASR8&s=10",
+"streamUrl": "https://live20.bozztv.com/giatvplayout7/giatv-209593/tracks-v1a1/mono.ts.m3u8"
+},  
+{
 "name": "Shemaroo TV",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Shemaroo_TV.webp",
 "streamUrl": "https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8"
@@ -463,6 +532,26 @@
 "name": "Colors",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/COLORS.png",
 "streamUrl": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8"
+},
+{
+"name": "MTV India",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/MTV-INDIA.png",
+"streamUrl": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8"
+},
+{
+"name": "Khushboo Bangla",
+"logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KHUSHBOO_BANGLA/images/LOGO_HD/image.png",
+"streamUrl": "https://cdn.pishow.tv/ott/live/1473/master.m3u8"
+},
+{
+"name": "DW",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/DW.png",
+"streamUrl": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
+},  
+{
+"name": "Wion",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/wion.png",
+"streamUrl": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8"
 },  
 {
 "name": "Sananda TV",
@@ -484,9 +573,47 @@
 "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jhankar-tv.png",
 "streamUrl": "https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8"
 },
-
-
-
+{
+"name": "TV9 Bangla",
+"logo": "https://static.wikia.nocookie.net/logopedia/images/2/2b/Tv9bangla.png/revision/latest/scale-to-width-down/280?cb=20210509173815",
+"streamUrl": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
+},
+{
+"name": "Zee 24 Ghanta HD",
+"logo": "https://i.postimg.cc/tTNPLBMs/24-Ghanta.jpg",
+"streamUrl": "https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8"
+},
+{
+"name": "India Today",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZw3lZN_0pLcMA5ZUhuDEc6oDRgPbaEZGtRA&s",
+"streamUrl": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8"
+},
+{
+"name": "DD Bangla HD",
+"logo": "https://i.postimg.cc/WzhwJYDJ/DD-Bangla.jpg",
+"streamUrl": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8"
+},  
+{
+"name": "R Plus Gold",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEqtnqPJ3ELtDpyyNJCWYyOz--NgOs7kQADM5g7XW44v7N9oyXPGQXraY&s=10",
+"streamUrl": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8"
+},
+{
+"name": "Global News",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9hVBEVr65a4nsYDIOuY9tvDL4NWe9Bfaz7g&s",
+"streamUrl": "https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8"
+},
+  
+{
+"name": "T Sports",
+"logo": "https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj",
+"streamUrl": "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
+},
+{
+"name": "A Sports",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/A_Sports.png",
+"streamUrl": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8"
+},
 {
 "name": "Ten_cricket_hd",
 "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",
@@ -628,16 +755,6 @@
 "streamUrl": "https://1nyaler.streamhostingcdn.top/stream/89/index.m3u8"
 },
 {
-"name": "T Sports",
-"logo": "https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj",
-"streamUrl": "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
-},
-{
-"name": "A Sports",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/A_Sports.png",
-"streamUrl": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8"
-},
-{
 "name": "Bein Sports Direct",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkuwIi4KCSdEc0i8OLMZSEhUkAzkd6cWArxA&s",
 "streamUrl": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
@@ -662,7 +779,23 @@
 "logo": "https://static.epg.best/cn/StarSports1.cn.png",
 "streamUrl": "https://starsportshindiii.pages.dev/index.m3u8"
 },
+{
+"name": "SSport 2 HD",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/SSPORT-2-HD.webp",
+"streamUrl": "http://tvsen7.aynascope.net/ssport2hd/index.m3u8"
+},
+{
+"name": "Tapmad",
+"logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17891310551020x576.jpg",
+"streamUrl": "https://multiregion-asia-cdn.tapmad.com/v1/019f067c253015e8f412028003fe/019f067d5e3615e8f060213b29a21b/main.m3u8"
+},
+{
+"name": "Fifa + HD",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuFj7DFAu7-4kCPDhmlHJyWNGYSKardNBQBASmnnou5Q&s",
+"streamUrl": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8"
+},
 
+  
 
 {
 "name": "HBO HD",
@@ -741,12 +874,23 @@
 "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6a/Discovery_HD_2009.png",
 "streamUrl": "http://202.70.146.135:8000/play/a05z/index.m3u8"
 },
+{
+"name": "Red Bull TV",
+"logo": "https://upload.wikimedia.org/wikipedia/vi/thumb/6/6d/Red_Bull_Logo.svg/3840px-Red_Bull_Logo.svg.png",
+"streamUrl": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+},
+{
+"name": "Net Tv",
+"logo": "https://i.imgur.com/EWmshtx.png",
+"streamUrl": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8"
+},
+{
+"name": "CNN USA",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk5qbYrWblEWdFFAOZa3KaAlnPTvlGayE_mA&s",
+"streamUrl": "https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8"
+},
 
-
-
-
-kids
-
+  
   
 {
 "name": "Sonic Bangla",
@@ -803,18 +947,11 @@ kids
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Nick Jr.jpg",
 "streamUrl": "https://tvsen5.aynaott.com/nickjr/index.m3u8"
 },
-
-
-  
-
-
 {
-"name": "Quran TV",
-"logo": "https://i.postimg.cc/T3f1NQyV/20260524-024937.png",
-"streamUrl": "https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8"
+"name": "Gopal Bar",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Gopal_Bhar.webp",
+"streamUrl": "https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8"
 },
-
-  
 
 {
 "name": "9X Jalwa",
@@ -825,6 +962,46 @@ kids
 "name": "8XM",
 "logo": "https://i.postimg.cc/CLZqyhh3/8XMhd.png",
 "streamUrl": "https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8"
+},
+{
+"name": "Zoom",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/musicz.png",
+"streamUrl": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8"
+},
+{
+"name": "B4U Music",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/B4umusic.png",
+"streamUrl": "https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8"
+},
+{
+"name": "Dhoom Music",
+"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/dhoom.png",
+"streamUrl": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8"
+},
+{
+"name": "Joo Music",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbNd6fN0L21ZYgbAtkKGaS-t-cqTGfbk0svw&s",
+"streamUrl": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8"
+},
+{
+"name": "Sangeet Bangla HD",
+"logo": "https://yt3.googleusercontent.com/FGx9xqm5eU1DZXDk4ZDRQDK9fyhvZ2LR6gKXhZcJeFunvG9SwT8SB01SxbiD3GDL8MqMKxWXHQ=s900-c-k-c0x00ffffff-no-rj",
+"streamUrl": "https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8"
+},
+{
+"name": "9XM",
+"logo": "https://yt3.googleusercontent.com/a5SfL3aMu1G_MufbVoDv0wPz4gcyn_pYtsR3BAMH08B368gh-ytxzBWgPpdmKyWemwCGF0Ql=s900-c-k-c0x00ffffff-no-rj",
+"streamUrl": "http://wiselp.wiseplayout.com/9XM/master.m3u8"
+},
+{
+"name": "Yrf Music HD",
+"logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/756c50edae8599fb760cbbfb22010a75.png",
+"streamUrl": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8"
+},
+{
+"name": "Music India HD",
+"logo": "https://static.wikia.nocookie.net/logopedia/images/2/2f/Music_India.jpeg",
+"streamUrl": "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8"
 },
 {
 "name": "TNT Music",
@@ -846,197 +1023,6 @@ kids
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/epicmusic.png",
 "streamUrl": "https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8"
 },
-
-  
-
-
-{
-"name": "Khushboo Bangla",
-"logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KHUSHBOO_BANGLA/images/LOGO_HD/image.png",
-"streamUrl": "https://cdn.pishow.tv/ott/live/1473/master.m3u8"
-},
-
-{
-"name": "DW",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/DW.png",
-"streamUrl": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
-},
-
-  
-{
-"name": "Oscar Movies Bhojpuri",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Oscar_movies_bhojpuri.webp",
-"streamUrl": "https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8"
-},
-
-{
-"name": "Hi Dosti Tv",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/hidosti.PNG",
-"streamUrl": "https://mumt03.tangotv.in/Dsly5z3HHIDOST/index.m3u8"
-},
-
-{
-"name": "South Station",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/logo-southstation.png",
-"streamUrl": "https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8"
-},
-
-
-
-{
-"name": "Tapmad",
-"logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17891310551020x576.jpg",
-"streamUrl": "https://multiregion-asia-cdn.tapmad.com/v1/019f067c253015e8f412028003fe/019f067d5e3615e8f060213b29a21b/main.m3u8"
-},
-
-{
-"name": "Movie Club",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/movieclub.webp",
-"streamUrl": "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8"
-},
-
-
-
-{
-"name": "Colours Cineplex",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/COLORS-CINEPLEX.png",
-"streamUrl": "https://vods2.aynaott.com/hindimovies/index.m3u8"
-},
-  
-{
-"name": "MTV India",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/MTV-INDIA.png",
-"streamUrl": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8"
-},
-{
-"name": "SSport 2 HD",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/SSPORT-2-HD.webp",
-"streamUrl": "http://tvsen7.aynascope.net/ssport2hd/index.m3u8"
-},
-{
-"name": "Wion",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/wion.png",
-"streamUrl": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8"
-},
-
-
-{
-"name": "Zoom",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/musicz.png",
-"streamUrl": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8"
-},
-{
-"name": "B4U Movies",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/b4umovie.webp",
-"streamUrl": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8"
-},
-{
-"name": "B4U Music",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/B4umusic.png",
-"streamUrl": "https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8"
-},
-{
-"name": "Dhoom Music",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/dhoom.png",
-"streamUrl": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8"
-},
-{
-"name": "Joo Music",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbNd6fN0L21ZYgbAtkKGaS-t-cqTGfbk0svw&s",
-"streamUrl": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8"
-},
-  
-
-{
-"name": "Sangeet Bangla HD",
-"logo": "https://yt3.googleusercontent.com/FGx9xqm5eU1DZXDk4ZDRQDK9fyhvZ2LR6gKXhZcJeFunvG9SwT8SB01SxbiD3GDL8MqMKxWXHQ=s900-c-k-c0x00ffffff-no-rj",
-"streamUrl": "https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8"
-},
-  
-{
-"name": "Red Bull TV",
-"logo": "https://upload.wikimedia.org/wikipedia/vi/thumb/6/6d/Red_Bull_Logo.svg/3840px-Red_Bull_Logo.svg.png",
-"streamUrl": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
-},
-
-  
-{
-"name": "TV9 Bangla",
-"logo": "https://static.wikia.nocookie.net/logopedia/images/2/2b/Tv9bangla.png/revision/latest/scale-to-width-down/280?cb=20210509173815",
-"streamUrl": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
-},
-{
-"name": "Gopal Bar",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Gopal_Bhar.webp",
-"streamUrl": "https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8"
-},
-{
-"name": "Zee 24 Ghanta HD",
-"logo": "https://i.postimg.cc/tTNPLBMs/24-Ghanta.jpg",
-"streamUrl": "https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8"
-},
-  
-{
-"name": "Goldmines Movies HD",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUso-0xopQb02-1w2nw5xxHpydkdNNFS5Cqg&s",
-"streamUrl": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8"
-},
-{
-"name": "Hindi Movie Classic 24",
-"logo": "https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084",
-"streamUrl": "https://vods2.aynaott.com/hindimovies/index.m3u8"
-},
-{
-"name": "Eros Now",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/f/fe/ErosNow_Stag_New_18_White.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-"streamUrl": "https://live20.bozztv.com/giatvplayout7/giatv-209612/tracks-v1a1/mono.ts.m3u8"
-},
-{
-"name": "Action Hollywood Movies",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1S-kP0WIjZAjBtqhr-g7dYQl5rudjKOK6vkQJRNpwyENYrqHa0Y7MnHiI&s=10",
-"streamUrl": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8"
-},
-{
-"name": "WAM",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvrI0UZWtzXNzpIdpiJmKFbgVDUnMr0DkQyvrnjTbt5DQDwsxPGjvASR8&s=10",
-"streamUrl": "https://live20.bozztv.com/giatvplayout7/giatv-209593/tracks-v1a1/mono.ts.m3u8"
-},
-  
-{
-"name": "9XM",
-"logo": "https://yt3.googleusercontent.com/a5SfL3aMu1G_MufbVoDv0wPz4gcyn_pYtsR3BAMH08B368gh-ytxzBWgPpdmKyWemwCGF0Ql=s900-c-k-c0x00ffffff-no-rj",
-"streamUrl": "http://wiselp.wiseplayout.com/9XM/master.m3u8"
-},
-{
-"name": "Yrf Music HD",
-"logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/756c50edae8599fb760cbbfb22010a75.png",
-"streamUrl": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8"
-},
-{
-"name": "Music India HD",
-"logo": "https://static.wikia.nocookie.net/logopedia/images/2/2f/Music_India.jpeg",
-"streamUrl": "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8"
-},
-{
-"name": "India Today",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZw3lZN_0pLcMA5ZUhuDEc6oDRgPbaEZGtRA&s",
-"streamUrl": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8"
-},
-{
-"name": "DD Bangla HD",
-"logo": "https://i.postimg.cc/WzhwJYDJ/DD-Bangla.jpg",
-"streamUrl": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8"
-},  
-{
-"name": "R Plus Gold",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEqtnqPJ3ELtDpyyNJCWYyOz--NgOs7kQADM5g7XW44v7N9oyXPGQXraY&s=10",
-"streamUrl": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8"
-},
-{
-"name": "Net Tv",
-"logo": "https://i.imgur.com/EWmshtx.png",
-"streamUrl": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8"
-},
 {
 "name": "Deluxe Music",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/Deluxe-music.png",
@@ -1046,30 +1032,5 @@ kids
 "name": "Retro Music",
 "logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/retro-music.jpg",
 "streamUrl": "https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8"
-},
-{
-"name": "Al Arabiya Al Hadath HD",
-"logo": "https://raw.githubusercontent.com/royalcyber7r/RoyalCyberTV/main/app/src/main/logos/al_arabiya.png",
-"streamUrl": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/alarabiapublish/alhadath_720p/chunks.m3u8"
-},
-{
-"name": "CNN USA",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk5qbYrWblEWdFFAOZa3KaAlnPTvlGayE_mA&s",
-"streamUrl": "https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8"
-},
-{
-"name": "Global News",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9hVBEVr65a4nsYDIOuY9tvDL4NWe9Bfaz7g&s",
-"streamUrl": "https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8"
-},
-{
-"name": "Modina Live",
-"logo": "https://images-na.ssl-images-amazon.com/images/I/71CywdrFaZL.png",
-"streamUrl": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8"
-},
-{
-"name": "Fifa + HD",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuFj7DFAu7-4kCPDhmlHJyWNGYSKardNBQBASmnnou5Q&s",
-"streamUrl": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8"
 }
 ]
