@@ -529,7 +529,7 @@
 {
 "name": "Enter 10 Bangla HD",
 "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png",
-"streamUrl": "https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/enter-10-bangla/index.m3u8"
 },
 {
 "name": "Akash Aath",
@@ -615,7 +615,7 @@
 {
 "name": "T Sports",
 "logo": "https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj",
-"streamUrl": "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
+"streamUrl": "https://iptvlive-beta.vercel.app/t-sports-hd/index.m3u8"
 },
 {
 "name": "A Sports",
@@ -888,6 +888,16 @@
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk5qbYrWblEWdFFAOZa3KaAlnPTvlGayE_mA&s",
 "streamUrl": "https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8"
 },
+{
+"name": "AlJazeera",
+"logo": "https://s3.aynaott.com/storage/5d707a103f48d8f9f1634f1b70e2ecdf",
+"streamUrl": "https://iptvlive-beta.vercel.app/aljazeera/index.m3u8"
+},
+{
+"name": "World War TV",
+"logo": "https://s3.aynaott.com/storage/1e7dc35fdb26ce3aca17b41fae1aa56f",
+"streamUrl": "https://iptvlive-beta.vercel.app/world-war-tv/index.m3u8"
+},  
 
   
 {
